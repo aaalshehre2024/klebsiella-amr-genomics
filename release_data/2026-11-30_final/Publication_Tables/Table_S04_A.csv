@@ -1,0 +1,10 @@
+Marker definition,Virulence call rule,Marker-positive records,Also primary carbapenemase-positive
+"Four components: iucA, iucB, iucC and iutA",COMPLETE,"8,964","8,809"
+"Five components: iucA, iucB, iucC, iucD and iutA",COMPLETE,75,65
+"Original: iucA, iucB, iucC, iutA and peg-344, with rmpA or rmpA2",COMPLETE,"3,144","3,114"
+Original marker combination plus iucD,COMPLETE,3,3
+"Alternative: iucA, iucB, iucC, iutA, peg-344, rmpC and rmpD",COMPLETE,"4,197","4,150"
+Both original and alternative definitions,COMPLETE,"3,056","3,027"
+"At least four of iucA, iroB, peg-344, rmpA and rmpA2",COMPLETE,56,56
+"All five of iucA, iroB, peg-344, rmpA and rmpA2",COMPLETE,0,0
+All five comparison symbols under any exported status,Any exported status,4,4

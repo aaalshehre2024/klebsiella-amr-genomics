@@ -1,0 +1,8 @@
+COMPLETE target combination,Records,Exact native links,rmtB1 COMPLETE,blaCTX-M-15 COMPLETE,blaOXA-23 COMPLETE
+blaNDM-4 + blaOXA-181,306,88,306,266,2
+blaNDM + blaOXA-181,5,5,5,5,0
+blaNDM-4 + blaOXA-48,3,3,2,1,0
+blaNDM-1 + blaNDM-4 + blaOXA-181,2,1,2,2,0
+blaKPC-2 + blaNDM-4 + blaOXA-181,2,2,2,2,0
+blaNDM-1 + blaOXA-181,1,0,1,1,0
+Total focal subset,319,99,318,277,2

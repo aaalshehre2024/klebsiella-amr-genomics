@@ -1,0 +1,33 @@
+collection,field,literal_value,classification,records
+PDS000012112.273,Location,,blank,39
+PDS000012112.273,Location,not collected,explicit_missing_text,1
+PDS000015678.333,Location,,blank,34
+PDS000015678.333,Location,missing: data agreement established pre-2023,explicit_missing_text,7
+PDS000015678.333,Location,not collected,explicit_missing_text,11
+PDS000040355.84,Location,,blank,244
+PDS000041740.221,Location,,blank,41
+PDS000041740.221,Location,not collected,explicit_missing_text,1
+PDS000046910.132,Location,,blank,63
+PDS000046910.132,Location,restricted access,explicit_missing_text,1
+PDS000052089.303,Location,,blank,2
+PDS000052089.303,Location,not collected,explicit_missing_text,1
+PDS000052355.154,Location,,blank,3
+PDS000052355.154,Location,not collected,explicit_missing_text,1
+PDS000060581.92,Location,,blank,18
+PDS000235927.14,Location,,blank,128
+PDS000235927.14,Location,not provided,explicit_missing_text,15
+PDS000247524.11,Location,,blank,1
+PDS000247524.11,Location,not collected,explicit_missing_text,2
+PDS000267523.25,Location,not collected,explicit_missing_text,1
+PDS000270859.7,Location,,blank,3
+PDS000270859.7,Location,missing: data agreement established pre-2023,explicit_missing_text,10
+PDS000270859.7,Location,not collected,explicit_missing_text,13
+PDS000273025.16,Location,,blank,68
+PDS000273025.16,Location,missing: data agreement established pre-2023,explicit_missing_text,7
+PDS000273025.16,Location,not collected,explicit_missing_text,25
+PDS000278208.3,Location,,blank,31
+PDS000278208.3,Location,missing: data agreement established pre-2023,explicit_missing_text,5
+PDS000278208.3,Location,not collected,explicit_missing_text,14
+PDS000279858.4,Location,,blank,315
+PDS000279858.4,Location,not provided,explicit_missing_text,21
+PDS000279858.4,Location,restricted access,explicit_missing_text,1

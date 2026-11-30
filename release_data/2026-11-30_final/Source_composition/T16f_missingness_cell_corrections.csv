@@ -1,0 +1,5 @@
+collection,location_blank_unchanged,old_explicit_missing_text,corrected_explicit_missing_text,old_reported_location_values,corrected_reported_location_values,reclassified_records,reclassified_literal
+PDS000015678.333,34,11,18,2567,2560,7,missing: data agreement established pre-2023
+PDS000270859.7,3,13,23,759,749,10,missing: data agreement established pre-2023
+PDS000273025.16,68,25,32,5346,5339,7,missing: data agreement established pre-2023
+PDS000278208.3,31,14,19,2110,2105,5,missing: data agreement established pre-2023

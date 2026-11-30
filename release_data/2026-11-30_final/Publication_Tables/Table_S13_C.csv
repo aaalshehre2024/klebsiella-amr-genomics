@@ -1,0 +1,12 @@
+Measure,Records
+Historical records in 18 exports,"8,960"
+Current primary records in 17 exports,"20,341"
+Shared exact versioned PDTs,"5,690"
+Historical-only exact versioned PDTs,"3,270"
+Current-only exact versioned PDTs,"14,651"
+Union of historical and current exact versioned PDTs,"23,611"
+Shared records with both core AMR fields populated,"5,593"
+Same COMPLETE selected-panel profile among both-populated records,"5,593"
+Historical blank core AMR becoming populated current KPC-only,90
+Historical blank core AMR becoming populated current no-panel-target,7
+Historical populated core AMR becoming current blank,0

@@ -1,0 +1,11 @@
+Profile,Primary COMPLETE,Named alleles only,Any exported status,Add COMPLETE OXA-244,One PDT per BioSample
+KPC only,"14,946","14,920","14,962","14,946","14,923"
+NDM only,"3,063","3,061","3,069","3,059","3,062"
+Selected OXA only,672,677,667,672,672
+KPC + NDM,294,290,297,294,294
+KPC + selected OXA,16,16,16,16,16
+NDM + selected OXA,350,345,355,354,350
+All three panel groups,2,2,2,2,2
+No panel target,998,"1,030",973,998,998
+Total records,"20,341","20,341","20,341","20,341","20,317"
+Reclassified from primary,0,41,33,4,Different denominator

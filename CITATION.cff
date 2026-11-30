@@ -1,10 +1,27 @@
 cff-version: 1.2.0
-message: "Cite the versioned release supporting the analysis; this development workspace is not a published article."
-title: "Klebsiella AMR genomics: audit and reproducibility workspace"
-type: software
+message: "Please cite the versioned evidence deposit supporting the analysis. This citation identifies the frozen supplementary materials and accompanying reconstruction tools."
+title: "K. pneumoniae final evidence deposit v1.0.0 (S1–S4)"
+type: dataset
 authors:
   - family-names: Alshehri
     given-names: Abdullateef Abdullah
+version: "1.0.0"
 repository-code: "https://github.com/aaalshehre2024/klebsiella-amr-genomics"
 url: "https://github.com/aaalshehre2024/klebsiella-amr-genomics"
-abstract: "Development audit and provenance workspace for selected public Klebsiella genomic result packages. Cohort eligibility remains under review."
+abstract: >-
+  Versioned deposit of the frozen supplementary evidence package dated
+  29 November 2026 for Carbapenemase Gene Profiles and Virulence-Marker
+  Co-Detection across Selected Klebsiella pneumoniae SNP-Cluster Collections.
+  Includes Supplementary Data S1–S4, the publication source index, corrected
+  Figure 1 sources, source-composition corrections, verification records and
+  accompanying reconstruction tools. Dated manuscript and supplementary
+  document snapshots do not identify the author's latest corrected submission.
+keywords:
+  - Klebsiella pneumoniae
+  - antimicrobial resistance
+  - carbapenemase
+  - virulence markers
+  - frozen metadata
+  - reproducibility
+# Mixed source terms are defined in LICENSE and docs/LICENSING_STATUS.md.
+# No archive-wide license, DOI, ORCID or unverified publication date is asserted.

@@ -1,0 +1,46 @@
+LICENSING SCOPE — FINAL EVIDENCE DEPOSIT
+
+The MIT License in LICENSES/MIT.txt applies only to the following newly
+authored deposit tools, release workflow and reviewer documentation:
+
+  README.md
+  CITATION.cff
+  LICENSE
+  LICENSES/MIT.txt
+  docs/FINAL_DEPOSIT.md
+  docs/ARCHIVAL_DOI.md
+  docs/LICENSING_STATUS.md
+  release_data/2026-11-30_final/README.md
+  scripts/final_deposit/verify_deposit.py
+  scripts/final_deposit/reproduce_current.py
+  scripts/final_deposit/publish_release.py
+  .github/workflows/final-deposit.yml
+
+Copyright (c) 2026 Abdullateef Abdullah Alshehri
+
+This file does not assign the MIT License to the repository as a whole.
+
+PRESERVED AND THIRD-PARTY MATERIAL
+
+The following materials are outside the MIT grant above:
+
+  - Supplementary Data S1–S4 and every file preserved inside those archives;
+  - the complete Kp_Submission_Supplementary_Package_2026-11-29.zip,
+    its binary storage parts and its embedded contents;
+  - unchanged copies exposed under release_data/2026-11-30_final/
+    (the new directory README listed above is separately covered by MIT);
+  - previously existing analytical scripts, source data, annotations,
+    database exports, native outputs, figures and historical documents;
+  - third-party software, databases and other externally supplied material;
+  - docs/HISTORICAL_README_2026-11-13.md, preserved as a historical snapshot.
+
+Those materials retain any licenses, notices, attribution requirements and
+restrictions supplied with their original sources. Preservation or public
+access through this repository does not grant additional rights over them.
+Where an archived item has no explicit reuse license, no additional reuse
+license is asserted by this deposit. Source manifests and record identifiers
+support provenance and attribution; they are not new grants of permission.
+
+See docs/LICENSING_STATUS.md for the source-material distinctions. Do not
+remove original notices or interpret the MIT license for the packaging tools
+as permission to relicense the preserved research evidence.

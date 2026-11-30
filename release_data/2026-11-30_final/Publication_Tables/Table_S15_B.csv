@@ -1,0 +1,18 @@
+Item,Subject,Output files
+Table S1,Primary export inventory and exact assembly linkage,T01_primary_collection_inventory.csv; T01b_source_field_missingness.csv
+Table S2,Reconciled archived native output inventory,H01_historical_native_source_inventory.csv
+Table S3,Record eligibility and genotype field inventory,T02_record_eligibility.csv; T02d_genotype_field_inventory.csv
+Table S4,Original and alternative virulence marker definitions,T08_alternative_marker_definitions.csv; T08b_iucD_by_collection.csv
+Table S5,Virulence marker components within shared ST11 typing assignments,T05_ST11_component_profiles.csv
+Table S6,Sensitivity to archived QC warnings,T07_QC_sensitivity.csv; T07b_native_species_QC_inventory.csv; T07c_focal_native_QC.csv
+Table S7,Annotation provenance and BioProject sensitivity within ST11–KL64–OL2α.1,T06_ST11_provenance_and_BioProject.csv
+Table S8,Paired iucD annotation comparison and expanded endpoint records,T09_paired_iucD_annotations.csv; T09b_native_iucD_literal_values.csv; T09c_paired_native_locus_context.csv; T09d_iucD_expanded_positive_identifiers.csv
+Table S9,Focal NDM and selected OXA combinations and record identifiers,T04_focal_allele_combinations.csv; T04b_focal_record_identifiers.csv; T04c_triple_positive_records.csv; T07c_focal_native_QC.csv
+Table S10,Carbapenemase panel agreement between annotation sources,T10_panel_annotation_concordance.csv; T10b_panel_disagreement_patterns.csv; T10c_modifier_dependent_concordance.csv; T10d_native_modifier_character_inventory.csv
+Table S11,Sensitivity to panel definitions and repeated BioSamples,T03_carbapenemase_definition_sensitivity.csv; T02b_BioSample_sensitivity.csv; T02c_BioSample_repeated_pairs.csv
+Table S12,Submitted antimicrobial susceptibility metadata,T12_AST_submitted_labels_by_antibiotic.csv
+Table S13,"Historical coverage, linkage and snapshot overlap",H02a_historical_15_tree_coverage_linkage.csv; H02b_historical_current_record_sets.csv; H02c_historical_current_overlap.csv
+Table S16,Integrated source composition across 17 frozen exports,S4: Source_composition/T16_integrated_source_composition.csv; supporting T16a to T16g CSV files in the same directory
+Figure S1,Two retained tree subsets,Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_counts.csv; Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_tips.csv
+Figure S2,All 17 primary exports,Figures/Supplementary_Figure_S2_Collection_Profiles_source_counts.csv
+Main-text Figure 1,Focal NDM and selected OXA profiles and exact assembly-linked context,S4: Figure1/derive_figure1_sources.py; Figure1/render_figure1.py; panel_A_collections.csv to panel_D_triple_records.csv; focal_record_membership.csv

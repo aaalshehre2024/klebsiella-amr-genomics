@@ -1,0 +1,3 @@
+pds,pdt,assembly,target_gene_symbols,native_ST,native_K_locus,native_O_locus,native_K_confidence,native_O_confidence,rmtB1_COMPLETE,blaCTX-M-15_COMPLETE,BioSample,BioProject
+PDS000040355.84,PDT002808658.1,GCA_059218415.1,blaKPC-2;blaNDM-4;blaOXA-181,ST16,KL51,OL3γ,Typeable,Typeable,1,1,SAMD00333668,PRJDB6407
+PDS000040355.84,PDT002808970.1,GCA_059215615.1,blaKPC-2;blaNDM-4;blaOXA-181,ST16,KL51,OL3γ,Typeable,Typeable,1,1,SAMD00334061,PRJDB6407

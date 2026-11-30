@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "Frozen metadata source composition and explicit-missingness correction",
+  "primary_records": 20341,
+  "collections": 17,
+  "linked_records": 16026,
+  "location_blank": 990,
+  "location_explicit_missing": 137,
+  "location_reported": 19214,
+  "additional_explicit_missing_records": 29,
+  "location_missing_literals": {
+    "missing: data agreement established pre-2023": 29,
+    "not collected": 70,
+    "not provided": 36,
+    "restricted access": 2
+  },
+  "reported_collection_date_records": 17704,
+  "collection_date_blank": 2637,
+  "collection_date_explicit_missing": 0,
+  "minimum_reported_year": 2006,
+  "maximum_reported_year": 2026,
+  "distinct_BioProjects": 1168,
+  "top_country_territory_labels": [
+    [
+      "China",
+      11125
+    ],
+    [
+      "USA",
+      4106
+    ],
+    [
+      "Italy",
+      809
+    ],
+    [
+      "Spain",
+      787
+    ],
+    [
+      "Germany",
+      251
+    ],
+    [
+      "Saudi Arabia",
+      236
+    ],
+    [
+      "Greece",
+      220
+    ],
+    [
+      "Viet Nam",
+      215
+    ],
+    [
+      "Thailand",
+      124
+    ],
+    [
+      "Turkey",
+      121
+    ]
+  ],
+  "country_label_rule": "Trimmed source prefix before first colon; synonyms and territories are not standardized.",
+  "date_rule": "Years present in ISO partial dates, dates, timestamps and both interval endpoints; no imputation.",
+  "missingness_rule": "Blank versus explicit missingness tokens or any case-insensitive 'missing:' prefix versus reported value.",
+  "unchanged_endpoints": "AMR/virulence and typing summaries are unaffected by location recategorization.",
+  "limitations": [
+    "Collection-year bounds are metadata bounds, not retrieval dates or evidence of continuous sampling.",
+    "Metadata composition does not establish a sampling frame or representative populations.",
+    "No metadata value was inferred from geography, project labels, dates, or biological outcomes."
+  ]
+}

@@ -1,0 +1,2670 @@
+{
+  "schema_version": 1,
+  "title": "Publication-level supplementary source index",
+  "prepared_date": "2026-11-29",
+  "path_basis": "All file paths are relative to the root of the supplementary package. archive_members is an ordered path chain: extract the first ZIP member when a second member is present.",
+  "scope": "Current Tables S1-S16, Supplementary Figures S1-S2, replacement main Figure 1, explicit 29-record correction and separately scoped fresh verification.",
+  "preserved_original_audit_note": "Original source_map.json, verified_tables.json, source_member_manifest.csv and verification_summary.json retain their 22 November scope. Current T01b and S4 supersede the documented location-missingness classifications only. Original S1-S3 remain unchanged.",
+  "archive_files": {
+    "S1": {
+      "label": "Supplementary Data S1",
+      "file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "bytes": 16970397,
+      "sha256": "52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214"
+    },
+    "S2": {
+      "label": "Supplementary Data S2",
+      "file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "bytes": 98982,
+      "sha256": "903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12"
+    },
+    "S3": {
+      "label": "Supplementary Data S3",
+      "file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "bytes": 184382,
+      "sha256": "d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40"
+    },
+    "S4": {
+      "label": "Supplementary Data S4",
+      "file": "Source_archives/Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "bytes": 893115,
+      "sha256": "fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0"
+    }
+  },
+  "display_metadata_file": "publication_tables.json",
+  "human_readable_document": "Kp_Supplementary_Information_2026-11-29.docx",
+  "items": [
+    {
+      "id": "Table S1",
+      "title": "Primary export inventory and exact assembly linkage",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "",
+          "file": "Publication_Tables/Table_S01_A.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T01_primary_collection_inventory.csv",
+        "Tables/T01b_source_field_missingness.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_9f2cd5338b0c229f",
+        "source_a9d61c69cc84d625"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ],
+      "revision_note": "Current T01b explicitly reclassifies the 29 listed missing: location values; exact original T01b is preserved under Historical.",
+      "correction_evidence": [
+        "Tables/T01b_source_field_missingness.correction.json",
+        "Tables/T16f_missingness_cell_corrections.csv",
+        "Tables/T16g_reclassified_missing_location_records.csv"
+      ]
+    },
+    {
+      "id": "Table S2",
+      "title": "Reconciled archived native output inventory",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "",
+          "file": "Publication_Tables/Table_S02_A.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/H01_historical_native_source_inventory.csv"
+      ],
+      "source_member_refs": [
+        "source_8f9184767757aaed",
+        "source_48c3676cdf61e581",
+        "source_d746f52ff430f99b",
+        "source_c8d0b73cd46bcbc9",
+        "source_de6b4c2b676d80cb",
+        "source_9049f07f3a9942f3"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S3",
+      "title": "Record eligibility and genotype field inventory",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Record eligibility",
+          "file": "Publication_Tables/Table_S03_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B AMR annotation fields",
+          "file": "Publication_Tables/Table_S03_B.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T02_record_eligibility.csv",
+        "Tables/T02d_genotype_field_inventory.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_9f2cd5338b0c229f",
+        "source_98d539fdb5b348f8"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S4",
+      "title": "Original and alternative virulence marker definitions",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "",
+          "file": "Publication_Tables/Table_S04_A.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T08_alternative_marker_definitions.csv",
+        "Tables/T08b_iucD_by_collection.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_b9ee9020feb83b7b",
+        "source_4ba157f89287a3aa",
+        "source_09d7dc47126c6ad6"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S5",
+      "title": "Virulence marker components within shared ST11 typing assignments",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "",
+          "file": "Publication_Tables/Table_S05_A.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T05_ST11_component_profiles.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_9f2cd5338b0c229f",
+        "source_c8d0b73cd46bcbc9",
+        "source_de6b4c2b676d80cb",
+        "source_9049f07f3a9942f3"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S6",
+      "title": "Sensitivity to archived QC warnings",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Co-positive counts among records with populated virulence fields",
+          "file": "Publication_Tables/Table_S06_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Archived warning inventory",
+          "file": "Publication_Tables/Table_S06_B.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T07_QC_sensitivity.csv",
+        "Tables/T07b_native_species_QC_inventory.csv",
+        "Tables/T07c_focal_native_QC.csv"
+      ],
+      "source_member_refs": [
+        "source_187911c8a60a67af",
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_c8d0b73cd46bcbc9",
+        "source_de6b4c2b676d80cb",
+        "source_9049f07f3a9942f3",
+        "source_9f2cd5338b0c229f",
+        "source_af07c92347d940c7",
+        "source_96a43acef3c2e70e"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S7",
+      "title": "Annotation provenance and BioProject sensitivity within ST11–KL64–OL2α.1",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "",
+          "file": "Publication_Tables/Table_S07_A.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T06_ST11_provenance_and_BioProject.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_84289daeae483890",
+        "source_9f2cd5338b0c229f"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S8",
+      "title": "Paired iucD annotation comparison and expanded endpoint records",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Paired source comparison among 2,414 linked original co-positive records",
+          "file": "Publication_Tables/Table_S08_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Literal values in the native iucD field",
+          "file": "Publication_Tables/Table_S08_B.csv"
+        },
+        {
+          "panel": "C",
+          "title": "C Records meeting the original endpoint plus COMPLETE iucD",
+          "file": "Publication_Tables/Table_S08_C.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T09_paired_iucD_annotations.csv",
+        "Tables/T09b_native_iucD_literal_values.csv",
+        "Tables/T09c_paired_native_locus_context.csv",
+        "Tables/T09d_iucD_expanded_positive_identifiers.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_c8d0b73cd46bcbc9",
+        "source_de6b4c2b676d80cb",
+        "source_9049f07f3a9942f3",
+        "source_4ee7cc70a9a0c5cf",
+        "source_96a43acef3c2e70e",
+        "source_4d2d063e90a2052a",
+        "source_4f8534371aee436d"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S9",
+      "title": "Focal NDM and selected OXA combinations and record identifiers",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A PDS000040355.84 focal subset",
+          "file": "Publication_Tables/Table_S09_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B The two three-group panel records",
+          "file": "Publication_Tables/Table_S09_B.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T04_focal_allele_combinations.csv",
+        "Tables/T04b_focal_record_identifiers.csv",
+        "Tables/T04c_triple_positive_records.csv",
+        "Tables/T07c_focal_native_QC.csv"
+      ],
+      "source_member_refs": [
+        "source_26f2cef951ca39ad",
+        "source_9f2cd5338b0c229f",
+        "source_c8d0b73cd46bcbc9",
+        "source_de6b4c2b676d80cb",
+        "source_9049f07f3a9942f3",
+        "source_96a43acef3c2e70e"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S10",
+      "title": "Carbapenemase panel agreement between annotation sources",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Native-call filtering sensitivity",
+          "file": "Publication_Tables/Table_S10_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Direction of the 219 primary-rule disagreements",
+          "file": "Publication_Tables/Table_S10_B.csv"
+        },
+        {
+          "panel": "C",
+          "title": "C Modifier patterns in the 125 records becoming concordant",
+          "file": "Publication_Tables/Table_S10_C.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T10_panel_annotation_concordance.csv",
+        "Tables/T10b_panel_disagreement_patterns.csv",
+        "Tables/T10c_modifier_dependent_concordance.csv",
+        "Tables/T10d_native_modifier_character_inventory.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_c8d0b73cd46bcbc9",
+        "source_de6b4c2b676d80cb",
+        "source_9049f07f3a9942f3",
+        "source_00db0dbc4c4299db",
+        "source_8706e303135a22a8",
+        "source_db91189e55559959"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S11",
+      "title": "Sensitivity to panel definitions and repeated BioSamples",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Mutually exclusive selected-panel profiles",
+          "file": "Publication_Tables/Table_S11_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Original co-detection endpoint after BioSample deduplication",
+          "file": "Publication_Tables/Table_S11_B.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T03_carbapenemase_definition_sensitivity.csv",
+        "Tables/T02b_BioSample_sensitivity.csv",
+        "Tables/T02c_BioSample_repeated_pairs.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_643b99ddd57eeb34",
+        "source_00fe30127ba7be2f",
+        "source_c9280325be131f5c"
+      ],
+      "verification_reports": [
+        "Tables/verification_summary.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_verified_tables.py"
+      ],
+      "original_audit_source_maps": [
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Table S12",
+      "title": "Submitted antimicrobial susceptibility metadata",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Metadata coverage",
+          "file": "Publication_Tables/Table_S12_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Submitted interpretation labels",
+          "file": "Publication_Tables/Table_S12_B.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T12_AST_submitted_labels_by_antibiotic.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_81dd36d8c8e0a513"
+      ],
+      "verification_reports": [
+        "Tables/T12_AST_verification.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py"
+      ],
+      "scope": "Submitted AST metadata coverage and verbatim interpretation-label counts. Raw-token recount matches the archived record-level register; no phenotype validation or breakpoint reassessment."
+    },
+    {
+      "id": "Table S13",
+      "title": "Historical coverage, linkage and snapshot overlap",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Historical metadata and exactly matching tree tips",
+          "file": "Publication_Tables/Table_S13_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Distinct historical and current record sets",
+          "file": "Publication_Tables/Table_S13_B.csv"
+        },
+        {
+          "panel": "C",
+          "title": "C Current versus expanded historical metadata",
+          "file": "Publication_Tables/Table_S13_C.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/H02a_historical_15_tree_coverage_linkage.csv",
+        "Tables/H02b_historical_current_record_sets.csv",
+        "Tables/H02c_historical_current_overlap.csv"
+      ],
+      "source_member_refs": [
+        "source_aec246643700b4be",
+        "source_35b9348071706343",
+        "source_1c5c6b4c6cf4ecd4",
+        "source_da3e72a46227c47b",
+        "source_c45b238a57284b91",
+        "source_9624938b29d14802",
+        "source_120b9eb4492f7e59",
+        "source_3446f5c33eb3723d",
+        "source_b955f8474e099ab4",
+        "source_0644300e57e21b46",
+        "source_cfd8e4d92f67abaa",
+        "source_dbdc625f47df4f7c",
+        "source_c1fd0d6c6dabaf64",
+        "source_2f55ac3f52e9d71d",
+        "source_c8f987543e61a7fa",
+        "source_bfc519199701da0e",
+        "source_5fc65bd328389d19",
+        "source_06c9d8ab6de25707",
+        "source_7e2e9d60ac1cad3e",
+        "source_51160b716aaf7e96",
+        "source_0e7587f67ca0ddd8",
+        "source_0cb358fa58c5c3a8",
+        "source_a32fe52065941502",
+        "source_38701cc95a2b8cdb",
+        "source_80d748960a50c208",
+        "source_24a037d5e8435a8b",
+        "source_ee15221367064988",
+        "source_0ec9e5ebb38b63cd",
+        "source_25d7bf46f863ed81",
+        "source_67ad0d0fbe8d30e0",
+        "source_024eb2fa1d0f2f90",
+        "source_f07c4406211caefc",
+        "source_367d94a56608d79e",
+        "source_82fb59012c892332",
+        "source_294cbec29a4fb3dd",
+        "source_7bb578c6beca3e45",
+        "source_f249154d020dbfe8",
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7"
+      ],
+      "verification_reports": [
+        "Tables/H02_historical_verification.json"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_supplement_document.py",
+        "Scripts/build_historical_coverage_tables.py"
+      ],
+      "scope": "Historical 15-tree coverage, earlier 16,980-assembly linkage, and overlap of historical 18-export and current 17-export record sets. Historical and current record sets are not independent cohorts."
+    },
+    {
+      "id": "Table S14",
+      "title": "Data dictionary and counting rules",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "",
+          "file": "Publication_Tables/Table_S14_A.csv"
+        }
+      ],
+      "evidence_files": [],
+      "source_member_refs": [
+        "source_743a0e177d44a4bd"
+      ],
+      "verification_reports": [],
+      "preparation_scripts": [
+        "Scripts/update_supplement_2026-11-29.py"
+      ],
+      "scope": "Editorial data dictionary summarizing the documented identifiers, annotation fields and counting rules; no new numerical analysis.",
+      "related_publication_items": [
+        "Table S3",
+        "Table S4",
+        "Table S6",
+        "Table S10",
+        "Table S11",
+        "Table S12"
+      ],
+      "method_scripts": [
+        "Scripts/build_verified_tables.py",
+        "Scripts/build_supplement_document.py"
+      ]
+    },
+    {
+      "id": "Table S15",
+      "title": "Supplementary data and source index",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Preserved source archives",
+          "file": "Publication_Tables/Table_S15_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B Tables and figures to machine-readable outputs",
+          "file": "Publication_Tables/Table_S15_B.csv"
+        }
+      ],
+      "evidence_files": [],
+      "source_member_refs": [],
+      "verification_reports": [],
+      "preparation_scripts": [
+        "Scripts/update_supplement_2026-11-29.py"
+      ],
+      "scope": "Index of preserved archives and the data attachments for displayed tables and figures; no new scientific analysis.",
+      "source_archive_files": [
+        "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+        "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+        "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+        "Source_archives/Kp_Final_Verification_and_Source_Composition_2026-11-29.zip"
+      ],
+      "related_index_files": [
+        "Tables/publication_source_index.json",
+        "Tables/source_map.json",
+        "Tables/source_member_manifest.csv"
+      ]
+    },
+    {
+      "id": "Figure S1",
+      "title": "Selected carbapenemase-panel profiles in two retained tree subsets",
+      "rendered_files": [
+        "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets.pdf",
+        "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets.svg",
+        "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets.png"
+      ],
+      "caption_file": "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_caption.txt",
+      "evidence_files": [
+        "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_counts.csv",
+        "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_inputs.csv",
+        "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_tips.csv"
+      ],
+      "bundled_input_files": [
+        "Figures/Inputs/previous_supplement.zip",
+        "Figures/Inputs/Klebsiella_5439 isolates_PDS000273025.16.tsv",
+        "Figures/Inputs/Klebsiella_2584-2612 isolates_PDS000015678.333.tsv"
+      ],
+      "source_member_refs": [
+        "source_4414053b2307c3b6",
+        "source_2cb9c28d355f766f",
+        "source_bb5dfbf9748fae8f",
+        "source_b1cfd9ba9bdb7d93",
+        "source_dc3e612275cd2548",
+        "source_172fba17b2190d4b",
+        "source_3eebeb3ace5e0474",
+        "source_752abcaba4d1edad",
+        "source_6cc5e4dc11dadba0",
+        "source_d6e79c050e203c7a",
+        "source_e77e576a323fda03"
+      ],
+      "verification_reports": [
+        "Figures/VERSION_NOTES.json",
+        "Figures/SHA256SUMS.txt"
+      ],
+      "preparation_scripts": [
+        "Figures/Code/plot_supplementary_s1.py",
+        "Figures/Code/audit_linkage.py",
+        "Figures/Code/ORIGINAL_plot_updated_tree_annotations.py"
+      ],
+      "readme": "Figures/README.txt",
+      "scope": "Presentation and terminology revision of archived counts; no new sequence analysis, annotation or phylogenetic reconstruction.",
+      "interpretation_limit": "The current PDS labels identify the annotation sources. The historical Newick export versions remain unestablished. Radial layout follows topological depth, not SNP distance."
+    },
+    {
+      "id": "Figure S2",
+      "title": "Selected carbapenemase-panel profiles across the 17 frozen annotation exports",
+      "rendered_files": [
+        "Figures/Supplementary_Figure_S2_Collection_Profiles.pdf",
+        "Figures/Supplementary_Figure_S2_Collection_Profiles.svg",
+        "Figures/Supplementary_Figure_S2_Collection_Profiles.png"
+      ],
+      "caption_file": "Figures/Supplementary_Figure_S2_Collection_Profiles_caption.txt",
+      "evidence_files": [
+        "Figures/Supplementary_Figure_S2_Collection_Profiles_source_counts.csv"
+      ],
+      "bundled_input_files": [
+        "Figures/Inputs/collection_summary.csv"
+      ],
+      "source_member_refs": [
+        "source_d0f0d6f87e429e82",
+        "source_f847f187a93337a1",
+        "source_56508d14823ae18e",
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7"
+      ],
+      "verification_reports": [
+        "Figures/VERSION_NOTES.json",
+        "Figures/SHA256SUMS.txt"
+      ],
+      "preparation_scripts": [
+        "Figures/Code/plot_supplementary_s2.py",
+        "Figures/Code/ORIGINAL_plot_results.py"
+      ],
+      "readme": "Figures/README.txt",
+      "scope": "Presentation and terminology revision of archived counts; no new sequence analysis, annotation or phylogenetic reconstruction."
+    },
+    {
+      "id": "Table S16",
+      "title": "Integrated source composition across 17 frozen exports",
+      "display_metadata_file": "publication_tables.json",
+      "publication_panel_files": [
+        {
+          "panel": "A",
+          "title": "A Geography and reported collection years",
+          "file": "Publication_Tables/Table_S16_A.csv"
+        },
+        {
+          "panel": "B",
+          "title": "B BioProject composition and annotation coverage",
+          "file": "Publication_Tables/Table_S16_B.csv"
+        }
+      ],
+      "evidence_files": [
+        "Tables/T16_integrated_source_composition.csv",
+        "Tables/T16a_location_value_counts.csv",
+        "Tables/T16b_country_territory_counts.csv",
+        "Tables/T16c_BioProject_counts.csv",
+        "Tables/T16d_collection_date_values.csv",
+        "Tables/T16e_missing_location_values.csv",
+        "Tables/T16f_missingness_cell_corrections.csv",
+        "Tables/T16g_reclassified_missing_location_records.csv"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_9f2cd5338b0c229f"
+      ],
+      "preparation_scripts": [
+        "Scripts/build_source_composition_addendum.py",
+        "Scripts/update_supplement_2026-11-29.py"
+      ],
+      "source_archive_file": "Source_archives/Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "archive_report_member": "Source_composition/SOURCE_COMPOSITION_VERIFICATION.json",
+      "scope": "Frozen source composition and explicit missingness correction; no inferred retrieval dates, standardized geographic synonyms or sequence reannotation."
+    },
+    {
+      "id": "Main Figure 1",
+      "title": "NDM/selected-OXA co-detection and exact assembly-linked ST16 context",
+      "rendered_files": [
+        "Main_Figure_1/Figure_1_corrected.pdf",
+        "Main_Figure_1/Figure_1_corrected.svg",
+        "Main_Figure_1/Figure_1_corrected.png"
+      ],
+      "caption_file": "Main_Figure_1/Figure_1_caption.txt",
+      "source_archive_file": "Source_archives/Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "archive_source_members": [
+        "Figure1/panel_A_collections.csv",
+        "Figure1/panel_B_allele_profiles.csv",
+        "Figure1/panel_C_accessory_markers.csv",
+        "Figure1/panel_D_triple_records.csv"
+      ],
+      "archive_scripts": [
+        "Figure1/derive_figure1_sources.py",
+        "Figure1/render_figure1.py"
+      ],
+      "source_member_refs": [
+        "source_83caa4b12c6804f0",
+        "source_46e6c7725eb27f1b",
+        "source_cb9160a7e6a8405d",
+        "source_e77e576a323fda03",
+        "source_af65a2a377b4b4c7",
+        "source_fbdc3c3e7e96c5d4",
+        "source_861e4c31edf634b0",
+        "source_cd27a24bfe3cd874",
+        "source_26f2cef951ca39ad",
+        "source_9ac4226c7fa5377d",
+        "source_6cc5e4dc11dadba0",
+        "source_d1169aaf7e218f9f",
+        "source_13698e5cf0a8b5e4",
+        "source_0a06f7554d99a433",
+        "source_579493571b1d25b3",
+        "source_66b95a707093aed6",
+        "source_053543543e97a2e7",
+        "source_9f2cd5338b0c229f"
+      ],
+      "scope": "New rendering and source-derivation scripts; no claim to recover the previous missing layout script."
+    }
+  ],
+  "source_members": {
+    "source_83caa4b12c6804f0": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_1239-775 isolates_PDS000270859.7.tsv"
+      ],
+      "bytes": 1150181,
+      "sha256": "57cbffe2f5b100ada779068f8ea4e87effef9e99c478ef6f575869b449c4aa0d"
+    },
+    "source_46e6c7725eb27f1b": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_1261-1275 isolates_PDS000267523.25.tsv"
+      ],
+      "bytes": 1891844,
+      "sha256": "43a77b67ec87eaf179ae9ba09f36ba5b0956a996db92499b74276791ff13675c"
+    },
+    "source_cb9160a7e6a8405d": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_1716-1991 isolates_PDS000279858.4.tsv"
+      ],
+      "bytes": 2818652,
+      "sha256": "fee2e6b78ca1cf51421e538ee7f4c7df04c45379d64716b2bd9448b0091e335b"
+    },
+    "source_e77e576a323fda03": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_2584-2612 isolates_PDS000015678.333.tsv"
+      ],
+      "bytes": 3446738,
+      "sha256": "786f41d472afd8a133aea4561392a6ca991740ff575b2e6eb0f5caa4ee315dc0"
+    },
+    "source_af65a2a377b4b4c7": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_296_PDS000247524.11.tsv"
+      ],
+      "bytes": 397498,
+      "sha256": "8c6ebcbbcd1689178d5262c96a4555d512de48160bf1afdd1d4f3203f080fc65"
+    },
+    "source_fbdc3c3e7e96c5d4": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_310 isolates_PDS000045585.70.tsv"
+      ],
+      "bytes": 511065,
+      "sha256": "232a7eea7980c652ffe82514fa91548ce5ce64df8a4cd0c5a46938a25f708617"
+    },
+    "source_861e4c31edf634b0": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_419_isolates_PDS000060581.92.tsv"
+      ],
+      "bytes": 628125,
+      "sha256": "52df84cfceeb90d547fd511e6d96e859bf70b54be1c639b2a84af58609f6015a"
+    },
+    "source_cd27a24bfe3cd874": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_435-500 isolates_PDS000012112.273.tsv"
+      ],
+      "bytes": 538270,
+      "sha256": "4859b0c3b2e327e0aaf0f50c8d624543a48143ef1ef17573913e3087c8648fab"
+    },
+    "source_26f2cef951ca39ad": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_492 isolates_PDS000040355.84.tsv"
+      ],
+      "bytes": 735804,
+      "sha256": "fb266849b0ca80fd880b0e86af2361b5c6acd30a8140d7a9e7c9f3a97782494c"
+    },
+    "source_9ac4226c7fa5377d": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_496-506 isolates_PDS000046910.132.tsv"
+      ],
+      "bytes": 754914,
+      "sha256": "38f37e498af11d10af4f6edd5c7784fad01ae1188bf1f0da63e042aec00aed8d"
+    },
+    "source_6cc5e4dc11dadba0": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_5439 isolates_PDS000273025.16.tsv"
+      ],
+      "bytes": 8075584,
+      "sha256": "93f38c9d9e05d0ccac372ddc578d9429b53f2110d201c1e59faff61ff2c6b00b"
+    },
+    "source_d1169aaf7e218f9f": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_548-579 isolates_PDS000041740.221.tsv"
+      ],
+      "bytes": 844134,
+      "sha256": "3f73548e1943477c2d1afb5e85420c0c3da0aa3e920f66e16dcf6f77f18ea7d9"
+    },
+    "source_13698e5cf0a8b5e4": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_610-653 isolates_PDS000052355.154.tsv"
+      ],
+      "bytes": 1025536,
+      "sha256": "6f08e1518f4659d50f7a20cf5709ed56a384b6eeb6cd938dc1f708856b0f29c1"
+    },
+    "source_0a06f7554d99a433": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_709-748 isolates_PDS000123673.237.tsv"
+      ],
+      "bytes": 1184103,
+      "sha256": "87481ec0a2975795274a7a8e238887aa3b6b5f32a71ed32e7629decdeecb99bd"
+    },
+    "source_579493571b1d25b3": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_805-834 isolates_PDS000052089.303.tsv"
+      ],
+      "bytes": 1241927,
+      "sha256": "bb3816294fa2e2dad245efd53d909080e91e79691827f15f563298aadd03e36b"
+    },
+    "source_66b95a707093aed6": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_815-822 isolates_PDS000235927.14.tsv"
+      ],
+      "bytes": 1152958,
+      "sha256": "712704babb2a68e619f4a13ff8c4f6c7891d92b51551df28608f1e3cd3576553"
+    },
+    "source_053543543e97a2e7": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/current/Klebsiella_973-2155 isolates_PDS000278208.3.tsv"
+      ],
+      "bytes": 2869693,
+      "sha256": "1eaaf148b479f6df4176c462a63d1e190cf9bb4adc1e169bb5c106dcad6a1008"
+    },
+    "source_9f2cd5338b0c229f": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Tables/linkage/new_PDT_to_native_assembly_links.csv"
+      ],
+      "bytes": 2790968,
+      "sha256": "0c9620674b3ec4771263f0a230b77a0d36f557b3ec38c873b79f48d7dfd02eaa"
+    },
+    "source_a9d61c69cc84d625": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/cohort_source_composition_17.csv"
+      ],
+      "bytes": 2527,
+      "sha256": "2d3e9d98343ea62b959da5bc3359ebd66bad7273df276b1fbf9f73ab71e775ad"
+    },
+    "source_8f9184767757aaed": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "S5/table1_current_endpoints.csv"
+      ],
+      "bytes": 4152,
+      "sha256": "689b53e62ae112f958c3f130ab13bf37b90b87a426491ca923defd4c5ba3b2ed",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_48c3676cdf61e581": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "provenance/package_inventory.csv"
+      ],
+      "bytes": 11428,
+      "sha256": "bc6829d0a10d3a898082db6c946fb1d085ada94ff4ca7e9ada98cf82455e2266",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_d746f52ff430f99b": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "provenance/reproduced_upload_registry.csv"
+      ],
+      "bytes": 5750,
+      "sha256": "5d90fa23cb553b3adba0da361593cb2108f6fbb1fb174f642c6bc6f449a92236",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_c8d0b73cd46bcbc9": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/historical/main_package_records.tsv.gz"
+      ],
+      "bytes": 1475170,
+      "sha256": "d9766e89cf5540e92fe314b3008d97af384afe6aa77bc7d6ad628cd99e1959af",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_de6b4c2b676d80cb": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/updated/548/main_results.tsv"
+      ],
+      "bytes": 285196,
+      "sha256": "7f1b113554d9169b647c20a1e51c67e2a6c6feb50aa1af5c2e14f15c6ac0b519",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_9049f07f3a9942f3": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/updated/610/main_results.tsv"
+      ],
+      "bytes": 369932,
+      "sha256": "3a1dfcc9159b4e8c59952aabf4917b42c46cfa25cbced80b7b084e8db298bbe2",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_98d539fdb5b348f8": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/genotype_field_inventory.csv"
+      ],
+      "bytes": 95,
+      "sha256": "8f4a2f9d52ded820cc79ef9e09c9fe52ffa32a4c9d0bc7cbe443a00e87745dd2"
+    },
+    "source_b9ee9020feb83b7b": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Tables/current/summary.json"
+      ],
+      "bytes": 4297,
+      "sha256": "03e60671467281606b8aedc334bf43e48ccd13693cb441a69a0e2ae2aa2d4fe6"
+    },
+    "source_4ba157f89287a3aa": {
+      "archive_file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "archive_members": [
+        "iucD_sensitivity_by_marker_set.csv"
+      ],
+      "bytes": 468,
+      "sha256": "8d6ad2dbb152cb5b03e058301522fb1f29d793ca2f2539a116d80a84d5770528"
+    },
+    "source_09d7dc47126c6ad6": {
+      "archive_file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "archive_members": [
+        "iucD_sensitivity_by_collection.csv"
+      ],
+      "bytes": 706,
+      "sha256": "e240e3ce0dd86f47fbed2efb3198a39922d7a4e06342e144f9a31de6870ebc84"
+    },
+    "source_187911c8a60a67af": {
+      "archive_file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "archive_members": [
+        "QC_sensitivity_by_stratum.csv"
+      ],
+      "bytes": 1053,
+      "sha256": "8f54272dd1825243d4587c03643876a744eb0c6a5fccebc1cc51ee1dc89850a8"
+    },
+    "source_af07c92347d940c7": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/archived_species_and_QC.csv"
+      ],
+      "bytes": 870,
+      "sha256": "994d7a99aaeb05fccf9acd79942a8306df3438fb52a4b00a4c6bc9d2b4c74e30"
+    },
+    "source_96a43acef3c2e70e": {
+      "archive_file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "archive_members": [
+        "revision_sensitivity_summary.json"
+      ],
+      "bytes": 6139,
+      "sha256": "5418ed73e4c5e64fe9b87a1db54e1b23294ea13b2c62d10f2c63bfcea8375a2b"
+    },
+    "source_84289daeae483890": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/ST11_provenance_and_project_strata.csv"
+      ],
+      "bytes": 1496,
+      "sha256": "76699142de6dc8dd5dcb90ba78652bd7d4591d5308c4eb23084ab96824e3ba6d"
+    },
+    "source_4ee7cc70a9a0c5cf": {
+      "archive_file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "archive_members": [
+        "iucD_component_record_audit.csv"
+      ],
+      "bytes": 2162258,
+      "sha256": "d331e816aaa7625d40a008d56504d1db8ebb7655a8913d24e555215b875d4fcc"
+    },
+    "source_4d2d063e90a2052a": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Tables/current/linked_marker_summary.json"
+      ],
+      "bytes": 1085,
+      "sha256": "669eed151b31113955ec9e695b538f62f286e0bc7c1bb0b09bf9ba6449c1260a"
+    },
+    "source_4f8534371aee436d": {
+      "archive_file": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "archive_members": [
+        "selected_record_checks.csv"
+      ],
+      "bytes": 5658,
+      "sha256": "e476be8ce93c2a3795d06aedb6543a94bea9b493d77b3f6b1bd89c6e4b8a3372"
+    },
+    "source_00db0dbc4c4299db": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/profile_disagreements_219.csv"
+      ],
+      "bytes": 18974,
+      "sha256": "bddd77ea492d8b10bd43b33e84179cd77375303c7195770cfe9c35b0cc6a9c24"
+    },
+    "source_8706e303135a22a8": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/modifier_dependent_125_records.csv"
+      ],
+      "bytes": 10974,
+      "sha256": "3ad16ae6b26bdd452da9c42a0f916568005e56612111b83faafbd047e410ef73"
+    },
+    "source_db91189e55559959": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/modifier_character_counts.csv"
+      ],
+      "bytes": 494,
+      "sha256": "bec1c0bba75116aa280ffea0a7547e8eb3ecced3dcc52571326ca72c1e0e6187"
+    },
+    "source_643b99ddd57eeb34": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/profile_sensitivity_recalculated.csv"
+      ],
+      "bytes": 431,
+      "sha256": "76306af97184a1625ee3fac9998f5f072acf092ae3decf755992a1fc0bb84444"
+    },
+    "source_00fe30127ba7be2f": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/BioSample_endpoint_denominators.csv"
+      ],
+      "bytes": 204,
+      "sha256": "b037d1c9d47a1879c7e4f715c4714e33f817acdf34884d4f801430f46175201f"
+    },
+    "source_c9280325be131f5c": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/BioSample_repeated_pairs.csv"
+      ],
+      "bytes": 1995,
+      "sha256": "c61743a2549b50043cc33dee7a3a2f28fe2609aa13f8c4efa279714610478496"
+    },
+    "source_81dd36d8c8e0a513": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Tables/current/AST_submitted_records.csv"
+      ],
+      "bytes": 45530,
+      "sha256": "c1cba2d2e314b8be3f7cf3421e689b1376cce064df974fda6bab94f500b34c41"
+    },
+    "source_aec246643700b4be": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 1716 isolates.csv"
+      ],
+      "bytes": 2144638,
+      "sha256": "e8c17dd9d8c9d274b02d096c4bc44d0dbc7e89a543dcc0deaff3edf6c1867502",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_35b9348071706343": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 1716 isolates.newick"
+      ],
+      "bytes": 111977,
+      "sha256": "e572265c591a7fb0bb6c179eb2e08567380649eeea5ad1a1ed53800e7db29b18",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_1c5c6b4c6cf4ecd4": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 815 isolates.csv"
+      ],
+      "bytes": 1117254,
+      "sha256": "5c1696f756e22f86548b0404a5dc289272f11a3f479cdb62ef0e5acef722987e",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_da3e72a46227c47b": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 815 isolates.newick"
+      ],
+      "bytes": 56505,
+      "sha256": "8be3b29fc7abc0da6c2aae12c048e783facaa7ede1dd4b72e61f6c6c16ac396b",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_c45b238a57284b91": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 754 isolates(1).csv"
+      ],
+      "bytes": 1089730,
+      "sha256": "edf6300257a91b8aa2d6db79db6f6c81134601eb1eab9aa4f727d2a0b80312e1",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_9624938b29d14802": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 754 isolates.newick"
+      ],
+      "bytes": 57207,
+      "sha256": "cd3db5c9d16422f10b7b4782598b5a3221b101ed8154fb6232a5f1d1ff675ebb",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_120b9eb4492f7e59": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 496 isolates(1).csv"
+      ],
+      "bytes": 722796,
+      "sha256": "163ace8d29f5323647af74221e6f8896ce0a1b5442a39bc21db94da3225b092d",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_3446f5c33eb3723d": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 496 isolates.newick"
+      ],
+      "bytes": 34400,
+      "sha256": "d0c7382c9c87bcf4eb8598f10dfea8363ce73936c5b7a5d80a11a3b14582b111",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_b955f8474e099ab4": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 310 isolates(1).csv"
+      ],
+      "bytes": 499283,
+      "sha256": "c39c13fafc5cff65d1ae90656fa2955ec72479e40d142618422aae243a4bde9a",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_0644300e57e21b46": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 310 isolates.newick"
+      ],
+      "bytes": 22816,
+      "sha256": "dec36c9ae0221c232328fd6acc770d087ea6a26a0b1f8b0195c3ca73aec26547",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_cfd8e4d92f67abaa": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella -614 isolates.csv"
+      ],
+      "bytes": 888351,
+      "sha256": "0f21961b63fdbce9d6e21458f3cbc48c69c5601e3f9fea427f80426345bd1ccc",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_dbdc625f47df4f7c": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella -614 isolates.newick"
+      ],
+      "bytes": 35382,
+      "sha256": "7aa84a5add0842c6f83d58da9e9e42d3ea411ef13d2119b0ce3da9fc6bd465d1",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_c1fd0d6c6dabaf64": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 267 isolates(1).csv"
+      ],
+      "bytes": 348078,
+      "sha256": "8b2f1f2746d044fd1f3ae7f16bb20c5e7068422b169df9687cca5fb9abd49c5b",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_2f55ac3f52e9d71d": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 267 isolates.newick"
+      ],
+      "bytes": 19388,
+      "sha256": "297c229b3dc8f2a6bc5ce3fbc4da024cbfa470a32577b8fcde1278e6754c67df",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_c8f987543e61a7fa": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 136 isolates(1).csv"
+      ],
+      "bytes": 203563,
+      "sha256": "f46fcdf0c149fcbcd5e02e36af579ba96959f80ae80134c1304f5e994d810049",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_bfc519199701da0e": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 136 isolates.newick"
+      ],
+      "bytes": 9874,
+      "sha256": "6a2c500467bd12bbae5e788daeb14133b6d91c77b09ea5e3fb24f675db844239",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_5fc65bd328389d19": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella -120 isolates.csv"
+      ],
+      "bytes": 173055,
+      "sha256": "3ffb886e680f28b1d9a463da3f5af78624263d8f7c6e0556c17e8a630fd67588",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_06c9d8ab6de25707": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella -120 isolates.newick"
+      ],
+      "bytes": 8221,
+      "sha256": "1dd43b308853a7cea1c2f4ba8e28c97dce04572c4c3a040875b3d567e4ac1473",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_7e2e9d60ac1cad3e": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 208 isolates(1).csv"
+      ],
+      "bytes": 272715,
+      "sha256": "4c0ce241c9ff10d8633bc117fefccc1ac14471bc449862a52782d95b498a20f2",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_51160b716aaf7e96": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 208 isolates.newick"
+      ],
+      "bytes": 15206,
+      "sha256": "518a83053c92e91528aa3c062a8217d2f32655050ef7f0121faafa58c8590e5d",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_0e7587f67ca0ddd8": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 279 isolates(1).csv"
+      ],
+      "bytes": 413379,
+      "sha256": "3e2a4bcb35d66a2cd29735a3f705dbecc2a046f68748e7ba99ad6ad3462aba3d",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_0cb358fa58c5c3a8": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 279 isolates.newick"
+      ],
+      "bytes": 21818,
+      "sha256": "d0529263892e4ce4b6b6616d894edb49b35278bcfb6806ac4eacb8171f487ad7",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_a32fe52065941502": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 104 isolates(1).csv"
+      ],
+      "bytes": 163147,
+      "sha256": "a05a7e17ba44934bd93abb66f8f956874d88c443416a2da9ea58f2f63e879759",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_38701cc95a2b8cdb": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 104 isolates.newick"
+      ],
+      "bytes": 9106,
+      "sha256": "b45829ad99d698f28f16ab93594c4b94f62fa3f09d086b7ce512a8279bd5d751",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_80d748960a50c208": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 540 isolates(1).csv"
+      ],
+      "bytes": 717657,
+      "sha256": "0dbae69fca48e62f9e17361fcba0273e70fdef7b0ef179a593a8d469c14af4cb",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_24a037d5e8435a8b": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 540 isolates.newick"
+      ],
+      "bytes": 38172,
+      "sha256": "7c56bab0924b65de60ea2d0ef5136aeb6c3791ca6ec36661b9061062c3ff1387",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_ee15221367064988": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 590 isolates(1).csv"
+      ],
+      "bytes": 756798,
+      "sha256": "40c4813fb5dc2ac6dc46db243e3025d5b1196fc108897b748f1844308bdf6151",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_0ec9e5ebb38b63cd": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 590 isolates.newick"
+      ],
+      "bytes": 49267,
+      "sha256": "b2a858d138705a457c56d36a885a00f9505bf944e82d98d73d0493fb0d12c585",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_25d7bf46f863ed81": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 185 isolates(1).csv"
+      ],
+      "bytes": 218402,
+      "sha256": "f87a3fd149ec2288a51b21f268d3c6e195585428926d006a6e562273f04407b5",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_67ad0d0fbe8d30e0": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen/Klebsiella - 185 isolates.newick"
+      ],
+      "bytes": 11748,
+      "sha256": "5c3ba43913c0bd2873dea20465cf6ac0a9992b880155f328e6ed1c64b2242c82",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_024eb2fa1d0f2f90": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "S7/ncbi/frozen17_input_register.csv"
+      ],
+      "bytes": 4757,
+      "sha256": "5a8161d2f5a062b66927c27287dd797edc1758dfe46adcbc183148d110ff830c",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_f07c4406211caefc": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "S1/unique_assembly_profiles.tsv.gz"
+      ],
+      "bytes": 1490952,
+      "sha256": "92e3040767d0104cbb0b849d3aa6907955ee4621361fb7e47391f14db059a637",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_367d94a56608d79e": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "S7/ncbi/frozen17_totals.csv"
+      ],
+      "bytes": 300,
+      "sha256": "388bfa3e7cd7e5a2a716588e2c48daeef10a708838563c8e625ece3f96de0e7c",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_82fb59012c892332": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "S3/frozen_collection_linkage_summary.tsv"
+      ],
+      "bytes": 566,
+      "sha256": "310d533741aca5cdf3b620457f1729cbd59787358fd16966f478f39e032867dc",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_294cbec29a4fb3dd": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen_additional/0a1ae40f-dde8-4908-bceb-71856bbddb3a.csv"
+      ],
+      "bytes": 1817897,
+      "sha256": "36f7803b1e21a6f8c0d6350597f29f3bd7102d2acb0907cc37ec65f6280552ce",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_7bb578c6beca3e45": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen_ancillary/Klebsiella - 479 isolates(1).csv"
+      ],
+      "bytes": 665466,
+      "sha256": "b19bf97dfed5ef4cbc7cf5e47c934acac1bb0a924f4520446752d25acb4876e2",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_f249154d020dbfe8": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/frozen_ancillary/Klebsiella - 91 isolates(1).csv"
+      ],
+      "bytes": 128491,
+      "sha256": "3470b97add819bf373ec0f32e7a740ae0d2f21d57116f2ab6569e6f58fd1fcbb",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_743a0e177d44a4bd": {
+      "archive_file": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "archive_members": [
+        "Kp_Reviewer_Support_2026-11-14/README.txt"
+      ],
+      "bytes": 8982,
+      "sha256": "6376286e1696990ca82b9db5d31b9a4b08793b68c535dd5c92a7cb36b5740f8c"
+    },
+    "source_4414053b2307c3b6": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Figures/retained_trees/Retained_Tree_Subsets_Current_Annotations_counts.csv"
+      ],
+      "bytes": 737,
+      "sha256": "c3a45465a077abf19b8fafde616647aba9e495c1abd4fd6670832f33cecc6e0f"
+    },
+    "source_2cb9c28d355f766f": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Figures/retained_trees/Retained_Tree_Subsets_Current_Annotations_inputs.csv"
+      ],
+      "bytes": 625,
+      "sha256": "3c8c40bfee6935ea58c6ebf684f49cef8387d1560adb46c6e27e4988d66d0330"
+    },
+    "source_bb5dfbf9748fae8f": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Figures/retained_trees/Retained_Tree_Subsets_Current_Annotations_tips.csv"
+      ],
+      "bytes": 631196,
+      "sha256": "bb2bf71b298b1ea451406d8537d06cc9320c570d78192e5de80aeae0768e68aa"
+    },
+    "source_b1cfd9ba9bdb7d93": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Scripts/linkage/figures/plot_updated_tree_annotations.py"
+      ],
+      "bytes": 9588,
+      "sha256": "d2f9fbec51775121b3e635c409b108a847401ceee881bebf3794002c9483d14e"
+    },
+    "source_dc3e612275cd2548": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Scripts/linkage/audit_linkage.py"
+      ],
+      "bytes": 20164,
+      "sha256": "a2ccdd93af37e6a920f34175fb736a1780248d141df16f940df8a3e016644a66"
+    },
+    "source_172fba17b2190d4b": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Figures/S1_source/plot_atlas.py"
+      ],
+      "bytes": 8749,
+      "sha256": "9519fd8e7c6f8af398ba81dec04509c2e209ef0ca2be273650a95ec847eea843",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_3eebeb3ace5e0474": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip"
+      ],
+      "bytes": 6790246,
+      "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+    },
+    "source_752abcaba4d1edad": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/candidate_trees/export(1).newick"
+      ],
+      "bytes": 395668,
+      "sha256": "67c9c29a2cd2932e34ae7b8930ad9790bb4fcba907e630d6fb2e58bef75872f7",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_d6e79c050e203c7a": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+        "Inputs/candidate_trees/export (1)(1).newick"
+      ],
+      "bytes": 200136,
+      "sha256": "4cf79a3f06b0d98f2cd4fef50d03239decaf51542a823b4a1ecd251c3a6a07b5",
+      "intermediate_archives": [
+        {
+          "member": "Inputs/Kp_Antibiotics_Previous_Supplement.zip",
+          "bytes": 6790246,
+          "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+        }
+      ]
+    },
+    "source_d0f0d6f87e429e82": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Tables/current/collection_summary.csv"
+      ],
+      "bytes": 4422,
+      "sha256": "702ee152a97b1b11c9848a76319d00f3f84412885b51028a5b1c26abb8158331"
+    },
+    "source_f847f187a93337a1": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Scripts/plot_results.py"
+      ],
+      "bytes": 5616,
+      "sha256": "71d309aba8c49fce553e9b6da7fb28578ce5e43a770154b1db0a886b3cee6829"
+    },
+    "source_56508d14823ae18e": {
+      "archive_file": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "archive_members": [
+        "Scripts/analyze_current_exports.py"
+      ],
+      "bytes": 19056,
+      "sha256": "4ac9b79103371b0bfff84128236b5a4a8aeda695157c45171a7a1a413709a435"
+    }
+  },
+  "files": {
+    "Figures/Code/ORIGINAL_plot_results.py": {
+      "bytes": 5616,
+      "sha256": "71d309aba8c49fce553e9b6da7fb28578ce5e43a770154b1db0a886b3cee6829"
+    },
+    "Figures/Code/ORIGINAL_plot_updated_tree_annotations.py": {
+      "bytes": 9588,
+      "sha256": "d2f9fbec51775121b3e635c409b108a847401ceee881bebf3794002c9483d14e"
+    },
+    "Figures/Code/audit_linkage.py": {
+      "bytes": 20164,
+      "sha256": "a2ccdd93af37e6a920f34175fb736a1780248d141df16f940df8a3e016644a66"
+    },
+    "Figures/Code/plot_supplementary_s1.py": {
+      "bytes": 9709,
+      "sha256": "5e94503ccb7987b1068c9bce9b579b557ff979650b106502f83bfcd1195429bb"
+    },
+    "Figures/Code/plot_supplementary_s2.py": {
+      "bytes": 3199,
+      "sha256": "3b194735179abd09f6a87cf31857e9797dbb6af77f112234392cb9c167740438"
+    },
+    "Figures/Inputs/Klebsiella_2584-2612 isolates_PDS000015678.333.tsv": {
+      "bytes": 3446738,
+      "sha256": "786f41d472afd8a133aea4561392a6ca991740ff575b2e6eb0f5caa4ee315dc0"
+    },
+    "Figures/Inputs/Klebsiella_5439 isolates_PDS000273025.16.tsv": {
+      "bytes": 8075584,
+      "sha256": "93f38c9d9e05d0ccac372ddc578d9429b53f2110d201c1e59faff61ff2c6b00b"
+    },
+    "Figures/Inputs/collection_summary.csv": {
+      "bytes": 4422,
+      "sha256": "702ee152a97b1b11c9848a76319d00f3f84412885b51028a5b1c26abb8158331"
+    },
+    "Figures/Inputs/previous_supplement.zip": {
+      "bytes": 6790246,
+      "sha256": "506ef83f08865843a54266a6460f973fbac308065aa6bc6645d3d8611114fffb"
+    },
+    "Figures/README.txt": {
+      "bytes": 915,
+      "sha256": "d80659d3230c54f4194c9485177ed9664f190e2a40195652a2030521889cb3fb"
+    },
+    "Figures/SHA256SUMS.txt": {
+      "bytes": 2517,
+      "sha256": "fe2a79224f94fcbb95fdcf8f96fe2ae6fe31564debbe98b812587e03e932560c"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets.pdf": {
+      "bytes": 966141,
+      "sha256": "9190b194b571e467ff76a2ee6f33fade24dba6b9f96738aadb18b1d4b4a56f0b"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets.png": {
+      "bytes": 2051534,
+      "sha256": "b6bdee7208c9833f69cc5e54e1ce0d248cfc6404b93210fb36aa09c381c9eeba"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets.svg": {
+      "bytes": 4936925,
+      "sha256": "9a07c48ad9af22b23f99b605bc32547b8e772ee1acebbcf1ad377a0c112e5cd5"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_caption.txt": {
+      "bytes": 1172,
+      "sha256": "5f2b2a2f7b1fb3b3416ba2d83491c825129508077d815e18b6ad09e10dffacdd"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_counts.csv": {
+      "bytes": 737,
+      "sha256": "c3a45465a077abf19b8fafde616647aba9e495c1abd4fd6670832f33cecc6e0f"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_inputs.csv": {
+      "bytes": 625,
+      "sha256": "3c8c40bfee6935ea58c6ebf684f49cef8387d1560adb46c6e27e4988d66d0330"
+    },
+    "Figures/Supplementary_Figure_S1_Retained_Tree_Subsets_tips.csv": {
+      "bytes": 631196,
+      "sha256": "bb2bf71b298b1ea451406d8537d06cc9320c570d78192e5de80aeae0768e68aa"
+    },
+    "Figures/Supplementary_Figure_S2_Collection_Profiles.pdf": {
+      "bytes": 17692,
+      "sha256": "9c81b63719f3e2a1e6b5d10e820ec69b8e95bdf2baab10785ae0a4abe5020754"
+    },
+    "Figures/Supplementary_Figure_S2_Collection_Profiles.png": {
+      "bytes": 336088,
+      "sha256": "7bb28ee60b7ab853d993a13ef2116c188a503531bd48e8ef7ae9058c771ffefc"
+    },
+    "Figures/Supplementary_Figure_S2_Collection_Profiles.svg": {
+      "bytes": 40118,
+      "sha256": "eff501449051faa580ebe556df2e2266451a5fde9c76be85fd4f00cbe7942232"
+    },
+    "Figures/Supplementary_Figure_S2_Collection_Profiles_caption.txt": {
+      "bytes": 825,
+      "sha256": "36f5e70b59300d78c4a087fab6689abc5f91e125e8144976223ab184afa1bc84"
+    },
+    "Figures/Supplementary_Figure_S2_Collection_Profiles_source_counts.csv": {
+      "bytes": 4422,
+      "sha256": "702ee152a97b1b11c9848a76319d00f3f84412885b51028a5b1c26abb8158331"
+    },
+    "Figures/VERSION_NOTES.json": {
+      "bytes": 2151,
+      "sha256": "89cd8b3788f045ab814c891235b59d9c54e93b84469c8f87859d9e54de5374fe"
+    },
+    "Historical/Document_build_input_2026-11-22.docx": {
+      "bytes": 2313050,
+      "sha256": "a5515a8112ec0e3457aad6f38a99e36fbf3a57106c88b0a89142d9e6efd9400d"
+    },
+    "Historical/Original_DOCUMENT_VERIFICATION_2026-11-22.json": {
+      "bytes": 925,
+      "sha256": "a4e2a4517321ab3a6d1a64815c62b02e73560d78bfbd86b6b483980eb185b1f5"
+    },
+    "Historical/Original_MANIFEST_2026-11-22.csv": {
+      "bytes": 11028,
+      "sha256": "035522d095a6cb35b8ee57d9b82ed6ea2acdf825c638d133b1e277219c03bd9c"
+    },
+    "Historical/Original_README_2026-11-22.txt": {
+      "bytes": 6064,
+      "sha256": "fb437ac355da8aa106095a265dfff3edf0e358be20e9e5e6165e9c0f0dc701fb"
+    },
+    "Historical/Original_SHA256SUMS_2026-11-22.txt": {
+      "bytes": 10611,
+      "sha256": "4374ec1b5fdf1a59054c7d551176a7d6f452681e19abbf6b63abb8f2bcba0dbd"
+    },
+    "Historical/Original_T01b_source_field_missingness_2026-11-22.csv": {
+      "bytes": 1253,
+      "sha256": "68dda763bc016e30e9d199e4c6d22925f03270069a31e75f27575967fe9d35df"
+    },
+    "Historical/Original_publication_source_index_2026-11-22.json": {
+      "bytes": 91470,
+      "sha256": "1ad3c4c04e5a76c30383a12625fff1c87b7d8372385ae2e74a22c66766036720"
+    },
+    "Historical/Original_publication_tables_2026-11-22.json": {
+      "bytes": 57408,
+      "sha256": "c8209be91170371d3acbc38251e208bce3686036663609f587609755ab74b1c5"
+    },
+    "Historical/README.txt": {
+      "bytes": 993,
+      "sha256": "df1075f3a94bb3916f475f01ab2c35ffcf755e1b634c72953d90969e01604527"
+    },
+    "Kp_Supplementary_Information_2026-11-29.docx": {
+      "bytes": 2319146,
+      "sha256": "649d9cc7f7f112138e11980b8e0606183a8e03a71fac7a30a752bc14a3a6992a"
+    },
+    "Kp_Supplementary_Information_2026-11-29.pdf": {
+      "bytes": 1606121,
+      "sha256": "d263b43133c8222a1fa4c3c79b027920bb47e65c7cac1de719c415674f456886"
+    },
+    "Main_Figure_1/Figure_1_caption.txt": {
+      "bytes": 1205,
+      "sha256": "e57210292105bf8c4dd530751100d503a1a4b60e723e1acbc4d7a745d26a55fb"
+    },
+    "Main_Figure_1/Figure_1_corrected.pdf": {
+      "bytes": 35206,
+      "sha256": "87890f07082634e9e46e695b40299554583f556b9f77d1f8826cd5cde26b21a9"
+    },
+    "Main_Figure_1/Figure_1_corrected.png": {
+      "bytes": 818287,
+      "sha256": "1ac8fa3ecde3ffc4dae56730c8d363551d8801bda8c31c068d9d23fb03056d4e"
+    },
+    "Main_Figure_1/Figure_1_corrected.svg": {
+      "bytes": 138584,
+      "sha256": "83cc021b688d1814f0d0497c0d93215865990858df500798c04f1cbd0e7bd25a"
+    },
+    "Publication_Tables/Table_S01_A.csv": {
+      "bytes": 940,
+      "sha256": "f4b426f946f8b9a79ec08918b827a82edc9bbc954947f209b99e0b30092a8128"
+    },
+    "Publication_Tables/Table_S02_A.csv": {
+      "bytes": 1683,
+      "sha256": "2470f775e475987eb105424ebc36fbb4a198b3bff2c0b7a837071096d0c043fe"
+    },
+    "Publication_Tables/Table_S03_A.csv": {
+      "bytes": 588,
+      "sha256": "c3853e3faf37e249e737cf3d6d6c13e65608565c3ffca6843e0b7139cbc96e59"
+    },
+    "Publication_Tables/Table_S03_B.csv": {
+      "bytes": 147,
+      "sha256": "98fc6cc9869f367ff74970b086ba7f3991aef2bc1d21669c9e30dbf02eaa711d"
+    },
+    "Publication_Tables/Table_S04_A.csv": {
+      "bytes": 752,
+      "sha256": "59f33443a2dd8d3b20d99dafba6715ca5769cf62fb120dbf81aebd1ef49abfc8"
+    },
+    "Publication_Tables/Table_S05_A.csv": {
+      "bytes": 628,
+      "sha256": "db9c886d1fa1207a6a3e0ead59b38da8ac408322f42610084f9e52dedecdf64f"
+    },
+    "Publication_Tables/Table_S06_A.csv": {
+      "bytes": 449,
+      "sha256": "cffc6f607feb98f0fd19d544bc5026153bbf1863f26fa8a39c621cc1012b7b1c"
+    },
+    "Publication_Tables/Table_S06_B.csv": {
+      "bytes": 220,
+      "sha256": "918cf08de5a086f40580f16426940db9f0b0c428f00a7dcdfa3ade01e9edbb67"
+    },
+    "Publication_Tables/Table_S07_A.csv": {
+      "bytes": 686,
+      "sha256": "cdbfbb2c370fedf67384af03fa43dfba5fdded78e4cf95e8e9347f2f5ad2c640"
+    },
+    "Publication_Tables/Table_S08_A.csv": {
+      "bytes": 154,
+      "sha256": "f5ca600267765aff47c7d5b920f0053a18d159acd95a7a3ee887e5c0fcf018c7"
+    },
+    "Publication_Tables/Table_S08_B.csv": {
+      "bytes": 144,
+      "sha256": "e17ce8d5eb3ceaa1d5dda45f79358cc11640760c0e211ff5fdab516659ba1144"
+    },
+    "Publication_Tables/Table_S08_C.csv": {
+      "bytes": 211,
+      "sha256": "221219d2190a29113066f5c1f688b920335c7de1448e456d30d25cd1ab655d0e"
+    },
+    "Publication_Tables/Table_S09_A.csv": {
+      "bytes": 372,
+      "sha256": "2279002139f57203c0456f3956630a04a32f095e045de373915b777ddd4f586b"
+    },
+    "Publication_Tables/Table_S09_B.csv": {
+      "bytes": 555,
+      "sha256": "c67c5f55677d886e458f5ebccd88868e3a97e01514b75f228af9dc502b449a93"
+    },
+    "Publication_Tables/Table_S10_A.csv": {
+      "bytes": 241,
+      "sha256": "c7ae17516156183795a9337d8716d3e3ca15d39ba35c695a0377234106f10383"
+    },
+    "Publication_Tables/Table_S10_B.csv": {
+      "bytes": 181,
+      "sha256": "16baf5a565352f4326b510ddfece3a90e46282121fc56b28472672cd724fe37a"
+    },
+    "Publication_Tables/Table_S10_C.csv": {
+      "bytes": 60,
+      "sha256": "ac3b70fc54f897fb36d18f8c47d678b9cbaf02dc3ece2460dba44f89db99cd82"
+    },
+    "Publication_Tables/Table_S11_A.csv": {
+      "bytes": 552,
+      "sha256": "bafd43ae0ae27b8a0162c15332a937173aa52257f1cc5310a6e4c02d686b2174"
+    },
+    "Publication_Tables/Table_S11_B.csv": {
+      "bytes": 212,
+      "sha256": "995b5b926429c3e22e752fafb17eef3844a7e390b5b009c36252701a78d2b3ec"
+    },
+    "Publication_Tables/Table_S12_A.csv": {
+      "bytes": 222,
+      "sha256": "fb3e57a56f0eab6fdfdfae866dabc2768aa1d570a7710c2c46b55bed1fe9efc9"
+    },
+    "Publication_Tables/Table_S12_B.csv": {
+      "bytes": 83,
+      "sha256": "098ff14ec0571a10eddd781f15f6da21ddc35517bbdc6446bdab3cc81c094cfa"
+    },
+    "Publication_Tables/Table_S13_A.csv": {
+      "bytes": 644,
+      "sha256": "16f4cc6baae5e2bf5666cd2b7a6b2be714b527b7dee048b527fda0faab081e7b"
+    },
+    "Publication_Tables/Table_S13_B.csv": {
+      "bytes": 260,
+      "sha256": "c4215397421ddd4318aa113b238725c6572152e9401b2617282cb33f85add075"
+    },
+    "Publication_Tables/Table_S13_C.csv": {
+      "bytes": 626,
+      "sha256": "a7986200ae43719bd9b23afc6b416d9366518e0c12149b07f2ab6203fb1b0f92"
+    },
+    "Publication_Tables/Table_S14_A.csv": {
+      "bytes": 3130,
+      "sha256": "6b44d30404a7adb92a0ddb17e98a748159fe954710fe0def62e35349c00e7d11"
+    },
+    "Publication_Tables/Table_S15_A.csv": {
+      "bytes": 714,
+      "sha256": "674325f6d8471797c9a64c0682faa1bb8bed0b567d76dda01a4343e5a734e8ea"
+    },
+    "Publication_Tables/Table_S15_B.csv": {
+      "bytes": 2679,
+      "sha256": "27c4cc67f857b898f751c9c27bd199bb2fb238e78d14125939ae65578a229e8e"
+    },
+    "Publication_Tables/Table_S16_A.csv": {
+      "bytes": 1232,
+      "sha256": "74c8ccbc61ad2c0e04b11f53c2f58cca7f8ea8ed511d5d8a4b4802ef4b693f19"
+    },
+    "Publication_Tables/Table_S16_B.csv": {
+      "bytes": 1671,
+      "sha256": "afd35c32d2d00ea7a814b37a898271fdf7a5d6a0c4c060742f8ece0b698c6b5a"
+    },
+    "README.txt": {
+      "bytes": 5456,
+      "sha256": "9fd5984ddf405c3251fe26011d3b30f1a135e5df3e7c35401efc48efdc0a08d0"
+    },
+    "Scripts/README_VERSION_SCOPE.txt": {
+      "bytes": 1269,
+      "sha256": "9e7127cee47282e96397f81765c20f1c846fec0e17cdce9c38134996bb83cfce"
+    },
+    "Scripts/README_update_supplement_2026-11-29.txt": {
+      "bytes": 2493,
+      "sha256": "405c44bfeec46ee5f1f4b14bc34cce1570efa83aec8c677b843b27e54b4c5428"
+    },
+    "Scripts/apply_source_composition_correction.py": {
+      "bytes": 2693,
+      "sha256": "c6931a922b8ef7de1f99688ee446105739bf6d42562c0bc95c6f7deb065e39b4"
+    },
+    "Scripts/build_historical_coverage_tables.py": {
+      "bytes": 9668,
+      "sha256": "e2dbfa3c1aeb1a182df0a318415f8bfff3c5c06388d3995461891be01f52c1e5"
+    },
+    "Scripts/build_source_composition_addendum.py": {
+      "bytes": 13524,
+      "sha256": "1fce15644933b491795e4d0773841b392a39c2a289e7dfb2188495b271830e3b"
+    },
+    "Scripts/build_supplement_document.py": {
+      "bytes": 43657,
+      "sha256": "2c82eebb5e072901d49f7001d2f8d32365e8252c3d81ae6389574a1f28209ad3"
+    },
+    "Scripts/build_verified_tables.py": {
+      "bytes": 43058,
+      "sha256": "ad63565c893e420d3a729b0a9df6495fcadcbc1e21ed2410a2761901ba52df18"
+    },
+    "Scripts/update_supplement_2026-11-29.py": {
+      "bytes": 16593,
+      "sha256": "c56417c621b368f41781a80a3733f10c133417cc59f47bedee6e3b43ba990150"
+    },
+    "Source_archives/Kp_Final_Verification_and_Source_Composition_2026-11-29.zip": {
+      "bytes": 893115,
+      "sha256": "fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0"
+    },
+    "Source_archives/Kp_Reviewer_Support_2026-11-14.zip": {
+      "bytes": 98982,
+      "sha256": "903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12"
+    },
+    "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip": {
+      "bytes": 184382,
+      "sha256": "d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40"
+    },
+    "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip": {
+      "bytes": 16970397,
+      "sha256": "52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214"
+    },
+    "Tables/H01_historical_native_source_inventory.csv": {
+      "bytes": 5798,
+      "sha256": "e705b41f0dd82e22072e98698a28d70853f5f281c8b6ae5924a65a277905a56f"
+    },
+    "Tables/H02_historical_verification.json": {
+      "bytes": 2726,
+      "sha256": "54db30523fac44b918cbb3556cb7e1d327603323c7adcd7230dd9e92329eca18"
+    },
+    "Tables/H02a_historical_15_tree_coverage_linkage.csv": {
+      "bytes": 2433,
+      "sha256": "453801d7d04e5fa9bbd5bdd4cad9215cbf03958c6aee6055730f94f4b4453ab4"
+    },
+    "Tables/H02b_historical_current_record_sets.csv": {
+      "bytes": 886,
+      "sha256": "5b72461545f219d0c3a3a2a64d22f5460f4cb3d56c78d72cae80f7f48a6e4913"
+    },
+    "Tables/H02c_historical_current_overlap.csv": {
+      "bytes": 602,
+      "sha256": "b922cc9c2b36f443c46753f39c0ca7ab6b976abf5db4eb8821676eef5b4b0e1d"
+    },
+    "Tables/README_EVIDENCE_SCOPE.txt": {
+      "bytes": 1162,
+      "sha256": "0763ec87941b47f1828b1f02015bdffb5ac016dadcb187db45959306ab9594c6"
+    },
+    "Tables/T01_primary_collection_inventory.csv": {
+      "bytes": 2924,
+      "sha256": "1b6f80da8a5024539952f2f259a0748056911d3d66dbf738251935a914071653"
+    },
+    "Tables/T01b_source_field_missingness.correction.json": {
+      "bytes": 1559,
+      "sha256": "9b3847c3243d910feb82c8b23bd6656198a2c32d837c6ed2ff612fd963216b9b"
+    },
+    "Tables/T01b_source_field_missingness.csv": {
+      "bytes": 1253,
+      "sha256": "fda9491aba3f0e565df6d081834113b9bd4be708ad8b81c50d9166a63f8176ba"
+    },
+    "Tables/T02_record_eligibility.csv": {
+      "bytes": 536,
+      "sha256": "c95104da3e79af0ac4e57c4880c38c23364658b93ed88643caef1ddfa6da48c4"
+    },
+    "Tables/T02b_BioSample_sensitivity.csv": {
+      "bytes": 255,
+      "sha256": "2646fee63c8fba93007c10547e5a574f8bf20e3d2bacb4bb99ad1c8eb1ff4205"
+    },
+    "Tables/T02c_BioSample_repeated_pairs.csv": {
+      "bytes": 1995,
+      "sha256": "c61743a2549b50043cc33dee7a3a2f28fe2609aa13f8c4efa279714610478496"
+    },
+    "Tables/T02d_genotype_field_inventory.csv": {
+      "bytes": 145,
+      "sha256": "2978e87555115047166cf31dea9a80d92cecb11e7704e63b4b4043744379bcc0"
+    },
+    "Tables/T03_carbapenemase_definition_sensitivity.csv": {
+      "bytes": 510,
+      "sha256": "3665022589c48381f1091029e531fb76f3dd01412a65f6ad44bbddb3fc6f789f"
+    },
+    "Tables/T04_focal_allele_combinations.csv": {
+      "bytes": 497,
+      "sha256": "8d2e4941facc1fc0be2da47b0f4b141c7dbea0bed9843060420a7d11f68929ca"
+    },
+    "Tables/T04b_focal_record_identifiers.csv": {
+      "bytes": 40544,
+      "sha256": "e118573e0d3a20bf1875e34d81861f6040f63bda5a3bb14d99a6168156a09120"
+    },
+    "Tables/T04c_triple_positive_records.csv": {
+      "bytes": 608,
+      "sha256": "40568443340d6710c03edcf8a65a9ea253343162cb2f1471cf26521bde27838d"
+    },
+    "Tables/T05_ST11_component_profiles.csv": {
+      "bytes": 3334,
+      "sha256": "73bc5133f6a66157cfd1c411678aa48b239e49e20a001dc55db0f15bc8469748"
+    },
+    "Tables/T06_ST11_provenance_and_BioProject.csv": {
+      "bytes": 1496,
+      "sha256": "76699142de6dc8dd5dcb90ba78652bd7d4591d5308c4eb23084ab96824e3ba6d"
+    },
+    "Tables/T07_QC_sensitivity.csv": {
+      "bytes": 1053,
+      "sha256": "8f54272dd1825243d4587c03643876a744eb0c6a5fccebc1cc51ee1dc89850a8"
+    },
+    "Tables/T07b_native_species_QC_inventory.csv": {
+      "bytes": 974,
+      "sha256": "1b5065ce10858378c6de374cc612c5d01fd6277a9781bfe8b008456c58c13fe7"
+    },
+    "Tables/T07c_focal_native_QC.csv": {
+      "bytes": 91,
+      "sha256": "ae3af1b400bbcf10818884935241ae55be7ac1f7832cedd3a770ad2f52c98aab"
+    },
+    "Tables/T08_alternative_marker_definitions.csv": {
+      "bytes": 1142,
+      "sha256": "d2ea2d52bc5a0132b64b27ce74a14170e76a742dfde0230f1a06eb3a80dbd3cb"
+    },
+    "Tables/T08b_iucD_by_collection.csv": {
+      "bytes": 706,
+      "sha256": "e240e3ce0dd86f47fbed2efb3198a39922d7a4e06342e144f9a31de6870ebc84"
+    },
+    "Tables/T09_paired_iucD_annotations.csv": {
+      "bytes": 197,
+      "sha256": "90482c8c6fd9da56cc8e2190ed29e93c37027e7192a7303336d1554947cbd9ec"
+    },
+    "Tables/T09b_native_iucD_literal_values.csv": {
+      "bytes": 175,
+      "sha256": "b08992159586b9d5d9cd08d273b10f4fb02856dc83bf52b2676d487c9ee96f64"
+    },
+    "Tables/T09c_paired_native_locus_context.csv": {
+      "bytes": 242,
+      "sha256": "bd1cb12a082e5ed81de94acac78381ede66668e5284624cf2896150e74e060c7"
+    },
+    "Tables/T09d_iucD_expanded_positive_identifiers.csv": {
+      "bytes": 339,
+      "sha256": "a30afd65fd128d531a5046f8e049a244b599f4f2a0c351167b5820ebd61f21e1"
+    },
+    "Tables/T10_panel_annotation_concordance.csv": {
+      "bytes": 212,
+      "sha256": "4c46cda963ccbc14456f6f3fee21490c356b1b7127ff6161f505bf93a469cc50"
+    },
+    "Tables/T10b_panel_disagreement_patterns.csv": {
+      "bytes": 169,
+      "sha256": "de1ee621b89a2db1c13c63c0a48ad87d1850011a4e829bb4d67a04cc4ceb5b38"
+    },
+    "Tables/T10c_modifier_dependent_concordance.csv": {
+      "bytes": 92,
+      "sha256": "2476bb7a3b4c3683a696a4f4921bc4ba69a9a4e0de1a18e677bdff44aeb39d77"
+    },
+    "Tables/T10d_native_modifier_character_inventory.csv": {
+      "bytes": 494,
+      "sha256": "bec1c0bba75116aa280ffea0a7547e8eb3ecced3dcc52571326ca72c1e0e6187"
+    },
+    "Tables/T12_AST_submitted_labels_by_antibiotic.csv": {
+      "bytes": 1884,
+      "sha256": "5567a8d019c2504931cbc3d8d5b5b5f0d8561207cb4973a832880a6e1f03e338"
+    },
+    "Tables/T12_AST_verification.json": {
+      "bytes": 450,
+      "sha256": "14c8b65351f6e0b4b96a7e14fe27860f1dca08817196ab20e72043c989028ea3"
+    },
+    "Tables/T16_integrated_source_composition.csv": {
+      "bytes": 3336,
+      "sha256": "5650aa9794e606ab58e27edb306baeed8d71bd2ec29cce9cb4630730e3e39e29"
+    },
+    "Tables/T16a_location_value_counts.csv": {
+      "bytes": 51657,
+      "sha256": "1ba8ec16d4d46416aec06ffa2aeb1fd2b538df67e4debe95b29e4cdb615af55c"
+    },
+    "Tables/T16b_country_territory_counts.csv": {
+      "bytes": 7507,
+      "sha256": "b16b5b5cd03649aeba2af683f6555a895e76df11f26a44a94b64c72a1efc28ee"
+    },
+    "Tables/T16c_BioProject_counts.csv": {
+      "bytes": 64680,
+      "sha256": "b26037727f43e9a3a6f688083b9baa40c6a9ed2478d080642e918c0e2ebc1067"
+    },
+    "Tables/T16d_collection_date_values.csv": {
+      "bytes": 242236,
+      "sha256": "0359df34f7f53aef5f0ad3d8fc7f6679f6959c93553b1c66a0bc54ed71568431"
+    },
+    "Tables/T16e_missing_location_values.csv": {
+      "bytes": 1818,
+      "sha256": "7b684668bf268cdb364b8970efc62cff8389c731f585c91b03b695e40fc8e7fa"
+    },
+    "Tables/T16f_missingness_cell_corrections.csv": {
+      "bytes": 525,
+      "sha256": "6a87fe22d72c42f8c6402660147e24c4322d79eff73b4b149eb9a5f1e031a18b"
+    },
+    "Tables/T16g_reclassified_missing_location_records.csv": {
+      "bytes": 4539,
+      "sha256": "5b6bb806d7800b9a222946e2ea4948d02cf8f2ec65cb10f55df53b4df349ba8c"
+    },
+    "Tables/source_map.json": {
+      "bytes": 95210,
+      "sha256": "64bb4eef33520c627fbbf2d76d77a6cc1390447ec9c00d6ad422c7a8ab88d1dc"
+    },
+    "Tables/source_member_manifest.csv": {
+      "bytes": 5727,
+      "sha256": "423c2099590206d1e0573f06cbca460731ba26bfbcc55e43aa14408871437547"
+    },
+    "Tables/verification_summary.json": {
+      "bytes": 3506,
+      "sha256": "d5fe0370a28a5d02a8815c1032ecffb31008a804867c55bd7f4c08caabb6088c"
+    },
+    "Tables/verified_tables.json": {
+      "bytes": 444237,
+      "sha256": "3b6df5cf7a8965f387634a57d60946009788fa572ba64954f9a633b95a7220f4"
+    },
+    "Verification/S4_archive_verification_2026-11-29.json": {
+      "bytes": 495,
+      "sha256": "baed01e713b4cf9ac6f060a2f6d5c357b1c73635af9e2f2d43b0632d1070c0bd"
+    },
+    "Verification/Supplement_document_build_verification.json": {
+      "bytes": 659,
+      "sha256": "f4862afa857f4a4e750732bb2bf1b6bb6eba0cb50896e860ff88562e0250acf0"
+    },
+    "Verification/Supplement_document_visual_QA.json": {
+      "bytes": 1798,
+      "sha256": "3bcbe68c6215f2d05dc86c75ba43d34233d696b433a2ce61b0cee806a2a688f8"
+    },
+    "publication_tables.json": {
+      "bytes": 70063,
+      "sha256": "f18f1627d294bd40e96f1a0364890cffae8a30b3b6dcb79370ae80eab16124e2"
+    },
+    "requirements-presentation.txt": {
+      "bytes": 51,
+      "sha256": "58814d6873cabc722968858f24071447c6aa5752b2ef5dd46282a35105b54aa3"
+    }
+  },
+  "coverage": {
+    "publication_tables": 16,
+    "publication_table_panels": 29,
+    "supplementary_figures": 2,
+    "original_table_audit_checks_reported": 28,
+    "original_table_audit_source_members_reported": 45,
+    "source_members_resolved_in_this_index": 93,
+    "package_files_hashed_in_this_index": 132,
+    "source_member_identity_checks": "All referenced ZIP members were located and SHA-256/byte-size values were calculated; where an earlier source-map hash existed, it matched.",
+    "scientific_reanalysis_performed_for_this_index": false,
+    "index_self_hash": "Not included to avoid self-reference; use the enclosing package manifest.",
+    "replacement_main_figures": 1,
+    "revision_note": "Fresh recounts are documented separately in S4; this index maps artifacts and scopes.",
+    "self_reference_exclusions": "Index, final content-verification report and current manifests are covered by enclosing SHA256SUMS."
+  },
+  "remaining_limitations": [
+    "The original 17-export selection rationale and retrieval timestamps are not reconstructed by this index.",
+    "The historical Newick export versions remain unestablished; exact input bytes and matched annotation records are identified.",
+    "No final public GitHub release or later manuscript identity is asserted by these source mappings."
+  ],
+  "human_readable_pdf": "Kp_Supplementary_Information_2026-11-29.pdf",
+  "preserved_original_index": "Historical/Original_publication_source_index_2026-11-22.json"
+}

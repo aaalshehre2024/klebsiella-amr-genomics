@@ -1,0 +1,10 @@
+Measure,Records,Denominator,Percent
+Current export records,"20,341","20,341",100.0
+Valid assembly accession.version,"18,263","20,341",89.8
+Without a valid assembly accession.version,"2,078","20,341",10.2
+Exact link to native assembly.version,"16,026","20,341",78.8
+Valid assembly without exact native link,"2,237","18,263",12.2
+Populated core AMR genotype field,"20,341","20,341",100.0
+Populated virulence genotype field,"16,409","20,341",80.7
+Unavailable virulence genotype field,"3,932","20,341",19.3
+Exact linked records with populated virulence field,"13,448","16,026",83.9

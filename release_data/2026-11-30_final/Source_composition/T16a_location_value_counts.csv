@@ -1,0 +1,1051 @@
+collection,Location_as_exported,classification,records
+PDS000012112.273,,blank,39
+PDS000012112.273,Australia,reported_value,5
+PDS000012112.273,Australia: Melbourne,reported_value,1
+PDS000012112.273,Australia: Victoria,reported_value,2
+PDS000012112.273,Australia:Queensland,reported_value,2
+PDS000012112.273,Bangladesh: Dhaka,reported_value,2
+PDS000012112.273,Belgium,reported_value,4
+PDS000012112.273,"Brazil:Asa Sul, Brasilia, Federal District",reported_value,1
+PDS000012112.273,Bulgaria,reported_value,1
+PDS000012112.273,Canada,reported_value,3
+PDS000012112.273,Canada: Manitoba,reported_value,1
+PDS000012112.273,Canada: Montreal,reported_value,1
+PDS000012112.273,Chile: Molina,reported_value,1
+PDS000012112.273,Chile: Santiago,reported_value,3
+PDS000012112.273,China,reported_value,9
+PDS000012112.273,"China: Anhui, Hefei",reported_value,2
+PDS000012112.273,China: Beijing,reported_value,7
+PDS000012112.273,China: Fujian,reported_value,1
+PDS000012112.273,China: Guangdong,reported_value,1
+PDS000012112.273,China: Henan,reported_value,4
+PDS000012112.273,China: Hengyang,reported_value,1
+PDS000012112.273,China: Lu'an,reported_value,1
+PDS000012112.273,China: Shenzhen,reported_value,2
+PDS000012112.273,China: Tianjin,reported_value,1
+PDS000012112.273,China: qingdao,reported_value,1
+PDS000012112.273,China:Anqing,reported_value,1
+PDS000012112.273,China:Beijing,reported_value,1
+PDS000012112.273,China:Hangzhou,reported_value,1
+PDS000012112.273,Colombia,reported_value,4
+PDS000012112.273,Colombia: Bogota,reported_value,7
+PDS000012112.273,"Czech Republic: University Hospital Brno, Brn",reported_value,1
+PDS000012112.273,Czechia,reported_value,1
+PDS000012112.273,Denmark,reported_value,1
+PDS000012112.273,Egypt,reported_value,6
+PDS000012112.273,France,reported_value,2
+PDS000012112.273,Georgia,reported_value,2
+PDS000012112.273,Germany,reported_value,16
+PDS000012112.273,Ghana,reported_value,3
+PDS000012112.273,Guatemala,reported_value,1
+PDS000012112.273,Hong Kong,reported_value,1
+PDS000012112.273,Hungary,reported_value,1
+PDS000012112.273,India,reported_value,1
+PDS000012112.273,India: Agartala,reported_value,1
+PDS000012112.273,Israel,reported_value,1
+PDS000012112.273,Italy,reported_value,10
+PDS000012112.273,"Italy: Emilia-Romagna, Parma",reported_value,1
+PDS000012112.273,Italy: Milan,reported_value,1
+PDS000012112.273,Japan,reported_value,1
+PDS000012112.273,Japan:Chiba,reported_value,2
+PDS000012112.273,Japan:Fukuoka,reported_value,1
+PDS000012112.273,Japan:Gifu,reported_value,2
+PDS000012112.273,Japan:Hiroshima,reported_value,1
+PDS000012112.273,Japan:Kanagawa,reported_value,1
+PDS000012112.273,Japan:Kyoto,reported_value,1
+PDS000012112.273,Japan:Miyazaki,reported_value,1
+PDS000012112.273,Japan:Nagano,reported_value,1
+PDS000012112.273,Japan:Okayama,reported_value,1
+PDS000012112.273,Japan:Osaka,reported_value,1
+PDS000012112.273,Japan:Shimane,reported_value,2
+PDS000012112.273,Japan:Tokyo,reported_value,3
+PDS000012112.273,Japan:Yamaguchi,reported_value,1
+PDS000012112.273,Jordan,reported_value,4
+PDS000012112.273,Kenya,reported_value,8
+PDS000012112.273,Malawi,reported_value,7
+PDS000012112.273,Netherlands,reported_value,12
+PDS000012112.273,Norway,reported_value,1
+PDS000012112.273,Oman,reported_value,1
+PDS000012112.273,Paraguay,reported_value,3
+PDS000012112.273,Peru,reported_value,2
+PDS000012112.273,Peru: Lima,reported_value,4
+PDS000012112.273,Portugal: Lisboa,reported_value,1
+PDS000012112.273,Qatar:Doha,reported_value,1
+PDS000012112.273,Romania,reported_value,1
+PDS000012112.273,Russia: Irkutsk,reported_value,1
+PDS000012112.273,Russia: Moscow,reported_value,6
+PDS000012112.273,Saudi Arabia,reported_value,12
+PDS000012112.273,Singapore,reported_value,1
+PDS000012112.273,South Africa: Pretoria,reported_value,1
+PDS000012112.273,Spain,reported_value,8
+PDS000012112.273,Spain: Seville,reported_value,3
+PDS000012112.273,Spain:Santander,reported_value,2
+PDS000012112.273,Switzerland,reported_value,5
+PDS000012112.273,Taiwan: Changhua,reported_value,1
+PDS000012112.273,Thailand,reported_value,1
+PDS000012112.273,Tunisia,reported_value,5
+PDS000012112.273,Turkey,reported_value,11
+PDS000012112.273,Turkey: Hatay,reported_value,1
+PDS000012112.273,USA,reported_value,128
+PDS000012112.273,USA: California,reported_value,5
+PDS000012112.273,USA: Houston,reported_value,4
+PDS000012112.273,USA: Michigan,reported_value,1
+PDS000012112.273,USA: NC,reported_value,2
+PDS000012112.273,USA: Nevada,reported_value,1
+PDS000012112.273,USA: Pittsburgh,reported_value,1
+PDS000012112.273,"USA: Pittsburgh, Pennsylvania",reported_value,1
+PDS000012112.273,"USA: UM Hospital, Miami, Florida",reported_value,2
+PDS000012112.273,"USA:Wisconsin, Madison",reported_value,1
+PDS000012112.273,Ukraine,reported_value,1
+PDS000012112.273,United Kingdom,reported_value,4
+PDS000012112.273,United Kingdom: Scotland,reported_value,1
+PDS000012112.273,not collected,explicit_missing_text,1
+PDS000015678.333,,blank,34
+PDS000015678.333,Australia,reported_value,1
+PDS000015678.333,Australia: Victoria,reported_value,1
+PDS000015678.333,Canada,reported_value,1
+PDS000015678.333,Canada: Ottawa,reported_value,3
+PDS000015678.333,Canada:BC,reported_value,1
+PDS000015678.333,China,reported_value,594
+PDS000015678.333,China: Anhui,reported_value,14
+PDS000015678.333,"China: Anhui, Hefei",reported_value,6
+PDS000015678.333,China: Beijing,reported_value,123
+PDS000015678.333,China: Bengbu,reported_value,2
+PDS000015678.333,China: Central China Fuwai Hospital of Zhengzhou University,reported_value,1
+PDS000015678.333,China: Chengdu,reported_value,37
+PDS000015678.333,"China: Chengdu, Sichuan",reported_value,688
+PDS000015678.333,China: Chongqing,reported_value,3
+PDS000015678.333,China: Chongzhou,reported_value,3
+PDS000015678.333,China: Fujian,reported_value,12
+PDS000015678.333,China: Fuzhou,reported_value,1
+PDS000015678.333,China: Gansu,reported_value,1
+PDS000015678.333,China: Guangdong,reported_value,13
+PDS000015678.333,"China: Guangdong, Shenzhen",reported_value,7
+PDS000015678.333,China: Guangzhou,reported_value,10
+PDS000015678.333,China: Guiyang,reported_value,21
+PDS000015678.333,China: Hangzhou,reported_value,16
+PDS000015678.333,China: Hefei,reported_value,2
+PDS000015678.333,China: Hengyang,reported_value,10
+PDS000015678.333,China: Hubei,reported_value,2
+PDS000015678.333,China: Hunan,reported_value,1
+PDS000015678.333,China: JiangSu,reported_value,5
+PDS000015678.333,China: Jiangsu,reported_value,18
+PDS000015678.333,"China: Jiangsu, Nanjing",reported_value,1
+PDS000015678.333,"China: Jiangsu, Suzhou",reported_value,4
+PDS000015678.333,"China: Jiangsu,Nanjing",reported_value,12
+PDS000015678.333,China: Jiangxi,reported_value,7
+PDS000015678.333,China: Jinhua,reported_value,8
+PDS000015678.333,China: Lianyungang,reported_value,1
+PDS000015678.333,China: Lishui,reported_value,2
+PDS000015678.333,"China: Meishan, Sichuan",reported_value,1
+PDS000015678.333,China: Nanchang,reported_value,10
+PDS000015678.333,China: Nanjing,reported_value,33
+PDS000015678.333,"China: Nanyang, Henan Province",reported_value,2
+PDS000015678.333,China: Neijiang,reported_value,6
+PDS000015678.333,China: Ningxia,reported_value,1
+PDS000015678.333,"China: Ningxia, Yinchuan",reported_value,9
+PDS000015678.333,China: Quzhou,reported_value,2
+PDS000015678.333,China: Shandong,reported_value,9
+PDS000015678.333,China: Shandong Qingdao,reported_value,2
+PDS000015678.333,China: Shanghai,reported_value,112
+PDS000015678.333,China: Shanxi,reported_value,5
+PDS000015678.333,China: Sichuan,reported_value,8
+PDS000015678.333,"China: Sichuan, Chengdu",reported_value,72
+PDS000015678.333,"China: Sichuan,Chengdu",reported_value,1
+PDS000015678.333,China: Taizhou,reported_value,6
+PDS000015678.333,China: Tianjin,reported_value,9
+PDS000015678.333,China: Urumqi,reported_value,1
+PDS000015678.333,China: Wenzhou,reported_value,1
+PDS000015678.333,China: Wuhan,reported_value,82
+PDS000015678.333,China: Xi'an,reported_value,3
+PDS000015678.333,China: Xiamen,reported_value,4
+PDS000015678.333,China: Xuzhou,reported_value,2
+PDS000015678.333,"China: Yibin, Sichuan",reported_value,2
+PDS000015678.333,China: Yunnan,reported_value,12
+PDS000015678.333,China: Zhejiang,reported_value,70
+PDS000015678.333,"China: Zhejiang, Hangzhou",reported_value,17
+PDS000015678.333,China: Zunyi,reported_value,5
+PDS000015678.333,China: qingdao,reported_value,2
+PDS000015678.333,China:Anhui,reported_value,4
+PDS000015678.333,China:Beijing,reported_value,36
+PDS000015678.333,China:Bengbu,reported_value,2
+PDS000015678.333,China:Chengdu,reported_value,1
+PDS000015678.333,"China:Chengdu, Sichuan",reported_value,3
+PDS000015678.333,China:Fujian,reported_value,17
+PDS000015678.333,China:Guangdong,reported_value,7
+PDS000015678.333,China:Guizhou,reported_value,2
+PDS000015678.333,China:Hangzhou,reported_value,10
+PDS000015678.333,China:Hebei,reported_value,7
+PDS000015678.333,China:Hefei,reported_value,1
+PDS000015678.333,China:Henan,reported_value,2
+PDS000015678.333,China:Hubei,reported_value,21
+PDS000015678.333,China:Hunan,reported_value,1
+PDS000015678.333,China:Jiangsu,reported_value,40
+PDS000015678.333,China:Jiangxi,reported_value,4
+PDS000015678.333,China:Kunming,reported_value,12
+PDS000015678.333,China:Luzhou,reported_value,11
+PDS000015678.333,China:Nanchang,reported_value,15
+PDS000015678.333,China:Nanjing,reported_value,1
+PDS000015678.333,China:Ningbo,reported_value,2
+PDS000015678.333,China:Shaanxi,reported_value,5
+PDS000015678.333,China:Shandong,reported_value,2
+PDS000015678.333,China:Shandong province,reported_value,1
+PDS000015678.333,China:Shanghai,reported_value,20
+PDS000015678.333,China:Shannxi,reported_value,7
+PDS000015678.333,China:Shenzhen,reported_value,98
+PDS000015678.333,China:Sichuan,reported_value,23
+PDS000015678.333,China:Suzhou,reported_value,21
+PDS000015678.333,China:Tissueanjin,reported_value,6
+PDS000015678.333,China:Wenzhou,reported_value,6
+PDS000015678.333,China:Wuhan,reported_value,3
+PDS000015678.333,China:Xiamen,reported_value,2
+PDS000015678.333,China:Yangzhou,reported_value,2
+PDS000015678.333,China:Yunnan,reported_value,8
+PDS000015678.333,China:Zhejiang,reported_value,14
+PDS000015678.333,China:Zhengzhou,reported_value,3
+PDS000015678.333,China:fuzhou,reported_value,1
+PDS000015678.333,China:xuzhou,reported_value,1
+PDS000015678.333,Hong Kong,reported_value,1
+PDS000015678.333,Japan,reported_value,1
+PDS000015678.333,South Korea: Seoul,reported_value,1
+PDS000015678.333,Spain,reported_value,1
+PDS000015678.333,Taiwan,reported_value,10
+PDS000015678.333,"USA: New York City, NY",reported_value,1
+PDS000015678.333,USA: Northeast,reported_value,1
+PDS000015678.333,USA: West,reported_value,1
+PDS000015678.333,missing: data agreement established pre-2023,explicit_missing_text,7
+PDS000015678.333,not collected,explicit_missing_text,11
+PDS000040355.84,,blank,244
+PDS000040355.84,Australia,reported_value,10
+PDS000040355.84,Australia: Victoria,reported_value,1
+PDS000040355.84,Australia:Victoria,reported_value,1
+PDS000040355.84,Canada: Ottawa,reported_value,2
+PDS000040355.84,Canada:Alberta,reported_value,1
+PDS000040355.84,China: Beijing,reported_value,12
+PDS000040355.84,China: Guangxi,reported_value,1
+PDS000040355.84,China: Wuxi,reported_value,2
+PDS000040355.84,China:Beijing,reported_value,1
+PDS000040355.84,China:Guangxi,reported_value,3
+PDS000040355.84,China:wuxi,reported_value,1
+PDS000040355.84,Denmark,reported_value,1
+PDS000040355.84,Japan:Hiroshima,reported_value,1
+PDS000040355.84,Japan:Osaka,reported_value,1
+PDS000040355.84,Netherlands,reported_value,1
+PDS000040355.84,Singapore,reported_value,11
+PDS000040355.84,South Korea: Seoul,reported_value,1
+PDS000040355.84,Taiwan,reported_value,24
+PDS000040355.84,Thailand:Bangkok,reported_value,1
+PDS000040355.84,USA,reported_value,17
+PDS000040355.84,United Kingdom,reported_value,2
+PDS000040355.84,Viet Nam,reported_value,114
+PDS000040355.84,Viet Nam: Hanoi,reported_value,12
+PDS000040355.84,Viet Nam: Ho Chi Minh,reported_value,1
+PDS000040355.84,Viet Nam: Ho Chi Minh City,reported_value,23
+PDS000040355.84,Viet Nam:Hanoi,reported_value,1
+PDS000040355.84,Viet Nam:Ho Chi Minh,reported_value,2
+PDS000041740.221,,blank,41
+PDS000041740.221,Australia,reported_value,1
+PDS000041740.221,Australia: NSW,reported_value,3
+PDS000041740.221,Bangladesh,reported_value,1
+PDS000041740.221,Belgium,reported_value,1
+PDS000041740.221,Brazil,reported_value,3
+PDS000041740.221,Brazil: CAMPINAS,reported_value,2
+PDS000041740.221,Brazil: Rio de Janeiro,reported_value,3
+PDS000041740.221,Canada: Ottawa,reported_value,1
+PDS000041740.221,Canada:Alberta,reported_value,1
+PDS000041740.221,Chile: Santiago,reported_value,15
+PDS000041740.221,China,reported_value,2
+PDS000041740.221,China: Anhui,reported_value,4
+PDS000041740.221,"China: Anhui, Hefei",reported_value,4
+PDS000041740.221,China: Beijing,reported_value,8
+PDS000041740.221,"China: Chengdu, Sichuan",reported_value,5
+PDS000041740.221,China: Guiyang,reported_value,1
+PDS000041740.221,China: Lu'an,reported_value,2
+PDS000041740.221,China: qingdao,reported_value,6
+PDS000041740.221,China:Beijing,reported_value,2
+PDS000041740.221,China:Zhengzhou,reported_value,1
+PDS000041740.221,Colombia,reported_value,1
+PDS000041740.221,Czech Republic: Ostrava,reported_value,2
+PDS000041740.221,Czech Republic: Pilsen,reported_value,1
+PDS000041740.221,Czech Republic: Prague,reported_value,1
+PDS000041740.221,Czechia,reported_value,4
+PDS000041740.221,Egypt: Cairo,reported_value,1
+PDS000041740.221,Fiji: Suva,reported_value,1
+PDS000041740.221,Finland,reported_value,2
+PDS000041740.221,France,reported_value,2
+PDS000041740.221,France: Caen,reported_value,1
+PDS000041740.221,Germany,reported_value,8
+PDS000041740.221,Germany:Berlin,reported_value,1
+PDS000041740.221,Ghana,reported_value,3
+PDS000041740.221,Guadeloupe,reported_value,3
+PDS000041740.221,Guatemala,reported_value,5
+PDS000041740.221,India,reported_value,2
+PDS000041740.221,Ireland,reported_value,1
+PDS000041740.221,Italy,reported_value,14
+PDS000041740.221,Italy: Bologna,reported_value,1
+PDS000041740.221,Italy: Pavia,reported_value,76
+PDS000041740.221,Japan,reported_value,22
+PDS000041740.221,Japan: Okayama,reported_value,1
+PDS000041740.221,Japan:Aichi,reported_value,2
+PDS000041740.221,"Japan:Chiba, Kamogawa",reported_value,5
+PDS000041740.221,Japan:Hiroshima,reported_value,2
+PDS000041740.221,Japan:Hyogo,reported_value,2
+PDS000041740.221,Japan:Kanagawa,reported_value,3
+PDS000041740.221,Japan:Kyoto,reported_value,1
+PDS000041740.221,Japan:Niigata,reported_value,1
+PDS000041740.221,Kenya,reported_value,1
+PDS000041740.221,Kenya: Kilifi,reported_value,2
+PDS000041740.221,Kenya: Malindi,reported_value,1
+PDS000041740.221,Luxembourg,reported_value,1
+PDS000041740.221,Malawi,reported_value,5
+PDS000041740.221,"Mexico: Guadalajara, Jalisco",reported_value,1
+PDS000041740.221,"Mexico: Leon, Guanajuato",reported_value,1
+PDS000041740.221,Mexico:Aguascalientes,reported_value,1
+PDS000041740.221,Morocco,reported_value,2
+PDS000041740.221,Netherlands,reported_value,15
+PDS000041740.221,Norway,reported_value,42
+PDS000041740.221,Norway: Bergen,reported_value,4
+PDS000041740.221,Peru,reported_value,2
+PDS000041740.221,Portugal,reported_value,2
+PDS000041740.221,Qatar:Doha,reported_value,3
+PDS000041740.221,Russia,reported_value,1
+PDS000041740.221,Russia: Nizhniy Novgorod,reported_value,1
+PDS000041740.221,Saudi Arabia,reported_value,11
+PDS000041740.221,Slovakia,reported_value,8
+PDS000041740.221,Slovenia,reported_value,1
+PDS000041740.221,South Africa,reported_value,33
+PDS000041740.221,South Africa: Cape Town,reported_value,1
+PDS000041740.221,South Africa: Johannesburg,reported_value,3
+PDS000041740.221,Spain,reported_value,7
+PDS000041740.221,Spain: Ciudad Real,reported_value,1
+PDS000041740.221,Spain:Santander,reported_value,1
+PDS000041740.221,USA,reported_value,83
+PDS000041740.221,"USA: Ann Arbor, Michigan",reported_value,2
+PDS000041740.221,USA: Boston,reported_value,2
+PDS000041740.221,USA: California,reported_value,3
+PDS000041740.221,USA: Florida,reported_value,3
+PDS000041740.221,USA: Houston,reported_value,3
+PDS000041740.221,"USA: Houston, TX",reported_value,1
+PDS000041740.221,"USA: Maricopa County, Arizona",reported_value,1
+PDS000041740.221,USA: New Hampshire,reported_value,2
+PDS000041740.221,USA: New York,reported_value,1
+PDS000041740.221,"USA: New York City, NY",reported_value,5
+PDS000041740.221,"USA: New York, Monroe County",reported_value,1
+PDS000041740.221,USA: Philadelphia,reported_value,2
+PDS000041740.221,USA: Pittsburgh,reported_value,1
+PDS000041740.221,"USA: Pittsburgh, PA",reported_value,3
+PDS000041740.221,"USA: Pittsburgh, Pennsylvania",reported_value,9
+PDS000041740.221,"USA: Travis County, Texas",reported_value,3
+PDS000041740.221,USA: Wyoming,reported_value,2
+PDS000041740.221,USA:Boston,reported_value,7
+PDS000041740.221,USA:GA,reported_value,1
+PDS000041740.221,USA:NC,reported_value,1
+PDS000041740.221,USA:OK,reported_value,2
+PDS000041740.221,USA:TX,reported_value,2
+PDS000041740.221,United Kingdom,reported_value,5
+PDS000041740.221,Viet Nam,reported_value,6
+PDS000041740.221,not collected,explicit_missing_text,1
+PDS000045585.70,USA,reported_value,145
+PDS000045585.70,USA: Durham,reported_value,1
+PDS000045585.70,"USA: Durham, NC",reported_value,8
+PDS000045585.70,USA: Midwest,reported_value,1
+PDS000045585.70,USA: North Carolina,reported_value,64
+PDS000045585.70,USA: North Dakota,reported_value,1
+PDS000045585.70,USA: Northeast,reported_value,1
+PDS000045585.70,USA: PA,reported_value,1
+PDS000045585.70,USA: Pittsburgh,reported_value,3
+PDS000045585.70,"USA: Pittsburgh, PA",reported_value,3
+PDS000045585.70,"USA: Pittsburgh, Pennsylvania",reported_value,1
+PDS000045585.70,USA: South,reported_value,4
+PDS000045585.70,USA: Virginia,reported_value,70
+PDS000045585.70,"USA: Virginia, Charlottesville",reported_value,3
+PDS000045585.70,USA:Maryland,reported_value,4
+PDS000046910.132,,blank,63
+PDS000046910.132,Argentina,reported_value,3
+PDS000046910.132,Argentina: Buenos Aires,reported_value,1
+PDS000046910.132,Argentina: Cordoba,reported_value,1
+PDS000046910.132,Argentina: Tucuman,reported_value,1
+PDS000046910.132,Argentina:Buenos Aires,reported_value,2
+PDS000046910.132,Australia: Victoria,reported_value,1
+PDS000046910.132,Australia:Queensland,reported_value,1
+PDS000046910.132,Austria,reported_value,3
+PDS000046910.132,Brazil,reported_value,21
+PDS000046910.132,Brazil: BELEM,reported_value,2
+PDS000046910.132,Brazil: Botucatu,reported_value,1
+PDS000046910.132,Brazil: Curitiba,reported_value,1
+PDS000046910.132,Brazil: Jau,reported_value,1
+PDS000046910.132,Brazil: Manaus,reported_value,3
+PDS000046910.132,"Brazil: Para, Belem",reported_value,1
+PDS000046910.132,Brazil: Roraima,reported_value,3
+PDS000046910.132,Brazil: SAO PAULO,reported_value,8
+PDS000046910.132,Brazil: Sao Paulo,reported_value,9
+PDS000046910.132,Brazil: Sorocaba,reported_value,1
+PDS000046910.132,Brazil:CAMPINAS,reported_value,12
+PDS000046910.132,Brazil:MAUA,reported_value,1
+PDS000046910.132,Cambodia,reported_value,2
+PDS000046910.132,Cambodia: Battambang,reported_value,1
+PDS000046910.132,Cambodia: Siem Reap province,reported_value,1
+PDS000046910.132,Canada,reported_value,1
+PDS000046910.132,Canada: Ottawa,reported_value,5
+PDS000046910.132,Canada:Alberta,reported_value,2
+PDS000046910.132,Chile,reported_value,2
+PDS000046910.132,"Chile: Antofagasta, Hospital Regional de Antofagasta",reported_value,3
+PDS000046910.132,Chile: Curico,reported_value,1
+PDS000046910.132,Chile: Metropolitan Region,reported_value,1
+PDS000046910.132,Chile: Santiago,reported_value,11
+PDS000046910.132,China,reported_value,6
+PDS000046910.132,"China: Anhui, Hefei",reported_value,2
+PDS000046910.132,China: Beijing,reported_value,7
+PDS000046910.132,China: Nanjing,reported_value,4
+PDS000046910.132,"China: Sichuan, Chengdu",reported_value,3
+PDS000046910.132,China: Zhengzhou,reported_value,1
+PDS000046910.132,China:Hangzhou,reported_value,1
+PDS000046910.132,China:Hebei,reported_value,22
+PDS000046910.132,China:Jiangsu,reported_value,4
+PDS000046910.132,Greece,reported_value,1
+PDS000046910.132,Greece: Athens,reported_value,2
+PDS000046910.132,Ireland,reported_value,8
+PDS000046910.132,Japan,reported_value,2
+PDS000046910.132,Malta,reported_value,8
+PDS000046910.132,Norway,reported_value,2
+PDS000046910.132,Oman,reported_value,7
+PDS000046910.132,Paraguay,reported_value,14
+PDS000046910.132,Peru,reported_value,9
+PDS000046910.132,Peru: Lima,reported_value,8
+PDS000046910.132,Peru:Lima,reported_value,1
+PDS000046910.132,Saudi Arabia: Riyadh,reported_value,1
+PDS000046910.132,Singapore,reported_value,13
+PDS000046910.132,Spain,reported_value,3
+PDS000046910.132,"Spain: A Coruna, Galicia",reported_value,1
+PDS000046910.132,Sweden,reported_value,1
+PDS000046910.132,Switzerland,reported_value,1
+PDS000046910.132,Thailand,reported_value,21
+PDS000046910.132,Thailand: Bangkok,reported_value,3
+PDS000046910.132,Thailand: Chonburi,reported_value,2
+PDS000046910.132,Thailand: Nakhon Pathom,reported_value,2
+PDS000046910.132,Thailand: Nakhon Sawan,reported_value,1
+PDS000046910.132,Thailand: Pattani,reported_value,4
+PDS000046910.132,Thailand: Phetchabun,reported_value,1
+PDS000046910.132,Thailand: Songkhla,reported_value,1
+PDS000046910.132,Thailand:Bangkok,reported_value,10
+PDS000046910.132,Thailand:Nakhon Phanom,reported_value,12
+PDS000046910.132,Thailand:Roi Et,reported_value,9
+PDS000046910.132,Thailand:Sakon Nakhon,reported_value,40
+PDS000046910.132,Thailand:Surat Thani,reported_value,6
+PDS000046910.132,Thailand:Surin,reported_value,5
+PDS000046910.132,Thailand:Udon Thani,reported_value,5
+PDS000046910.132,USA,reported_value,6
+PDS000046910.132,USA: California,reported_value,1
+PDS000046910.132,USA: Chicago,reported_value,1
+PDS000046910.132,"USA: Chicago, IL",reported_value,1
+PDS000046910.132,USA: Massachusetts,reported_value,1
+PDS000046910.132,United Kingdom,reported_value,15
+PDS000046910.132,Viet Nam,reported_value,35
+PDS000046910.132,Viet Nam: Hanoi,reported_value,7
+PDS000046910.132,Viet Nam: Ho Chi Minh City,reported_value,1
+PDS000046910.132,Viet Nam:Hanoi,reported_value,13
+PDS000046910.132,restricted access,explicit_missing_text,1
+PDS000052089.303,,blank,2
+PDS000052089.303,Germany,reported_value,3
+PDS000052089.303,USA,reported_value,791
+PDS000052089.303,"USA: NY, New York City",reported_value,18
+PDS000052089.303,USA:DE,reported_value,7
+PDS000052089.303,USA:Delaware,reported_value,3
+PDS000052089.303,USA:FL,reported_value,1
+PDS000052089.303,USA:MD,reported_value,2
+PDS000052089.303,USA:NJ,reported_value,2
+PDS000052089.303,United Kingdom,reported_value,4
+PDS000052089.303,not collected,explicit_missing_text,1
+PDS000052355.154,,blank,3
+PDS000052355.154,USA,reported_value,73
+PDS000052355.154,"USA: Baltimore, MD",reported_value,1
+PDS000052355.154,USA: CA,reported_value,83
+PDS000052355.154,USA: California,reported_value,392
+PDS000052355.154,"USA: California, Los Angeles County",reported_value,11
+PDS000052355.154,"USA: California, UC San Diego Health",reported_value,1
+PDS000052355.154,"USA: Irvine, CA",reported_value,1
+PDS000052355.154,USA: Massachusetts,reported_value,12
+PDS000052355.154,"USA: Massachusetts, Boston",reported_value,1
+PDS000052355.154,USA: Nevada,reported_value,5
+PDS000052355.154,USA: Northeast,reported_value,1
+PDS000052355.154,"USA: Santa Clara County, CA",reported_value,35
+PDS000052355.154,"USA: Torrance, CA",reported_value,5
+PDS000052355.154,USA: West,reported_value,8
+PDS000052355.154,USA:CA,reported_value,1
+PDS000052355.154,USA:California,reported_value,19
+PDS000052355.154,not collected,explicit_missing_text,1
+PDS000060581.92,,blank,18
+PDS000060581.92,Australia,reported_value,8
+PDS000060581.92,Australia: Victoria,reported_value,6
+PDS000060581.92,Belgium,reported_value,1
+PDS000060581.92,Denmark,reported_value,2
+PDS000060581.92,Egypt,reported_value,1
+PDS000060581.92,France,reported_value,14
+PDS000060581.92,Georgia,reported_value,1
+PDS000060581.92,Germany,reported_value,2
+PDS000060581.92,India,reported_value,6
+PDS000060581.92,India: Cochin,reported_value,1
+PDS000060581.92,India: Gujarat,reported_value,2
+PDS000060581.92,India:New Delhi,reported_value,1
+PDS000060581.92,Netherlands,reported_value,12
+PDS000060581.92,New Zealand,reported_value,1
+PDS000060581.92,Norway,reported_value,2
+PDS000060581.92,Oman,reported_value,1
+PDS000060581.92,Pakistan,reported_value,5
+PDS000060581.92,Pakistan: Islamabad,reported_value,1
+PDS000060581.92,Qatar:Doha,reported_value,4
+PDS000060581.92,Saudi Arabia,reported_value,191
+PDS000060581.92,Saudi Arabia: Riyadh,reported_value,13
+PDS000060581.92,Singapore,reported_value,1
+PDS000060581.92,Tunisia: Sfax,reported_value,1
+PDS000060581.92,Turkey,reported_value,40
+PDS000060581.92,Turkey: Ankara,reported_value,36
+PDS000060581.92,Turkey: Istanbul,reported_value,31
+PDS000060581.92,Turkey: Kayseri,reported_value,2
+PDS000060581.92,UAE,reported_value,1
+PDS000060581.92,USA,reported_value,14
+PDS000123673.237,USA,reported_value,464
+PDS000123673.237,"USA: Apache County, Arizona",reported_value,2
+PDS000123673.237,USA: Arizona,reported_value,74
+PDS000123673.237,USA: California,reported_value,1
+PDS000123673.237,USA: Florida,reported_value,1
+PDS000123673.237,"USA: Gila County, Arizona",reported_value,2
+PDS000123673.237,"USA: Maricopa County, Arizona",reported_value,197
+PDS000123673.237,"USA: Pima County, Arizona",reported_value,3
+PDS000123673.237,USA: Wyoming,reported_value,1
+PDS000123673.237,"USA: Yavapai County, Arizona",reported_value,1
+PDS000123673.237,"USA: Yuma County, Arizona",reported_value,1
+PDS000123673.237,USA:Boston,reported_value,1
+PDS000235927.14,,blank,128
+PDS000235927.14,Australia,reported_value,16
+PDS000235927.14,Australia: Brisbane,reported_value,1
+PDS000235927.14,Australia: New South Wales,reported_value,1
+PDS000235927.14,Australia: Victoria,reported_value,27
+PDS000235927.14,Austria,reported_value,2
+PDS000235927.14,Belgium,reported_value,2
+PDS000235927.14,Bulgaria,reported_value,15
+PDS000235927.14,Bulgaria: Sofia,reported_value,1
+PDS000235927.14,Canada,reported_value,1
+PDS000235927.14,Canada: Ottawa,reported_value,9
+PDS000235927.14,Canada: Toronto,reported_value,5
+PDS000235927.14,Croatia,reported_value,1
+PDS000235927.14,Denmark,reported_value,2
+PDS000235927.14,Finland,reported_value,2
+PDS000235927.14,France,reported_value,3
+PDS000235927.14,France: Kremlin-Bicetre,reported_value,1
+PDS000235927.14,Germany,reported_value,46
+PDS000235927.14,Germany: Berlin,reported_value,1
+PDS000235927.14,Germany: Frankfurt,reported_value,1
+PDS000235927.14,Germany: Hesse,reported_value,1
+PDS000235927.14,Germany: Jena,reported_value,12
+PDS000235927.14,Germany: Leipzig,reported_value,139
+PDS000235927.14,Germany: North-Rhine Westphalia,reported_value,1
+PDS000235927.14,Germany: Thueringia,reported_value,1
+PDS000235927.14,Greece,reported_value,185
+PDS000235927.14,Greece: Athens,reported_value,15
+PDS000235927.14,Greece: Corfu,reported_value,1
+PDS000235927.14,Greece: HERAKLION,reported_value,1
+PDS000235927.14,Greece: Kozani,reported_value,1
+PDS000235927.14,Greece:Athens,reported_value,14
+PDS000235927.14,Guadeloupe,reported_value,2
+PDS000235927.14,Ireland,reported_value,3
+PDS000235927.14,Ireland:Dublin,reported_value,1
+PDS000235927.14,Italy,reported_value,38
+PDS000235927.14,Italy: Milan,reported_value,1
+PDS000235927.14,"Italy: Northern Italy, Genova",reported_value,1
+PDS000235927.14,Macedonia,reported_value,2
+PDS000235927.14,Netherlands,reported_value,23
+PDS000235927.14,Netherlands: Breda,reported_value,11
+PDS000235927.14,Norway,reported_value,7
+PDS000235927.14,Spain,reported_value,1
+PDS000235927.14,Switzerland,reported_value,13
+PDS000235927.14,Switzerland:Geneva,reported_value,2
+PDS000235927.14,USA,reported_value,3
+PDS000235927.14,"USA: California, Davis",reported_value,1
+PDS000235927.14,USA: Michigan,reported_value,2
+PDS000235927.14,USA: North Carolina,reported_value,1
+PDS000235927.14,United Kingdom,reported_value,23
+PDS000235927.14,"United Kingdom (England, Wales & N. Ireland)",reported_value,3
+PDS000235927.14,United Kingdom: (Scotland),reported_value,1
+PDS000235927.14,United Kingdom: Ashford,reported_value,1
+PDS000235927.14,United Kingdom: Belfast,reported_value,1
+PDS000235927.14,United Kingdom: Blackpool,reported_value,3
+PDS000235927.14,United Kingdom: Dumfries,reported_value,1
+PDS000235927.14,United Kingdom: Furness,reported_value,2
+PDS000235927.14,United Kingdom: Inverness,reported_value,1
+PDS000235927.14,United Kingdom: Ipswich,reported_value,1
+PDS000235927.14,United Kingdom: Lancaster,reported_value,2
+PDS000235927.14,United Kingdom: Leeds,reported_value,1
+PDS000235927.14,United Kingdom: Limerick,reported_value,1
+PDS000235927.14,United Kingdom: London,reported_value,4
+PDS000235927.14,United Kingdom: Manchester,reported_value,2
+PDS000235927.14,United Kingdom: Middlesbrough,reported_value,1
+PDS000235927.14,United Kingdom: Newcastle upon Tyne,reported_value,1
+PDS000235927.14,United Kingdom: Oxford,reported_value,1
+PDS000235927.14,United Kingdom: Poole,reported_value,1
+PDS000235927.14,United Kingdom: Salisbury,reported_value,1
+PDS000235927.14,United Kingdom: Warrington,reported_value,7
+PDS000235927.14,not provided,explicit_missing_text,15
+PDS000247524.11,,blank,1
+PDS000247524.11,China,reported_value,168
+PDS000247524.11,China: Anhui,reported_value,1
+PDS000247524.11,China: Beijing,reported_value,2
+PDS000247524.11,China: Central China Fuwai Hospital of Zhengzhou University,reported_value,1
+PDS000247524.11,"China: Chengdu, Sichuan",reported_value,28
+PDS000247524.11,China: Fujian,reported_value,2
+PDS000247524.11,China: Guangzhou,reported_value,4
+PDS000247524.11,China: Hangzhou,reported_value,6
+PDS000247524.11,China: Hengyang,reported_value,1
+PDS000247524.11,China: Hunan province,reported_value,1
+PDS000247524.11,China: Huzhou,reported_value,2
+PDS000247524.11,China: Jinhua,reported_value,3
+PDS000247524.11,China: Nanchang,reported_value,2
+PDS000247524.11,China: Nanjing,reported_value,2
+PDS000247524.11,China: Shanghai,reported_value,5
+PDS000247524.11,China: Wenzhou,reported_value,4
+PDS000247524.11,China: Zhejiang,reported_value,24
+PDS000247524.11,China: Zhejiang Hangzhou,reported_value,1
+PDS000247524.11,"China: Zhejiang, Hangzhou",reported_value,2
+PDS000247524.11,China: Zhengzhou,reported_value,5
+PDS000247524.11,China:Fujian,reported_value,1
+PDS000247524.11,China:Guangdong,reported_value,1
+PDS000247524.11,China:Hangzhou,reported_value,1
+PDS000247524.11,China:Hebei,reported_value,1
+PDS000247524.11,China:Ningbo,reported_value,6
+PDS000247524.11,China:Qingdao,reported_value,1
+PDS000247524.11,China:Shandong province,reported_value,1
+PDS000247524.11,China:Shanghai,reported_value,8
+PDS000247524.11,China:Suzhou,reported_value,3
+PDS000247524.11,China:Wenzhou,reported_value,1
+PDS000247524.11,China:Zhejiang,reported_value,1
+PDS000247524.11,China:shao xing,reported_value,1
+PDS000247524.11,China:shaoxing,reported_value,1
+PDS000247524.11,Hong Kong,reported_value,1
+PDS000247524.11,New Zealand,reported_value,1
+PDS000247524.11,not collected,explicit_missing_text,2
+PDS000267523.25,Australia,reported_value,1
+PDS000267523.25,Bangladesh: Dhaka,reported_value,1
+PDS000267523.25,Canada,reported_value,1
+PDS000267523.25,Canada: Montreal,reported_value,2
+PDS000267523.25,Canada: Ottawa,reported_value,6
+PDS000267523.25,Denmark,reported_value,2
+PDS000267523.25,Egypt,reported_value,8
+PDS000267523.25,Egypt: Cairo,reported_value,3
+PDS000267523.25,Gaza Strip,reported_value,1
+PDS000267523.25,Ireland,reported_value,5
+PDS000267523.25,Italy: Rome,reported_value,1
+PDS000267523.25,Lebanon: Beirut,reported_value,1
+PDS000267523.25,Netherlands,reported_value,4
+PDS000267523.25,Pakistan:Hyderabaad,reported_value,3
+PDS000267523.25,Qatar:Doha,reported_value,1
+PDS000267523.25,Saudi Arabia,reported_value,8
+PDS000267523.25,Switzerland,reported_value,1
+PDS000267523.25,Tunisia: Sfax,reported_value,1
+PDS000267523.25,USA,reported_value,790
+PDS000267523.25,USA: Arizona,reported_value,113
+PDS000267523.25,USA: California,reported_value,14
+PDS000267523.25,"USA: California, Los Angeles County",reported_value,1
+PDS000267523.25,"USA: Charlottesville, Virginia",reported_value,1
+PDS000267523.25,"USA: Coconino County, Arizona",reported_value,5
+PDS000267523.25,USA: Florida,reported_value,3
+PDS000267523.25,"USA: Gila County, Arizona",reported_value,3
+PDS000267523.25,"USA: Maricopa County, Arizona",reported_value,273
+PDS000267523.25,"USA: NY, New York City",reported_value,1
+PDS000267523.25,"USA: Pima County, Arizona",reported_value,11
+PDS000267523.25,USA: Pittsburgh,reported_value,1
+PDS000267523.25,"USA: Pittsburgh, Pennsylvania",reported_value,2
+PDS000267523.25,USA:Boston,reported_value,1
+PDS000267523.25,United Kingdom: England,reported_value,5
+PDS000267523.25,not collected,explicit_missing_text,1
+PDS000270859.7,,blank,3
+PDS000270859.7,China,reported_value,42
+PDS000270859.7,China: Anhui,reported_value,8
+PDS000270859.7,"China: Anhui, Hefei",reported_value,4
+PDS000270859.7,China: Beijing,reported_value,7
+PDS000270859.7,China: Bengbu,reported_value,4
+PDS000270859.7,China: Changsha,reported_value,1
+PDS000270859.7,China: Chengdu,reported_value,2
+PDS000270859.7,"China: Chengdu, Sichuan",reported_value,364
+PDS000270859.7,China: Children's hospital of Fudan University,reported_value,1
+PDS000270859.7,China: Chongzhou,reported_value,8
+PDS000270859.7,China: Guangdong,reported_value,1
+PDS000270859.7,"China: Guangdong, Shenzhen",reported_value,1
+PDS000270859.7,China: Guangzhou,reported_value,5
+PDS000270859.7,China: Guizhou,reported_value,9
+PDS000270859.7,China: Hangzhou,reported_value,3
+PDS000270859.7,China: Henan,reported_value,2
+PDS000270859.7,China: Henan Province,reported_value,1
+PDS000270859.7,China: Hubei,reported_value,3
+PDS000270859.7,China: Hunan,reported_value,11
+PDS000270859.7,China: Huzhou,reported_value,13
+PDS000270859.7,China: Jiangsu,reported_value,5
+PDS000270859.7,China: Nanjing,reported_value,37
+PDS000270859.7,China: Neijiang,reported_value,2
+PDS000270859.7,China: Puyang,reported_value,13
+PDS000270859.7,China: Shanghai,reported_value,3
+PDS000270859.7,China: Wenzhou,reported_value,1
+PDS000270859.7,China: Wuhan,reported_value,17
+PDS000270859.7,China: Xuzhou,reported_value,1
+PDS000270859.7,China: Yunnan,reported_value,3
+PDS000270859.7,China: Zhejiang,reported_value,9
+PDS000270859.7,China: Zhengzhou,reported_value,36
+PDS000270859.7,China: Zunyi,reported_value,13
+PDS000270859.7,China:Anqing,reported_value,1
+PDS000270859.7,China:Beijing,reported_value,2
+PDS000270859.7,China:Bengbu,reported_value,19
+PDS000270859.7,China:Chengdu,reported_value,2
+PDS000270859.7,China:Chongqing,reported_value,3
+PDS000270859.7,China:Guangdong,reported_value,1
+PDS000270859.7,China:Guizhou,reported_value,4
+PDS000270859.7,China:Hangzhou,reported_value,4
+PDS000270859.7,China:Hebei,reported_value,2
+PDS000270859.7,China:Hefei,reported_value,2
+PDS000270859.7,China:Huainan,reported_value,5
+PDS000270859.7,China:Hubei,reported_value,2
+PDS000270859.7,China:Hunan,reported_value,2
+PDS000270859.7,China:Huzhou,reported_value,1
+PDS000270859.7,China:Jiangsu,reported_value,9
+PDS000270859.7,China:Kunming,reported_value,4
+PDS000270859.7,China:Luan,reported_value,1
+PDS000270859.7,China:Luzhou,reported_value,13
+PDS000270859.7,China:Nanchang,reported_value,2
+PDS000270859.7,China:Nanjing,reported_value,3
+PDS000270859.7,China:ShangHai,reported_value,2
+PDS000270859.7,China:Shanghai,reported_value,2
+PDS000270859.7,China:Sichuan,reported_value,5
+PDS000270859.7,China:Suzhou,reported_value,5
+PDS000270859.7,China:Wuhan,reported_value,1
+PDS000270859.7,China:Wuhu,reported_value,2
+PDS000270859.7,China:Xinjiang,reported_value,1
+PDS000270859.7,China:Xuzhou,reported_value,1
+PDS000270859.7,China:Yangzhou,reported_value,6
+PDS000270859.7,China:Zhejiang,reported_value,2
+PDS000270859.7,China:Zhengzhou,reported_value,5
+PDS000270859.7,China:kunming,reported_value,1
+PDS000270859.7,China:shanghai,reported_value,1
+PDS000270859.7,China:xuzhou,reported_value,2
+PDS000270859.7,USA,reported_value,1
+PDS000270859.7,missing: data agreement established pre-2023,explicit_missing_text,10
+PDS000270859.7,not collected,explicit_missing_text,13
+PDS000273025.16,,blank,68
+PDS000273025.16,China,reported_value,1776
+PDS000273025.16,China: Anhui,reported_value,59
+PDS000273025.16,"China: Anhui, Hefei",reported_value,14
+PDS000273025.16,China: Beijing,reported_value,368
+PDS000273025.16,China: Beijing city,reported_value,6
+PDS000273025.16,China: Bengbu,reported_value,1
+PDS000273025.16,China: Central China Fuwai Hospital of Zhengzhou University,reported_value,6
+PDS000273025.16,China: Chengdu,reported_value,1
+PDS000273025.16,"China: Chengdu, Sichuan",reported_value,252
+PDS000273025.16,China: Children's hospital of Fudan University,reported_value,12
+PDS000273025.16,China: Chongqing,reported_value,5
+PDS000273025.16,China: Chongzhou,reported_value,1
+PDS000273025.16,"China: Dazhou, Sichuan",reported_value,1
+PDS000273025.16,"China: Fuzhou, Fujian",reported_value,2
+PDS000273025.16,China: Gansu,reported_value,9
+PDS000273025.16,China: Guangdong,reported_value,2
+PDS000273025.16,"China: Guangdong, Shenzhen",reported_value,1
+PDS000273025.16,China: Guangxi,reported_value,1
+PDS000273025.16,China: Guangzhou,reported_value,9
+PDS000273025.16,China: Guizhou,reported_value,1
+PDS000273025.16,China: Hainan,reported_value,1
+PDS000273025.16,China: Hangzhou,reported_value,193
+PDS000273025.16,"China: Hangzhou, Zhejiang Province",reported_value,2
+PDS000273025.16,China: HeBei,reported_value,1
+PDS000273025.16,China: Hebei,reported_value,5
+PDS000273025.16,China: Hefei,reported_value,5
+PDS000273025.16,China: Heilongjiang,reported_value,1
+PDS000273025.16,China: Henan,reported_value,26
+PDS000273025.16,China: Huhhot,reported_value,3
+PDS000273025.16,China: Hunan,reported_value,49
+PDS000273025.16,China: Hunan province,reported_value,1
+PDS000273025.16,China: Huzhou,reported_value,9
+PDS000273025.16,China: JiangSu,reported_value,1
+PDS000273025.16,China: Jiangsu,reported_value,15
+PDS000273025.16,China: Jiangxi,reported_value,125
+PDS000273025.16,China: Jiaozuo,reported_value,1
+PDS000273025.16,China: Jinan,reported_value,24
+PDS000273025.16,China: Jinhua,reported_value,43
+PDS000273025.16,China: Liaoning,reported_value,1
+PDS000273025.16,China: Lu'an,reported_value,3
+PDS000273025.16,China: Nanchang,reported_value,27
+PDS000273025.16,China: Nanjing,reported_value,136
+PDS000273025.16,China: Neijiang,reported_value,2
+PDS000273025.16,China: Neimenggu,reported_value,2
+PDS000273025.16,China: Ningbo,reported_value,19
+PDS000273025.16,China: Ningxia,reported_value,4
+PDS000273025.16,China: Puyang,reported_value,1
+PDS000273025.16,China: Qingdao,reported_value,5
+PDS000273025.16,China: Shandong,reported_value,29
+PDS000273025.16,"China: Shandong, Jinan",reported_value,1
+PDS000273025.16,"China: Shandong, Tai'an",reported_value,9
+PDS000273025.16,China: Shanghai,reported_value,118
+PDS000273025.16,China: Shanxi,reported_value,8
+PDS000273025.16,China: Shaoxing,reported_value,5
+PDS000273025.16,China: Shenyang,reported_value,2
+PDS000273025.16,China: Suzhou,reported_value,3
+PDS000273025.16,China: Taian City Central Hospital,reported_value,5
+PDS000273025.16,China: Taian Maternity and Child Care Hospital,reported_value,1
+PDS000273025.16,China: Tianjin,reported_value,2
+PDS000273025.16,China: Urumqi,reported_value,9
+PDS000273025.16,China: Wenzhou,reported_value,36
+PDS000273025.16,"China: Wenzhou, Zhejiang",reported_value,1
+PDS000273025.16,China: Wuhan,reported_value,5
+PDS000273025.16,China: Wuxi,reported_value,6
+PDS000273025.16,China: Xinjiang,reported_value,4
+PDS000273025.16,China: Xuzhou,reported_value,6
+PDS000273025.16,China: Yancheng,reported_value,3
+PDS000273025.16,China: Yueyang,reported_value,1
+PDS000273025.16,China: Yunnan,reported_value,20
+PDS000273025.16,"China: Yunnan, Kunming",reported_value,1
+PDS000273025.16,China: Zhejiang,reported_value,363
+PDS000273025.16,"China: Zhejiang, Hangzhou",reported_value,50
+PDS000273025.16,China: Zhengzhou,reported_value,40
+PDS000273025.16,China: chongqing,reported_value,2
+PDS000273025.16,China: jiamusi,reported_value,1
+PDS000273025.16,China: qingdao,reported_value,11
+PDS000273025.16,China: zhejiang,reported_value,5
+PDS000273025.16,"China:69 Yongding Road, Haidian District, Beijing",reported_value,1
+PDS000273025.16,China:Anhui,reported_value,13
+PDS000273025.16,China:Beijing,reported_value,171
+PDS000273025.16,China:Bengbu,reported_value,20
+PDS000273025.16,China:Fujian,reported_value,1
+PDS000273025.16,China:Fuyang,reported_value,3
+PDS000273025.16,China:Guangdong,reported_value,4
+PDS000273025.16,China:Hangzhou,reported_value,106
+PDS000273025.16,China:Hebei,reported_value,74
+PDS000273025.16,China:Hefei,reported_value,3
+PDS000273025.16,China:Heilongjiang,reported_value,4
+PDS000273025.16,China:Henan,reported_value,10
+PDS000273025.16,China:Hohhot,reported_value,1
+PDS000273025.16,China:Huainan,reported_value,1
+PDS000273025.16,China:Hubei,reported_value,5
+PDS000273025.16,China:Hunan,reported_value,124
+PDS000273025.16,China:Huzhou,reported_value,4
+PDS000273025.16,China:Inner mongolia,reported_value,1
+PDS000273025.16,China:Jiangsu,reported_value,39
+PDS000273025.16,China:Jiangxi,reported_value,9
+PDS000273025.16,China:Jilin,reported_value,2
+PDS000273025.16,China:Jinhua,reported_value,2
+PDS000273025.16,China:Kunming,reported_value,4
+PDS000273025.16,China:Liaoning,reported_value,3
+PDS000273025.16,China:Luan,reported_value,4
+PDS000273025.16,China:Luoyang,reported_value,1
+PDS000273025.16,China:Luzhou,reported_value,7
+PDS000273025.16,China:Nanchang,reported_value,67
+PDS000273025.16,China:Ningbo,reported_value,52
+PDS000273025.16,China:Ningxia,reported_value,1
+PDS000273025.16,China:Qingdao,reported_value,2
+PDS000273025.16,"China:Ruijin Hospital, Shanghai Jiao Tong University School of Medicine",reported_value,4
+PDS000273025.16,China:Shandong,reported_value,2
+PDS000273025.16,China:Shandong province,reported_value,16
+PDS000273025.16,China:ShangHai,reported_value,16
+PDS000273025.16,China:Shanghai,reported_value,95
+PDS000273025.16,China:Shanxi,reported_value,1
+PDS000273025.16,China:Shenzhen,reported_value,1
+PDS000273025.16,China:Shijiazhuang,reported_value,3
+PDS000273025.16,China:Sichuan,reported_value,6
+PDS000273025.16,China:Suzhou,reported_value,45
+PDS000273025.16,China:Tianjin,reported_value,3
+PDS000273025.16,China:Tissueanjin,reported_value,1
+PDS000273025.16,China:Wenzhou,reported_value,52
+PDS000273025.16,China:Wuhan,reported_value,1
+PDS000273025.16,China:Xinjiang,reported_value,9
+PDS000273025.16,China:Yangzhou,reported_value,22
+PDS000273025.16,China:Yunnan,reported_value,2
+PDS000273025.16,China:Zhangjiakou,reported_value,23
+PDS000273025.16,China:Zhejiang,reported_value,275
+PDS000273025.16,China:Zhejiang Province,reported_value,3
+PDS000273025.16,China:Zhengzhou,reported_value,3
+PDS000273025.16,China:gansu,reported_value,4
+PDS000273025.16,China:nanjing,reported_value,1
+PDS000273025.16,China:shandong,reported_value,1
+PDS000273025.16,China:shanghai,reported_value,17
+PDS000273025.16,China:xuzhou,reported_value,5
+PDS000273025.16,France,reported_value,2
+PDS000273025.16,Japan,reported_value,1
+PDS000273025.16,UAE,reported_value,1
+PDS000273025.16,USA,reported_value,3
+PDS000273025.16,USA: Northeast,reported_value,1
+PDS000273025.16,USA: South,reported_value,1
+PDS000273025.16,USA:Northeast,reported_value,1
+PDS000273025.16,missing: data agreement established pre-2023,explicit_missing_text,7
+PDS000273025.16,not collected,explicit_missing_text,25
+PDS000278208.3,,blank,31
+PDS000278208.3,China,reported_value,557
+PDS000278208.3,China: Anhui,reported_value,20
+PDS000278208.3,"China: Anhui, Hefei",reported_value,7
+PDS000278208.3,"China: Bazhong, Sichuan",reported_value,1
+PDS000278208.3,China: Beijing,reported_value,238
+PDS000278208.3,"China: Beijing, Peking University People's Hospital",reported_value,32
+PDS000278208.3,China: Central China Fuwai Hospital of Zhengzhou University,reported_value,1
+PDS000278208.3,China: Chengdu,reported_value,9
+PDS000278208.3,"China: Chengdu, Sichuan",reported_value,184
+PDS000278208.3,China: Chongqing,reported_value,2
+PDS000278208.3,China: Dalian,reported_value,35
+PDS000278208.3,China: Fujian,reported_value,13
+PDS000278208.3,China: Fujian Province,reported_value,5
+PDS000278208.3,China: Fuzhou,reported_value,8
+PDS000278208.3,China: Gansu,reported_value,2
+PDS000278208.3,China: Guangdong,reported_value,11
+PDS000278208.3,"China: Guangdong, Shenzhen",reported_value,1
+PDS000278208.3,China: Guangzhou,reported_value,19
+PDS000278208.3,China: Hanghzhou,reported_value,12
+PDS000278208.3,China: Hangzhou,reported_value,20
+PDS000278208.3,China: HeBei,reported_value,3
+PDS000278208.3,China: Hebei,reported_value,1
+PDS000278208.3,China: Henan,reported_value,4
+PDS000278208.3,China: Hengyang,reported_value,6
+PDS000278208.3,China: Hubei,reported_value,1
+PDS000278208.3,"China: Hubei, Wuhan",reported_value,3
+PDS000278208.3,China: Huhhot,reported_value,10
+PDS000278208.3,China: Hunan,reported_value,14
+PDS000278208.3,China: Huzhou,reported_value,1
+PDS000278208.3,China: Jiangsu,reported_value,5
+PDS000278208.3,"China: Jiangsu, Nanjing",reported_value,1
+PDS000278208.3,"China: Jiangsu,Nanjing",reported_value,37
+PDS000278208.3,China: Jiangxi,reported_value,3
+PDS000278208.3,China: Jilin,reported_value,3
+PDS000278208.3,China: Jinhua,reported_value,5
+PDS000278208.3,China: Lanzhou,reported_value,1
+PDS000278208.3,China: Liaoning,reported_value,4
+PDS000278208.3,China: Nanchang,reported_value,6
+PDS000278208.3,China: Nanjing,reported_value,12
+PDS000278208.3,China: Neijiang,reported_value,3
+PDS000278208.3,"China: Qilu Hospital, Jinan",reported_value,1
+PDS000278208.3,China: Shaanxi,reported_value,4
+PDS000278208.3,China: Shandong,reported_value,4
+PDS000278208.3,China: Shanghai,reported_value,37
+PDS000278208.3,China: Shanxi,reported_value,31
+PDS000278208.3,China: Shenyang,reported_value,2
+PDS000278208.3,China: Sichuan,reported_value,5
+PDS000278208.3,"China: Sichuan, Chengdu",reported_value,7
+PDS000278208.3,China: Taiyuan,reported_value,2
+PDS000278208.3,China: Tianjin,reported_value,4
+PDS000278208.3,China: Tsinghua University,reported_value,2
+PDS000278208.3,China: Urumqi,reported_value,2
+PDS000278208.3,China: Wenzhou,reported_value,3
+PDS000278208.3,China: Wuhan,reported_value,4
+PDS000278208.3,China: Xi'an,reported_value,10
+PDS000278208.3,China: Xinjiang,reported_value,1
+PDS000278208.3,China: Xuzhou,reported_value,1
+PDS000278208.3,China: Yueyang,reported_value,1
+PDS000278208.3,China: Yunnan,reported_value,4
+PDS000278208.3,China: Zhejiang,reported_value,137
+PDS000278208.3,"China: Zhejiang, Hangzhou",reported_value,17
+PDS000278208.3,"China: Zigong, Sichuan",reported_value,1
+PDS000278208.3,China: Zunyi,reported_value,1
+PDS000278208.3,China: qingdao,reported_value,3
+PDS000278208.3,China:Anhui,reported_value,9
+PDS000278208.3,China:Beijing,reported_value,145
+PDS000278208.3,China:Chongqing,reported_value,3
+PDS000278208.3,China:Fujian,reported_value,22
+PDS000278208.3,China:Fuzhou,reported_value,2
+PDS000278208.3,China:Guangdong,reported_value,6
+PDS000278208.3,China:Guangzhou,reported_value,2
+PDS000278208.3,China:Gungdong,reported_value,2
+PDS000278208.3,China:Hangzhou,reported_value,112
+PDS000278208.3,China:Hebei,reported_value,28
+PDS000278208.3,China:Heilongjiang,reported_value,2
+PDS000278208.3,China:Hubei,reported_value,3
+PDS000278208.3,China:Huizhou,reported_value,1
+PDS000278208.3,China:Hunan,reported_value,25
+PDS000278208.3,China:Huzhou,reported_value,1
+PDS000278208.3,China:Inner Mongolia,reported_value,3
+PDS000278208.3,China:Jiangsu,reported_value,20
+PDS000278208.3,China:Kunming,reported_value,9
+PDS000278208.3,China:Liaoning,reported_value,6
+PDS000278208.3,China:Nanchang,reported_value,4
+PDS000278208.3,China:Ningbo,reported_value,4
+PDS000278208.3,China:Qingdao,reported_value,8
+PDS000278208.3,China:Shandong,reported_value,2
+PDS000278208.3,China:ShangHai,reported_value,1
+PDS000278208.3,China:Shanghai,reported_value,5
+PDS000278208.3,China:Shannxi,reported_value,12
+PDS000278208.3,China:Shenyang,reported_value,1
+PDS000278208.3,China:Shenzhen,reported_value,5
+PDS000278208.3,China:Sichuan,reported_value,14
+PDS000278208.3,China:Tissueanjin,reported_value,9
+PDS000278208.3,China:Wenzhou,reported_value,10
+PDS000278208.3,China:Xi'an,reported_value,1
+PDS000278208.3,China:Yunnan,reported_value,7
+PDS000278208.3,China:Zhangjiakou,reported_value,2
+PDS000278208.3,China:Zhejiang,reported_value,7
+PDS000278208.3,China:Zhuhai,reported_value,1
+PDS000278208.3,China:fuzhou,reported_value,5
+PDS000278208.3,France,reported_value,1
+PDS000278208.3,Hong Kong,reported_value,1
+PDS000278208.3,New Zealand,reported_value,1
+PDS000278208.3,Singapore,reported_value,3
+PDS000278208.3,Taiwan,reported_value,10
+PDS000278208.3,Taiwan: Tainan,reported_value,2
+PDS000278208.3,Taiwan: Taoyuan,reported_value,1
+PDS000278208.3,USA,reported_value,1
+PDS000278208.3,USA: Massachusetts,reported_value,1
+PDS000278208.3,"USA: Palo Alto, California",reported_value,1
+PDS000278208.3,missing: data agreement established pre-2023,explicit_missing_text,5
+PDS000278208.3,not collected,explicit_missing_text,14
+PDS000279858.4,,blank,315
+PDS000279858.4,Austria,reported_value,7
+PDS000279858.4,Belgium,reported_value,12
+PDS000279858.4,Canada: Ottawa,reported_value,3
+PDS000279858.4,Canada: Toronto,reported_value,1
+PDS000279858.4,Czech Republic: Tinec,reported_value,1
+PDS000279858.4,Finland,reported_value,14
+PDS000279858.4,France,reported_value,31
+PDS000279858.4,Germany,reported_value,19
+PDS000279858.4,Ireland,reported_value,6
+PDS000279858.4,Israel,reported_value,17
+PDS000279858.4,Italy,reported_value,446
+PDS000279858.4,Italy: Ancona,reported_value,1
+PDS000279858.4,Italy: Apulia,reported_value,1
+PDS000279858.4,Italy: Bologna,reported_value,21
+PDS000279858.4,Italy: Florence,reported_value,10
+PDS000279858.4,Italy: Lecco,reported_value,10
+PDS000279858.4,Italy: Milan,reported_value,24
+PDS000279858.4,Italy: Pavia,reported_value,38
+PDS000279858.4,Italy: Perugia,reported_value,7
+PDS000279858.4,Italy: Pisa,reported_value,1
+PDS000279858.4,Italy: Rome,reported_value,89
+PDS000279858.4,Italy: Torino,reported_value,2
+PDS000279858.4,"Italy: Turin, Northern Italy",reported_value,1
+PDS000279858.4,Italy: Verona,reported_value,2
+PDS000279858.4,Italy:Bologna,reported_value,8
+PDS000279858.4,Italy:Lombardy,reported_value,1
+PDS000279858.4,Italy:Rome,reported_value,3
+PDS000279858.4,Luxembourg,reported_value,15
+PDS000279858.4,Netherlands,reported_value,23
+PDS000279858.4,New Zealand,reported_value,1
+PDS000279858.4,Spain,reported_value,651
+PDS000279858.4,"Spain: A Coruna, Galicia",reported_value,4
+PDS000279858.4,Spain: Andujar,reported_value,2
+PDS000279858.4,"Spain: Aragon, Zaragoza",reported_value,1
+PDS000279858.4,Spain: Cadiz,reported_value,31
+PDS000279858.4,Spain: Castilla La Mancha,reported_value,13
+PDS000279858.4,Spain: Ciudad Real,reported_value,1
+PDS000279858.4,Spain: Cordoba,reported_value,44
+PDS000279858.4,"Spain: Cordoba, Andalucia",reported_value,1
+PDS000279858.4,Spain: Crdoba,reported_value,1
+PDS000279858.4,Spain: Granada,reported_value,1
+PDS000279858.4,Spain: Jan,reported_value,1
+PDS000279858.4,Spain: Jerez,reported_value,2
+PDS000279858.4,Spain: Madrid,reported_value,1
+PDS000279858.4,"Spain: San Fernando, Cadiz",reported_value,3
+PDS000279858.4,Spain: Seville,reported_value,2
+PDS000279858.4,Sweden:Stockholm,reported_value,1
+PDS000279858.4,Switzerland,reported_value,36
+PDS000279858.4,Switzerland: Basel,reported_value,1
+PDS000279858.4,Switzerland:Geneva,reported_value,16
+PDS000279858.4,Switzerland:Saint-Gallen,reported_value,1
+PDS000279858.4,USA,reported_value,4
+PDS000279858.4,"USA: Chicago, IL",reported_value,1
+PDS000279858.4,USA: Houston,reported_value,4
+PDS000279858.4,United Kingdom,reported_value,9
+PDS000279858.4,United Kingdom: Kent,reported_value,1
+PDS000279858.4,United Kingdom: Liverpool,reported_value,1
+PDS000279858.4,United Kingdom: London,reported_value,2
+PDS000279858.4,United Kingdom: Romford,reported_value,1
+PDS000279858.4,United Kingdom: Southampton,reported_value,1
+PDS000279858.4,United Kingdom: Truro,reported_value,1
+PDS000279858.4,not provided,explicit_missing_text,21
+PDS000279858.4,restricted access,explicit_missing_text,1

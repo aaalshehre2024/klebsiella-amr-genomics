@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "reason": "Recognize literal 'missing:' location values as explicit missingness.",
+  "changed_cells": [
+    {
+      "collection": "PDS000015678.333",
+      "field": "location_explicit_missing_text",
+      "old": "11",
+      "new": "18"
+    },
+    {
+      "collection": "PDS000015678.333",
+      "field": "location_reported_values",
+      "old": "2567",
+      "new": "2560"
+    },
+    {
+      "collection": "PDS000270859.7",
+      "field": "location_explicit_missing_text",
+      "old": "13",
+      "new": "23"
+    },
+    {
+      "collection": "PDS000270859.7",
+      "field": "location_reported_values",
+      "old": "759",
+      "new": "749"
+    },
+    {
+      "collection": "PDS000273025.16",
+      "field": "location_explicit_missing_text",
+      "old": "25",
+      "new": "32"
+    },
+    {
+      "collection": "PDS000273025.16",
+      "field": "location_reported_values",
+      "old": "5346",
+      "new": "5339"
+    },
+    {
+      "collection": "PDS000278208.3",
+      "field": "location_explicit_missing_text",
+      "old": "14",
+      "new": "19"
+    },
+    {
+      "collection": "PDS000278208.3",
+      "field": "location_reported_values",
+      "old": "2110",
+      "new": "2105"
+    }
+  ],
+  "reclassified_records": 29,
+  "other_table_cells_unchanged": true,
+  "input_sha256": "68dda763bc016e30e9d199e4c6d22925f03270069a31e75f27575967fe9d35df",
+  "composition_sha256": "5650aa9794e606ab58e27edb306baeed8d71bd2ec29cce9cb4630730e3e39e29",
+  "output_sha256": "fda9491aba3f0e565df6d081834113b9bd4be708ad8b81c50d9166a63f8176ba"
+}

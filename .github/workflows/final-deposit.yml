@@ -1,0 +1,121 @@
+# SPDX-License-Identifier: MIT
+name: Final S1-S4 evidence deposit
+
+on:
+  push:
+    branches:
+      - main
+      - deposit/kp-final-2026-11-30
+    paths:
+      - .github/workflows/final-deposit.yml
+      - scripts/final_deposit/**
+      - release_data/2026-11-30_final/**
+      - README.md
+      - CITATION.cff
+      - LICENSE
+      - LICENSES/**
+      - docs/FINAL_DEPOSIT.md
+      - docs/ARCHIVAL_DOI.md
+      - docs/LICENSING_STATUS.md
+  pull_request:
+    branches: [main]
+    paths:
+      - .github/workflows/final-deposit.yml
+      - scripts/final_deposit/**
+      - release_data/2026-11-30_final/**
+      - README.md
+      - CITATION.cff
+      - LICENSE
+      - LICENSES/**
+      - docs/FINAL_DEPOSIT.md
+      - docs/ARCHIVAL_DOI.md
+      - docs/LICENSING_STATUS.md
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: final-deposit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify frozen archives and current reconstruction
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out exact workflow revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, verified 2026-11-30
+        with:
+          persist-credentials: false
+      - name: Prepare isolated rendering environment
+        run: |
+          python3 -m venv .final-deposit-venv
+          .final-deposit-venv/bin/python -m pip install --disable-pip-version-check matplotlib==3.10.8 numpy==2.3.5
+      - name: Reconstruct and verify all frozen assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p local_outputs
+          .final-deposit-venv/bin/python scripts/final_deposit/verify_deposit.py --output-dir local_outputs/final-deposit | tee local_outputs/build_verification.log
+          .final-deposit-venv/bin/python scripts/final_deposit/reproduce_current.py --deposit local_outputs/final-deposit --output-dir local_outputs/final-reproduction --render | tee local_outputs/reproduction_verification.log
+      - name: Retain verification evidence
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6, verified 2026-11-30
+        with:
+          name: final-deposit-verification-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            local_outputs/final-deposit/assets/BUILD_VERIFICATION.json
+            local_outputs/final-reproduction/REPRODUCTION_VERIFICATION.json
+            local_outputs/*.log
+          if-no-files-found: error
+          retention-days: 90
+
+  publish:
+    name: Publish and verify public downloads
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Check out exact verified main revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, verified 2026-11-30
+        with:
+          persist-credentials: false
+      - name: Prepare isolated rendering environment
+        run: |
+          python3 -m venv .final-deposit-venv
+          .final-deposit-venv/bin/python -m pip install --disable-pip-version-check matplotlib==3.10.8 numpy==2.3.5
+      - name: Build publication assets from this exact commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p local_outputs
+          .final-deposit-venv/bin/python scripts/final_deposit/verify_deposit.py --output-dir local_outputs/final-deposit | tee local_outputs/build_verification.log
+          .final-deposit-venv/bin/python scripts/final_deposit/reproduce_current.py --deposit local_outputs/final-deposit --output-dir local_outputs/final-reproduction --render | tee local_outputs/reproduction_verification.log
+          cp local_outputs/final-reproduction/REPRODUCTION_VERIFICATION.json local_outputs/final-deposit/assets/REPRODUCTION_VERIFICATION.json
+      - name: Verify draft downloads, publish, then verify anonymously
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPOSIT_REPOSITORY: ${{ github.repository }}
+          DEPOSIT_COMMIT: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          .final-deposit-venv/bin/python scripts/final_deposit/publish_release.py --assets local_outputs/final-deposit/assets --repo "$DEPOSIT_REPOSITORY" --commit "$DEPOSIT_COMMIT" --report-dir local_outputs/publication | tee local_outputs/publication.log
+      - name: Retain publication and anonymous download receipts
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6, verified 2026-11-30
+        with:
+          name: final-deposit-publication-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            local_outputs/publication/
+            local_outputs/final-deposit/assets/BUILD_VERIFICATION.json
+            local_outputs/final-deposit/assets/REPRODUCTION_VERIFICATION.json
+            local_outputs/final-deposit/assets/SHA256SUMS.txt
+            local_outputs/*.log
+          if-no-files-found: error
+          retention-days: 90

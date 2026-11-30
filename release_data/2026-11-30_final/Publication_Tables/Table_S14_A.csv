@@ -1,0 +1,18 @@
+Field or term,Definition and interpretation
+PDT / Isolate,Versioned NCBI Pathogen Detection target identifier; the primary counting unit. It does not establish a unique patient.
+PDS / collection,Versioned NCBI Pathogen Detection SNP-cluster accession used to label the source collection. Filenames and checksums identify the frozen export files; the PDS accession alone does not uniquely identify an annotation snapshot.
+Assembly accession.version,Exact assembly identifier used for linkage; prefix and version are preserved. Unlinked records have unavailable native attributes.
+BioSample / BioProject,Submitted sample and study identifiers. Repeated BioSamples support a counting sensitivity; common BioProject membership supplies provenance context.
+AMR genotypes core,"Raw source field used for the primary carbapenemase panel, retaining determinant symbols and exported statuses."
+COMPLETE,"The exported NCBI annotation category required by the primary rule. It is not a measurement of gene expression, function or exact nucleotide identity."
+Selected OXA panel,"Only blaOXA-48, blaOXA-181 and blaOXA-232 in the primary rule. The OXA-244 expansion is a separate sensitivity analysis."
+No panel target,No qualifying call for a selected panel target. Other carbapenemase genes may be present.
+Virulence-field availability,Blank or absent fields are unavailable. Literal <NONE> is an available field with no reported determinant. Neither proves biological gene absence.
+Original endpoint,"COMPLETE iucA, iucB, iucC, iutA and peg-344; at least one COMPLETE rmpA or rmpA2; and a qualifying COMPLETE selected-panel carbapenemase call."
+Native ST and K/O assignments,Archived Kleborate typing fields. Shared-background analyses require Typeable confidence for both K and O loci. Locus assignments are not experimentally measured antigen phenotypes.
+Native modifiers,Literal annotation characters are preserved. AMR modifier filtering is reported separately from virulence-allele strings and locus qualifiers.
+QC_warnings,Archived warning field. A literal dash defines the restricted sensitivity subset; it is not a fresh sequence-quality certification.
+AST labels,Submitted interpretation strings retained without breakpoint reassessment or diagnostic performance calculation.
+Missing / unavailable / zero,Unavailable source data and failed linkage remain distinct from a measured count of zero under a stated rule.
+Location missingness and source labels,"Blank values are separate from explicit missingness. Explicit missingness includes case-insensitive not collected, not provided, restricted access, not applicable, unknown, missing, n/a, na, null and none, and any string beginning missing:. Country or territory is the trimmed prefix before the first colon; labels are retained as exported. Table S16 corrects 29 previously misclassified missing: values; archived S2 remains unchanged."
+Reported collection years,"Years already present in reported partial dates, dates, timestamps or both endpoints of date intervals. No missing dates are imputed. These bounds are neither retrieval dates nor evidence of continuous sampling."

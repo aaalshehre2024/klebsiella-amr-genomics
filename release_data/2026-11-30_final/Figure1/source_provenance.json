@@ -1,0 +1,16 @@
+{
+  "source_repository_commit": "d618942a6e0e218621cd1cf6741e11fbab1367fa",
+  "source_scope": "Frozen 17 NCBI exports and retained exact assembly-version crosswalk",
+  "primary_records": 20341,
+  "focal_collection": "PDS000040355.84",
+  "focal_co_positive_records": 319,
+  "focal_two_group_records": 317,
+  "dominant_selected_target_profile_records": 306,
+  "all_calls": "Literal exported COMPLETE status in AMR genotypes core",
+  "selected_OXA_symbols": [
+    "blaOXA-181",
+    "blaOXA-232",
+    "blaOXA-48"
+  ],
+  "interpretation": "Selected-panel annotations and archived exact-link typing; no sequence reanalysis or phenotypic inference."
+}

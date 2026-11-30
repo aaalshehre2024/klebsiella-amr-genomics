@@ -1,0 +1,6 @@
+profile,target_gene_symbols,records,denominator
+NDM-4 + OXA-181,blaNDM-4;blaOXA-181,306,317
+Family-level NDM + OXA-181,blaNDM;blaOXA-181,5,317
+NDM-4 + OXA-48,blaNDM-4;blaOXA-48,3,317
+NDM-1 + NDM-4 + OXA-181,blaNDM-1;blaNDM-4;blaOXA-181,2,317
+NDM-1 + OXA-181,blaNDM-1;blaOXA-181,1,317

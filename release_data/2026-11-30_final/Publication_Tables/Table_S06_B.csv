@@ -1,0 +1,4 @@
+Literal QC_warnings value,"Native rows N = 18,888","Distinct assemblies N = 17,484","Linked records N = 16,026"
+-,"16,001","14,720","13,503"
+ambiguous_bases,"2,885","2,762","2,521"
+"total_size,ambiguous_bases",2,2,2

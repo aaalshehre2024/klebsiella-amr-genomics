@@ -1,0 +1,14 @@
+Identifier or annotation,First record,Second record
+PDT,PDT002808658.1,PDT002808970.1
+Assembly accession.version,GCA_059218415.1,GCA_059215615.1
+BioSample,SAMD00333668,SAMD00334061
+BioProject,PRJDB6407,PRJDB6407
+Read run,DRR303193,DRR303586
+Collection year as exported,2018,2018
+Location as exported,Viet Nam,Viet Nam
+COMPLETE panel calls,blaKPC-2; blaNDM-4; blaOXA-181,blaKPC-2; blaNDM-4; blaOXA-181
+Archived ST,ST16,ST16
+Archived K locus,KL51,KL51
+Archived O locus,OL3γ,OL3γ
+K and O confidence,Typeable,Typeable
+Archived QC_warnings,-,-
