@@ -15,6 +15,9 @@ authored deposit tools, release workflow and reviewer documentation:
   scripts/final_deposit/reproduce_current.py
   scripts/final_deposit/publish_release.py
   .github/workflows/final-deposit.yml
+  source_data/2026-12-01_M_K5_rerun/README.md
+  scripts/verify_m_k5_rerun.py
+  .github/workflows/m-k5-rerun.yml
 
 Copyright (c) 2026 Abdullateef Abdullah Alshehri
 
@@ -33,6 +36,8 @@ The following materials are outside the MIT grant above:
     database exports, native outputs, figures and historical documents;
   - third-party software, databases and other externally supplied material;
   - docs/HISTORICAL_README_2026-11-13.md, preserved as a historical snapshot.
+  - the M_K5 rerun ZIP and unchanged native output copies in
+    source_data/2026-12-01_M_K5_rerun/; its new README is separately listed above.
 
 Those materials retain any licenses, notices, attribution requirements and
 restrictions supplied with their original sources. Preservation or public

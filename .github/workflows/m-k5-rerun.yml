@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: MIT
+name: Verify M_K5 rerun addendum
+
+on:
+  push:
+    paths:
+      - source_data/2026-12-01_M_K5_rerun/**
+      - scripts/verify_m_k5_rerun.py
+      - .github/workflows/m-k5-rerun.yml
+  pull_request:
+    paths:
+      - source_data/2026-12-01_M_K5_rerun/**
+      - scripts/verify_m_k5_rerun.py
+      - .github/workflows/m-k5-rerun.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out the exact source revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check the complete addendum file inventory
+        working-directory: source_data/2026-12-01_M_K5_rerun
+        run: sha256sum --strict -c SHA256SUMS.txt
+      - name: Verify preserved bytes and recount native outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/verify_m_k5_rerun.py --report /tmp/m-k5-verification.json
+          cmp /tmp/m-k5-verification.json source_data/2026-12-01_M_K5_rerun/VERIFICATION.json

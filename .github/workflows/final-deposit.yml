@@ -75,7 +75,9 @@ jobs:
   publish:
     name: Publish and verify public downloads
     needs: verify
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    # v1.0.0 was published from this exact commit. Later source addenda and
+    # documentation updates still run verification but cannot republish its tag.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.sha == '002aca8c69e5941c1f9cb0835ce132041ab9dcbf'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:

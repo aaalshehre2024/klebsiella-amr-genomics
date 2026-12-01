@@ -4,6 +4,12 @@ Frozen research evidence and reconstruction tools for **Carbapenemase Gene Profi
 
 This deposit preserves the 29 November 2026 supplementary package, including **Supplementary Data S1–S4**, the final publication source index, corrected Figure 1 materials, source-composition corrections and verification records. The deposit version is **1.0.0**, with tag **`kp-final-deposit-2026-11-30-v1.0.0`**.
 
+## M_K5 rerun addendum — 1 December 2026
+
+A [complete M_K5 rerun package and verified inventory](source_data/2026-12-01_M_K5_rerun/) is now available for the source associated with the previously unavailable P06/P28 group. It contains **987 inputs, 987 main Kleborate results and 20,138 raw detailed-AMR rows** (16,316 exact-distinct rows); all 987 main results are ST11. The new ZIP, input manifest, native result browsing copies, batch evidence and independent verification are documented in the addendum.
+
+These are newly generated results. The original truncated P06 archive and its identical P28 reupload remain historical records. The frozen v1.0.0 S1–S4 release, its Table S2 and its manuscript-wide results retain their original scope. The [dated inventory row](source_data/2026-12-01_M_K5_rerun/Table_S02_M_K5_rerun_addendum.csv) supplies the new counts explicitly; incorporating this rerun into combined study results requires accession-level reconciliation and a separately documented analysis revision.
+
 ## Reviewer entry point
 
 1. Open the [versioned release](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/tag/kp-final-deposit-2026-11-30-v1.0.0) for its publication status, downloadable assets and verification results.

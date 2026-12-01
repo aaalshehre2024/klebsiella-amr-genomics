@@ -1,0 +1,174 @@
+{
+  "addendum_date": "2026-12-01",
+  "archive": {
+    "bytes": 871738,
+    "canonical_filename": "M_K5_5413_PDG000000012_2539_rerun_2026-12-01.zip",
+    "crc": "PASS",
+    "members": 67,
+    "sha256": "b82d4b41035a4de1e469735be5564b2a92236d2b5cee4ed296dd5634443758fd"
+  },
+  "assembly_status": {
+    "analyzed": 987
+  },
+  "batches": [
+    {
+      "batch": "batch_0001",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1571,
+      "hamr_raw_rows": 1575,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0002",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1408,
+      "hamr_raw_rows": 1535,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0003",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1456,
+      "hamr_raw_rows": 1875,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0004",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1607,
+      "hamr_raw_rows": 1623,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0005",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1557,
+      "hamr_raw_rows": 1603,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0006",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1651,
+      "hamr_raw_rows": 2032,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0007",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1646,
+      "hamr_raw_rows": 1902,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0008",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1880,
+      "hamr_raw_rows": 1979,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0009",
+      "hamr_assemblies": 100,
+      "hamr_exact_distinct_rows": 1999,
+      "hamr_raw_rows": 3466,
+      "inputs": 100,
+      "main_rows": 100
+    },
+    {
+      "batch": "batch_0010",
+      "hamr_assemblies": 87,
+      "hamr_exact_distinct_rows": 1541,
+      "hamr_raw_rows": 2548,
+      "inputs": 87,
+      "main_rows": 87
+    }
+  ],
+  "checks": {
+    "archived_QC_and_ST_summaries_match": true,
+    "batch_accession_sets_disjoint": true,
+    "combined_rows_equal_ordered_batch_rows": true,
+    "command_and_verified_identifiers_match": true,
+    "complete_payload_checksum_coverage": true,
+    "internal_checksum_entries": 66,
+    "internal_checksums_passed": 66,
+    "manifest_and_output_accession_sets_equal": true,
+    "manifest_provenance_hashes_and_main_assembly_statistics_match": true,
+    "nested_batch_hashes_passed": 40,
+    "per_assembly_AMR_counts_match": true
+  },
+  "hamr": {
+    "assemblies_covered": 987,
+    "assemblies_with_exact_duplicate_rows": 394,
+    "assemblies_without_rows": 0,
+    "columns": 32,
+    "distinct_rows_per_assembly_max": 32,
+    "distinct_rows_per_assembly_min": 7,
+    "duplicate_excess_rows": 3822,
+    "exact_distinct_rows": 16316,
+    "raw_rows": 20138,
+    "raw_rows_per_assembly_max": 54,
+    "raw_rows_per_assembly_min": 7
+  },
+  "inputs": {
+    "manifest_rows": 987,
+    "source_ZIP_files": 987,
+    "unique_assembly_ids": 987,
+    "unique_recorded_byte_hashes": 987,
+    "unique_recorded_normalized_hashes": 987,
+    "unresolved_input_issues": 0
+  },
+  "limits": [
+    "The underlying FASTA files and external software/reference installations are not included; their recorded hashes are reconciled, not independently recomputed from sequence or reference bytes.",
+    "The source label and discovered FASTA inventory do not establish historical input-set equivalence, an expected count of 5413, or independently verified PDS SNP-cluster membership.",
+    "This is a newly supplied rerun addendum. It does not repair or relabel the preserved truncated P06/P28 payloads, or update frozen study-wide endpoints without separate accession-based integration.",
+    "AMR row counts describe annotation observations. Completed outputs and archive checks do not establish absence of genome QC warnings, phenotypic validation, gene-copy counts, or clinical validity."
+  ],
+  "main": {
+    "QC_warnings": {
+      "-": 881,
+      "ambiguous_bases": 105,
+      "total_size": 1
+    },
+    "ST_distribution": {
+      "ST11": 987
+    },
+    "columns": 117,
+    "exact_distinct_rows": 987,
+    "rows": 987,
+    "species": {
+      "Klebsiella pneumoniae": 987
+    },
+    "species_match": {
+      "strong": 987
+    },
+    "unique_strains": 987
+  },
+  "provenance": {
+    "bundled_workflow_sha256": "a2a0d421a1bc672395c77ad6d53c3aef11b0169680fb0bfa98ff5752b5e4d06c",
+    "excluded_historical_archive_sha256": "c68001a342839521b44ea312c2220cc186138f616879b36404651c061013641d",
+    "recorded_reference_database": "CARD 3.2.9",
+    "recorded_software": "Kleborate v3.2.4"
+  },
+  "repository_checks": {
+    "addendum_counts_match_native_outputs": true,
+    "addendum_rows_checked": 1,
+    "addendum_sha256": "1993495a1b96bf0cef38ed537f82355cf8722896275c6393fc6fd8a980cb1b6f",
+    "exposed_archive_copies_checked": 8,
+    "exposed_copies_equal_archived_bytes": true,
+    "input_manifest_sha256": "bed19e3905581c519475d793917fa692e3de6c05d61b6aa5e362a5a51f3817f7",
+    "performed": true
+  },
+  "schema_version": 1,
+  "scope": "Independent archive-integrity and native-output inventory verification of the supplied dated rerun; no supplied code is executed.",
+  "source_label": "M_K5_5413_PDG000000012.2539",
+  "status": "PASS"
+}

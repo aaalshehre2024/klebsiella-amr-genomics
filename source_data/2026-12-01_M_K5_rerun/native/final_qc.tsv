@@ -1,0 +1,14 @@
+metric	value
+source_label	M_K5_5413_PDG000000012.2539
+source_zip_files	987
+source_ZIPs_without_genomic_FASTA	0
+unique_inputs	987
+analyzed_KpSC	987
+excluded_KpSC_check	0
+main_columns	117
+hamr_columns	32
+hamr_raw_rows	20138
+hamr_exact_distinct_rows	16316
+analyzed_without_hamr_rows	0
+unresolved_staged_inputs	0
+scope	discovered FASTAs; expected collection size is not inferred from folder name
