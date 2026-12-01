@@ -1,20 +1,29 @@
-# Klebsiella AMR genomics — final evidence deposit
+# Klebsiella AMR genomics — evidence deposit and integrated revision
 
 Frozen research evidence and reconstruction tools for **Carbapenemase Gene Profiles and Virulence-Marker Co-Detection across Selected Klebsiella pneumoniae SNP-Cluster Collections**.
 
-This deposit preserves the 29 November 2026 supplementary package, including **Supplementary Data S1–S4**, the final publication source index, corrected Figure 1 materials, source-composition corrections and verification records. The deposit version is **1.0.0**, with tag **`kp-final-deposit-2026-11-30-v1.0.0`**.
+This deposit preserves the 29 November 2026 supplementary package, including **Supplementary Data S1–S4**, the final publication source index, corrected Figure 1 materials, source-composition corrections and verification records. The frozen S1–S4 version is **1.0.0**, with tag **`kp-final-deposit-2026-11-30-v1.0.0`**. The separately dated S5 revision below provides the affected updated analyses.
 
-## M_K5 rerun addendum — 1 December 2026
+## Integrated revision (Supplementary Data S5) — 1 December 2026
+
+The [dated S5 package](analysis_revisions/2026-12-01_M_K5_integration/) incorporates the supplied M_K5 rerun into the existing study by exact assembly accession.version. All 987 rerun assemblies match existing records in PDS000273025.16. One was already represented by an identical substantive native result; 986 acquire their first native link.
+
+The integrated inventory contains **19,875 native rows, 18,470 distinct assembly versions and 17,012 exactly linked primary records**. The primary **20,341 records**, their **16,409 populated virulence fields** and the original **3,114 endpoint-positive records** are unchanged. Updated linked analyses include shared-ST11 comparisons, QC sensitivity, paired iucD annotations and selected-panel agreement. S5 supplies the revised publication-table panels, a cell-level change register, a source index, Figure 2, portable reconstruction scripts and independent verification.
+
+S5 is a separately dated analysis revision. It is **not included in the unchanged v1.0.0 release** and does not replace the original S1–S4 archive bytes. Use S5 for the affected revised linked results, and S4 for the corrected Figure 1 and location-missingness classification. The revision directory explains how to download and reproduce the integrated results from a repository checkout.
+
+## M_K5 source rerun — 1 December 2026
 
 A [complete M_K5 rerun package and verified inventory](source_data/2026-12-01_M_K5_rerun/) is now available for the source associated with the previously unavailable P06/P28 group. It contains **987 inputs, 987 main Kleborate results and 20,138 raw detailed-AMR rows** (16,316 exact-distinct rows); all 987 main results are ST11. The new ZIP, input manifest, native result browsing copies, batch evidence and independent verification are documented in the addendum.
 
-These are newly generated results. The original truncated P06 archive and its identical P28 reupload remain historical records. The frozen v1.0.0 S1–S4 release, its Table S2 and its manuscript-wide results retain their original scope. The [dated inventory row](source_data/2026-12-01_M_K5_rerun/Table_S02_M_K5_rerun_addendum.csv) supplies the new counts explicitly; incorporating this rerun into combined study results requires accession-level reconciliation and a separately documented analysis revision.
+These are newly generated results. The original truncated P06 archive and its identical P28 reupload remain historical records. The frozen v1.0.0 S1–S4 release, its Table S2 and its manuscript-wide results retain their original scope. The [dated inventory row](source_data/2026-12-01_M_K5_rerun/Table_S02_M_K5_rerun_addendum.csv) supplies the rerun counts explicitly; the separate S5 revision above documents their accession-level reconciliation and effect on study results.
 
 ## Reviewer entry point
 
-1. Open the [versioned release](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/tag/kp-final-deposit-2026-11-30-v1.0.0) for its publication status, downloadable assets and verification results.
-2. Read the [final deposit guide](docs/FINAL_DEPOSIT.md) for the file map, commands and verification scope.
-3. Inspect the [publication source index](release_data/2026-11-30_final/publication_source_index.json), [Figure 1 sources](release_data/2026-11-30_final/Figure1/) and [source-composition materials](release_data/2026-11-30_final/Source_composition/).
+1. Open the [S5 integrated revision](analysis_revisions/2026-12-01_M_K5_integration/) for the current affected linked analyses, revised publication panels, Figure 2 and reconstruction command.
+2. Open the [frozen S1–S4 release](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/tag/kp-final-deposit-2026-11-30-v1.0.0) for the original downloadable assets and verification results.
+3. Read the [final deposit guide](docs/FINAL_DEPOSIT.md) for the original file map, commands and verification scope.
+4. Inspect the frozen [publication source index](release_data/2026-11-30_final/publication_source_index.json), corrected [Figure 1 sources](release_data/2026-11-30_final/Figure1/) and [source-composition materials](release_data/2026-11-30_final/Source_composition/), together with the S5 source index identifying the revised outputs.
 
 The source index preserves its original schema: its paths are relative to the **extracted complete supplementary package**, where the canonical index is `Tables/publication_source_index.json`. The exposed repository copy provides convenient browsing; its internal paths are not relative to its browsing location.
 
@@ -22,11 +31,12 @@ The source index preserves its original schema: its paths are relative to the **
 
 | Material | Original filename | Purpose |
 |---|---|---|
-| Complete package | `Kp_Submission_Supplementary_Package_2026-11-29.zip` | S1–S4, publication tables, corrected figures, source index, scripts, dated supplementary documents and verification records |
+| Complete frozen S1–S4 package | `Kp_Submission_Supplementary_Package_2026-11-29.zip` | S1–S4, publication tables, corrected figures, source index, scripts, dated supplementary documents and verification records |
 | Supplementary Data S1 | `Kp_Updated_Results_Evidence_2026-11-08.zip` | Original frozen analysis, metadata exports, archived native outputs and exact-accession linkage evidence |
 | Supplementary Data S2 | `Kp_Reviewer_Support_2026-11-14.zip` | Reviewer-support analyses and audits |
 | Supplementary Data S3 | `Kp_Revision_QC_iucD_Audit_2026-11-15.zip` | QC sensitivity and *iucD* revision audits |
 | Supplementary Data S4 | `Kp_Final_Verification_and_Source_Composition_2026-11-29.zip` | Source-composition correction, reproducible Figure 1 sources and additional verification records |
+| Supplementary Data S5 | `Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip` | Separately dated M_K5 integration, revised linked analyses and publication panels, Figure 2, portable reconstruction and independent checks |
 
 The original ZIP bytes are preserved. Repository storage uses binary parts of the complete package with an [input manifest](release_data/2026-11-30_final/INPUT_MANIFEST.json); the verification command below reconstructs the original ZIP. Separate S1–S4 downloads and the complete ZIP are the intended release assets. Consult the release asset list to confirm publication and availability.
 
@@ -67,6 +77,6 @@ Earlier public snapshot: [`d618942a6e0e218621cd1cf6741e11fbab1367fa`](https://gi
 
 ## Citation and reuse
 
-[`CITATION.cff`](CITATION.cff) describes this versioned evidence deposit. No archival DOI is asserted in this version; [the DOI guide](docs/ARCHIVAL_DOI.md) explains how to archive the exact release assets and cite a version-specific DOI when registered.
+[`CITATION.cff`](CITATION.cff) describes the evidence deposit and dated S5 revision. Cite the exact repository commit used for S5 alongside the frozen S1–S4 release. No archival DOI is asserted; [the DOI guide](docs/ARCHIVAL_DOI.md) explains how to archive exact assets and cite a version-specific DOI when registered.
 
 The MIT license applies only to the **new deposit tools, release workflow and reviewer documentation explicitly listed in [LICENSE](LICENSE)**. Preserved archives, historical analytical code and third-party material retain their existing terms. See [licensing status](docs/LICENSING_STATUS.md) for the scope and source-material distinctions.

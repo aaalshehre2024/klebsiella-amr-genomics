@@ -18,6 +18,8 @@ authored deposit tools, release workflow and reviewer documentation:
   source_data/2026-12-01_M_K5_rerun/README.md
   scripts/verify_m_k5_rerun.py
   .github/workflows/m-k5-rerun.yml
+  .github/workflows/integrated-revision.yml
+  analysis_revisions/2026-12-01_M_K5_integration/README.md
 
 Copyright (c) 2026 Abdullateef Abdullah Alshehri
 
@@ -38,6 +40,9 @@ The following materials are outside the MIT grant above:
   - docs/HISTORICAL_README_2026-11-13.md, preserved as a historical snapshot.
   - the M_K5 rerun ZIP and unchanged native output copies in
     source_data/2026-12-01_M_K5_rerun/; its new README is separately listed above.
+  - the Supplementary Data S5 archive, its supplied inputs, derived research
+    outputs and adapters derived from historical analytical code; the new
+    browsing README listed above is separately covered by MIT.
 
 Those materials retain any licenses, notices, attribution requirements and
 restrictions supplied with their original sources. Preservation or public

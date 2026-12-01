@@ -1,0 +1,10 @@
+Restriction,"PDS000273025.16
+n/N (%)","PDS000015678.333
+n/N (%)","PDS000270859.7
+n/N (%)"
+All annotation provenance,"2,333/4,810 (48.5%)","7/2,377 (0.3%)",305/570 (53.5%)
+AMRFinderPlus 4.2.7; catalog 2026-01-21.1; COMBINED,"1,023/2,021 (50.6%)",4/943 (0.4%),78/135 (57.8%)
+AMRFinderPlus 4.2.7; catalog 2026-01-21.1; NUCLEOTIDE,"875/1,771 (49.4%)",1/755 (0.1%),17/71 (23.9%)
+PRJNA1265869; all annotation provenance,63/192 (32.8%),2/339 (0.6%),168/290 (57.9%)
+PRJNA1265869; AMRFinderPlus 4.2.7; catalog 2026-05-15.1; NUCLEOTIDE,62/190 (32.6%),0/336 (0.0%),167/287 (58.2%)
+Exclude PRJNA1265869; no further provenance restriction,"2,270/4,618 (49.2%)","5/2,038 (0.2%)",137/280 (48.9%)

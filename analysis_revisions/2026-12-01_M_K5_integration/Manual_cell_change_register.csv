@@ -1,0 +1,109 @@
+table,panel,PDF_page,action,row_1_based_excluding_header,column_1_based,row_label,column_header,original_display,revised_display,original_CSV_cell,revised_CSV_cell,candidate_source_files
+Table S1,A,2,replace,15,4,PDS000273025.16,Exact native links,"4,008","4,994","4,008","4,994",S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv | Source_composition/T16_integrated_source_composition.csv
+Table S1,A,2,replace,18,4,Total,Exact native links,"16,026","17,012","16,026","17,012",S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv | Source_composition/T16_integrated_source_composition.csv
+Table S2,B,3,add_panel_header,0,1,Header,Declared historical source,,Declared historical source,,Declared historical source,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,2,Header,Related historical submission IDs,,Related historical submission IDs,,Related historical submission IDs,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,3,Header,Evidence version,,Evidence version,,Evidence version,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,4,Header,Listed inputs,,Listed inputs,,Listed inputs,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,5,Header,Kleborate result rows,,Kleborate result rows,,Kleborate result rows,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,6,Header,Detailed AMR annotation rows (raw),,Detailed AMR annotation rows (raw),,Detailed AMR annotation rows (raw),Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,7,Header,Leading ST and rows,,Leading ST and rows,,Leading ST and rows,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_header,0,8,Header,Detailed AMR exact-distinct rows,,Detailed AMR exact-distinct rows,,Detailed AMR exact-distinct rows,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,1,PDG000000012.2539,Declared historical source,,PDG000000012.2539,,PDG000000012.2539,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,2,PDG000000012.2539,Related historical submission IDs,,P06/P28,,P06/P28,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,3,PDG000000012.2539,Evidence version,,M_K5 rerun supplied 2026-12-01,,M_K5 rerun supplied 2026-12-01,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,4,PDG000000012.2539,Listed inputs,,987,,987,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,5,PDG000000012.2539,Kleborate result rows,,987,,987,Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,6,PDG000000012.2539,Detailed AMR annotation rows (raw),,"20,138",,"20,138",Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,7,PDG000000012.2539,Leading ST and rows,,ST11 (987),,ST11 (987),Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S2,B,3,add_panel_cell,1,8,PDG000000012.2539,Detailed AMR exact-distinct rows,,"16,316",,"16,316",Native_reconciliation/ingestion_manifest.json | M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt
+Table S3,A,4,replace,4,2,Exact link to native assembly.version,Records,"16,026","17,012","16,026","17,012",S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S3,A,4,replace,4,4,Exact link to native assembly.version,Percent,78.8,83.6,78.8,83.6,S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S3,A,4,replace,5,2,Valid assembly without exact native link,Records,"2,237","1,251","2,237","1,251",S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S3,A,4,replace,5,4,Valid assembly without exact native link,Percent,12.2,6.8,12.2,6.8,S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S3,A,4,replace,9,2,Exact linked records with populated virulence field,Records,"13,448","14,434","13,448","14,434",S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S3,A,4,replace,9,3,Exact linked records with populated virulence field,Denominator,"16,026","17,012","16,026","17,012",S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S3,A,4,replace,9,4,Exact linked records with populated virulence field,Percent,83.9,84.8,83.9,84.8,S1/Tables/current/summary.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,1,2,Eligible linked records,"PDS000273025.16
+KL64 / OL2α.1","3,851","4,810","3,851","4,810",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,2,2,Populated virulence-field denominator,"PDS000273025.16
+KL64 / OL2α.1","3,851","4,810","3,851","4,810",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,3,2,"iucA, iucB, iucC and iutA together","PDS000273025.16
+KL64 / OL2α.1","3,541","4,426","3,541","4,426",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,4,2,peg-344,"PDS000273025.16
+KL64 / OL2α.1","2,837","3,503","2,837","3,503",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,5,2,rmpA or rmpA2,"PDS000273025.16
+KL64 / OL2α.1","2,042","2,498","2,042","2,498",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,6,2,rmpA,"PDS000273025.16
+KL64 / OL2α.1","2,042","2,498","2,042","2,498",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,8,2,rmpC and rmpD together,"PDS000273025.16
+KL64 / OL2α.1","2,746","3,376","2,746","3,376",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,9,2,Original virulence-marker combination,"PDS000273025.16
+KL64 / OL2α.1","1,932","2,361","1,932","2,361",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S5,A,6,replace,10,2,Original carbapenemase–virulence endpoint,"PDS000273025.16
+KL64 / OL2α.1","1,908","2,333","1,908","2,333",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Table S6,A,7,replace,1,2,"PDS000273025.16
+ST11 KL64 / OL2α.1",All eligible n/N (%),"1,908/3,851 (49.5%)","2,333/4,810 (48.5%)","1,908/3,851 (49.5%)","2,333/4,810 (48.5%)",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,A,7,replace,1,3,"PDS000273025.16
+ST11 KL64 / OL2α.1",QC field is literal dash n/N (%),"1,458/2,896 (50.3%)","1,847/3,752 (49.2%)","1,458/2,896 (50.3%)","1,847/3,752 (49.2%)",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,A,7,replace,1,4,"PDS000273025.16
+ST11 KL64 / OL2α.1",Warning present n/N (%),450/955 (47.1%),"486/1,058 (45.9%)",450/955 (47.1%),"486/1,058 (45.9%)",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,0,2,Header,"Native rows N = 19,875","Native rows N = 18,888","Native rows N = 19,875","Native rows N = 18,888","Native rows N = 19,875",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,0,3,Header,"Distinct assemblies N = 18,470","Distinct assemblies N = 17,484","Distinct assemblies N = 18,470","Distinct assemblies N = 17,484","Distinct assemblies N = 18,470",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,0,4,Header,"Linked records N = 17,012","Linked records N = 16,026","Linked records N = 17,012","Linked records N = 16,026","Linked records N = 17,012",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,1,2,-,"Native rows N = 19,875","16,001","16,882","16,001","16,882",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,1,3,-,"Distinct assemblies N = 18,470","14,720","15,601","14,720","15,601",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,1,4,-,"Linked records N = 17,012","13,503","14,384","13,503","14,384",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,2,2,ambiguous_bases,"Native rows N = 19,875","2,885","2,990","2,885","2,990",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,2,3,ambiguous_bases,"Distinct assemblies N = 18,470","2,762","2,866","2,762","2,866",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,replace,2,4,ambiguous_bases,"Linked records N = 17,012","2,521","2,625","2,521","2,625",S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,add_row_cell,3,1,total_size,Literal QC_warnings value,,total_size,,total_size,S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,add_row_cell,3,2,total_size,"Native rows N = 19,875",,1,,1,S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,add_row_cell,3,3,total_size,"Distinct assemblies N = 18,470",,1,,1,S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S6,B,7,add_row_cell,3,4,total_size,"Linked records N = 17,012",,1,,1,S3/QC_sensitivity_by_stratum.csv | S2/archived_species_and_QC.csv
+Table S7,A,8,replace,1,2,All annotation provenance,"PDS000273025.16
+n/N (%)","1,908/3,851 (49.5%)","2,333/4,810 (48.5%)","1,908/3,851 (49.5%)","2,333/4,810 (48.5%)",S2/ST11_provenance_and_project_strata.csv
+Table S7,A,8,replace,2,2,AMRFinderPlus 4.2.7; catalog 2026-01-21.1; COMBINED,"PDS000273025.16
+n/N (%)","784/1,501 (52.2%)","1,023/2,021 (50.6%)","784/1,501 (52.2%)","1,023/2,021 (50.6%)",S2/ST11_provenance_and_project_strata.csv
+Table S7,A,8,replace,3,2,AMRFinderPlus 4.2.7; catalog 2026-01-21.1; NUCLEOTIDE,"PDS000273025.16
+n/N (%)","699/1,355 (51.6%)","875/1,771 (49.4%)","699/1,355 (51.6%)","875/1,771 (49.4%)",S2/ST11_provenance_and_project_strata.csv
+Table S7,A,8,replace,6,2,Exclude PRJNA1265869; no further provenance restriction,"PDS000273025.16
+n/N (%)","1,845/3,659 (50.4%)","2,270/4,618 (49.2%)","1,845/3,659 (50.4%)","2,270/4,618 (49.2%)",S2/ST11_provenance_and_project_strata.csv
+Table S8,A,9,replace,1,2,COMPLETE,Native allele entry reported,2,3,2,3,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,A,9,replace,1,4,COMPLETE,Total,2,3,2,3,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,A,9,replace,2,2,Not reported,Native allele entry reported,"2,410","2,842","2,410","2,842",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,A,9,replace,2,4,Not reported,Total,"2,412","2,844","2,412","2,844",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,A,9,replace,3,2,Total,Native allele entry reported,"2,412","2,845","2,412","2,845",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,A,9,replace,3,4,Total,Total,"2,414","2,847","2,414","2,847",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,0,3,Header,"Percent of 2,847","Percent of 2,414","Percent of 2,847","Percent of 2,414","Percent of 2,847",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,1,2,1,Records,"2,347","2,751","2,347","2,751",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,1,3,1,"Percent of 2,847",97.22,96.63,97.22,96.63,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,2,2,1*,Records,57,85,57,85,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,2,3,1*,"Percent of 2,847",2.36,2.99,2.36,2.99,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,3,3,"1,1","Percent of 2,847",0.12,0.11,0.12,0.11,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,4,3,-,"Percent of 2,847",0.08,0.07,0.08,0.07,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,5,3,1*-83%,"Percent of 2,847",0.08,0.07,0.08,0.07,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,replace,6,3,35*,"Percent of 2,847",0.08,0.07,0.08,0.07,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,add_row_cell,8,1,"1,35",Literal native value,,"1,35",,"1,35",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,add_row_cell,8,2,"1,35",Records,,1,,1,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,B,9,add_row_cell,8,3,"1,35","Percent of 2,847",,0.04,,0.04,S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S8,C,9,replace,3,4,PDT002982810.1,Native iucD,No exact link,"1,35",No exact link,"1,35",S3/iucD_component_record_audit.csv | S3/selected_record_checks.csv | S3/S3_integration_validation.json
+Table S10,A,11,replace,1,2,"Exclude native tokens containing *, ?, ^ or %",Concordant,"15,807","16,770","15,807","16,770",S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,A,11,replace,1,3,"Exclude native tokens containing *, ?, ^ or %",Discordant,219,242,219,242,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,A,11,replace,1,4,"Exclude native tokens containing *, ?, ^ or %",Linked denominator,"16,026","17,012","16,026","17,012",S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,A,11,replace,1,5,"Exclude native tokens containing *, ?, ^ or %",Concordant percent,98.63,98.58,98.63,98.58,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,A,11,replace,2,2,Remove those four modifier characters before matching,Concordant,"15,932","16,911","15,932","16,911",S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,A,11,replace,2,3,Remove those four modifier characters before matching,Discordant,94,101,94,101,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,A,11,replace,2,4,Remove those four modifier characters before matching,Linked denominator,"16,026","17,012","16,026","17,012",S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,B,11,replace,1,3,No panel target | KPC only,Records,206,227,206,227,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,B,11,add_row_cell,5,1,NDM only | KPC + NDM,Native selected-panel profile,,NDM only,,NDM only,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,B,11,add_row_cell,5,2,NDM only | KPC + NDM,NCBI COMPLETE profile,,KPC + NDM,,KPC + NDM,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,B,11,add_row_cell,5,3,NDM only | KPC + NDM,Records,,2,,2,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,C,11,replace,1,2,*,Records,120,135,120,135,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S10,C,11,replace,2,2,*?,Records,2,3,2,3,S2/reviewer_support_summary.json | S2/profile_disagreements.csv | S2/modifier_dependent_records.csv
+Table S16,B,20,replace,15,5,PDS000273025.16,Exact native links n/N (%),"4,008/5,439 (73.7)","4,994/5,439 (91.8)","4,008/5,439 (73.7%)","4,994/5,439 (91.8%)",Source_composition/T16_integrated_source_composition.csv
+Table S16,B,20,replace,18,5,Total,Exact native links n/N (%),"16,026/20,341 (78.8)","17,012/20,341 (83.6)","16,026/20,341 (78.8%)","17,012/20,341 (83.6%)",Source_composition/T16_integrated_source_composition.csv
+Main Table 2,,12,replace,1,3,PDS000273025.16,Linked records,"3,851","4,810","3,851","4,810",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Main Table 2,,12,replace,1,4,PDS000273025.16,Populated virulence fields,"3,851","4,810","3,851","4,810",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Main Table 2,,12,replace,1,5,PDS000273025.16,COMPLETE KPC-2 calls,"3,724","4,642","3,724","4,642",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv
+Main Table 2,,12,replace,1,6,PDS000273025.16,Co-positive n/N (%),"1,908/3,851 (49.5)","2,333/4,810 (48.5)","1,908/3,851 (49.5)","2,333/4,810 (48.5)",S1/four_subgroup_feature_counts.json | S1/Tables/current/linked_isolate_features.csv

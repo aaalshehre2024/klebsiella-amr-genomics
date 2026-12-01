@@ -1,0 +1,6 @@
+Native selected-panel profile,NCBI COMPLETE profile,Records
+No panel target,KPC only,227
+No panel target,NDM only,5
+Selected OXA only,NDM + selected OXA,5
+KPC only,KPC + NDM,3
+NDM only,KPC + NDM,2

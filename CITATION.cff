@@ -1,21 +1,23 @@
 cff-version: 1.2.0
-message: "Please cite the versioned evidence deposit supporting the analysis. This citation identifies the frozen supplementary materials and accompanying reconstruction tools."
-title: "K. pneumoniae final evidence deposit v1.0.0 (S1–S4)"
+message: "Please cite the exact repository commit for the dated M_K5 integrated revision (S5), together with the frozen S1–S4 release."
+title: "K. pneumoniae evidence deposit: frozen S1–S4 and M_K5 integrated revision (S5)"
 type: dataset
 authors:
   - family-names: Alshehri
     given-names: Abdullateef Abdullah
-version: "1.0.0"
+version: "2026-12-01"
 repository-code: "https://github.com/aaalshehre2024/klebsiella-amr-genomics"
 url: "https://github.com/aaalshehre2024/klebsiella-amr-genomics"
 abstract: >-
-  Versioned deposit of the frozen supplementary evidence package dated
-  29 November 2026 for Carbapenemase Gene Profiles and Virulence-Marker
+  Evidence deposit for Carbapenemase Gene Profiles and Virulence-Marker
   Co-Detection across Selected Klebsiella pneumoniae SNP-Cluster Collections.
-  Includes Supplementary Data S1–S4, the publication source index, corrected
-  Figure 1 sources, source-composition corrections, verification records and
-  accompanying reconstruction tools. Dated manuscript and supplementary
-  document snapshots do not identify the author's latest corrected submission.
+  Includes the frozen Supplementary Data S1–S4 release and the separately
+  dated 1 December 2026 M_K5 integration in S5. S5 provides revised native
+  linkage, shared-background, QC, iucD and annotation-agreement results,
+  publication panels, Figure 2 sources and portable reconstruction.
+  S1–S4 preserve the original evidence, corrected Figure 1 and location
+  missingness correction. Dated manuscript snapshots do not identify the
+  author's latest corrected submission.
 keywords:
   - Klebsiella pneumoniae
   - antimicrobial resistance

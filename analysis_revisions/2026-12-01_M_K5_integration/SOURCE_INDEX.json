@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "title": "Supplementary Data S5: integrated M_K5 revision",
+  "revision_date": "2026-12-01",
+  "archive_filename": "Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip",
+  "scope": "Dated integration of supplied native annotations with the unchanged 17 primary metadata exports. S1-S4 remain frozen.",
+  "primary_PDT_records": 20341,
+  "primary_valid_assembly_versions": 18263,
+  "original_metadata_endpoint_positive": 3114,
+  "integrated_native_rows": 19875,
+  "integrated_unique_assemblies": 18470,
+  "integrated_exact_primary_links": 17012,
+  "input_frozen_master": {
+    "filename": "Kp_Submission_Supplementary_Package_2026-11-29.zip",
+    "bytes": 36379940,
+    "sha256": "bd6c652a0b0f55e441e8c8aba1ce6751b172ff0212451cea0213afbf6bcc7e87"
+  },
+  "preserved_source_archives": {
+    "S1": {
+      "path": "Source_archives/Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "filename": "Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "bytes": 16970397,
+      "sha256": "52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214"
+    },
+    "S2": {
+      "path": "Source_archives/Kp_Reviewer_Support_2026-11-14.zip",
+      "filename": "Kp_Reviewer_Support_2026-11-14.zip",
+      "bytes": 98982,
+      "sha256": "903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12"
+    },
+    "S3": {
+      "path": "Source_archives/Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "filename": "Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "bytes": 184382,
+      "sha256": "d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40"
+    },
+    "S4": {
+      "path": "Source_archives/Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "filename": "Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "bytes": 893115,
+      "sha256": "fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0"
+    }
+  },
+  "new_native_source": {
+    "path": "dated_rerun/M_K5_5413_PDG000000012_2539_rerun_2026-12-01.zip",
+    "bytes": 871738,
+    "sha256": "b82d4b41035a4de1e469735be5564b2a92236d2b5cee4ed296dd5634443758fd",
+    "archive_path": "Inputs/M_K5_5413_PDG000000012_2539_rerun_2026-12-01.zip",
+    "repository_path": "../../source_data/2026-12-01_M_K5_rerun/M_K5_5413_PDG000000012_2539_rerun_2026-12-01.zip"
+  },
+  "historical_submission_inventory": "Historical Table S2A remains unchanged. Dated Table S2B describes the new rerun.",
+  "canonical_overlap": [
+    {
+      "assembly": "GCA_053309755.1",
+      "frozen_packages": [
+        "P31"
+      ],
+      "substantive_native_columns_compared": 116,
+      "substantive_differences": {},
+      "canonical_rule": "retain frozen row; record additional rerun membership"
+    }
+  ],
+  "publication_panels": [
+    {
+      "path": "Publication_Tables/Main_Table_2.csv",
+      "bytes": 453,
+      "sha256": "adf0556af54a54edb3129d80fd0fd015237f3b18e8d3aead97954cd6e5fe8040"
+    },
+    {
+      "path": "Publication_Tables/Table_S01_A.csv",
+      "bytes": 940,
+      "sha256": "06201eed665eae381b0136e9ba42dcc98e3cd0bad1752e9395446dc01d07d68f"
+    },
+    {
+      "path": "Publication_Tables/Table_S02_A.csv",
+      "bytes": 1683,
+      "sha256": "2470f775e475987eb105424ebc36fbb4a198b3bff2c0b7a837071096d0c043fe"
+    },
+    {
+      "path": "Publication_Tables/Table_S02_B.csv",
+      "bytes": 298,
+      "sha256": "405ff471c3a5e455a8f08e35ad4cb40d9785849bd6f9daf653cfba269dffd03f"
+    },
+    {
+      "path": "Publication_Tables/Table_S03_A.csv",
+      "bytes": 587,
+      "sha256": "6e412179398b03cab402ccc7a6e8f8ad1493904644cb52f4624dda63fb3f7ad9"
+    },
+    {
+      "path": "Publication_Tables/Table_S03_B.csv",
+      "bytes": 147,
+      "sha256": "98fc6cc9869f367ff74970b086ba7f3991aef2bc1d21669c9e30dbf02eaa711d"
+    },
+    {
+      "path": "Publication_Tables/Table_S05_A.csv",
+      "bytes": 628,
+      "sha256": "ef19ea12d17d387b361ccbd83fd644445309c4cfb956aa719844f47d5877120a"
+    },
+    {
+      "path": "Publication_Tables/Table_S06_A.csv",
+      "bytes": 453,
+      "sha256": "5fcb95dda10f31054df85dbd7402fdf9793cbce51c4fc434214b7ec921cf725b"
+    },
+    {
+      "path": "Publication_Tables/Table_S06_B.csv",
+      "bytes": 238,
+      "sha256": "a28bc0c9f029d1ae989b0d4f75bdfac869f38e83d43d86e677d971d28c76cd75"
+    },
+    {
+      "path": "Publication_Tables/Table_S07_A.csv",
+      "bytes": 688,
+      "sha256": "c78648c5685f0c53b87b59cd9df82b390f71275c350ccaa14ef4f6ac50debae3"
+    },
+    {
+      "path": "Publication_Tables/Table_S08_A.csv",
+      "bytes": 154,
+      "sha256": "07129e4efc1dbd706bdbfadc7757965bc036f4544f681e4b6d6d4feace3ee2a6"
+    },
+    {
+      "path": "Publication_Tables/Table_S08_B.csv",
+      "bytes": 159,
+      "sha256": "63119c04a2c8e9d97a83a5eb85cd3a7f4a651cd53fddf0d689d619f85d9054e6"
+    },
+    {
+      "path": "Publication_Tables/Table_S08_C.csv",
+      "bytes": 204,
+      "sha256": "43a93a6a89da4e830129d8e1942ba158acd929b0bebd9743a62ace8c3be737bd"
+    },
+    {
+      "path": "Publication_Tables/Table_S10_A.csv",
+      "bytes": 242,
+      "sha256": "45b8dd6053107e3a373be024d0bbac3c2072dc032b5839688aa625ca2dd5b682"
+    },
+    {
+      "path": "Publication_Tables/Table_S10_B.csv",
+      "bytes": 203,
+      "sha256": "94feab32bca4fca78a6a214e07ab96a9a0c7670f6b8fa1731776f8bcd4d12bed"
+    },
+    {
+      "path": "Publication_Tables/Table_S10_C.csv",
+      "bytes": 60,
+      "sha256": "1610fa284d10a6a438b4fabddde7668919ef41076fe963598a39fd757313ae51"
+    },
+    {
+      "path": "Publication_Tables/Table_S16_A.csv",
+      "bytes": 1251,
+      "sha256": "2bb9c223e665ba0d84f9b934aca6910d123d04ebe540adba5108b20f804069dd"
+    },
+    {
+      "path": "Publication_Tables/Table_S16_B.csv",
+      "bytes": 1690,
+      "sha256": "99ca8215fe41f0b757be4e2b1723a40da5f7734e00304952874ddd26bcc535e1"
+    }
+  ],
+  "revised_figure_2": [
+    {
+      "archive_path": "S1/Figures/main/Figure_2_Shared_ST11_Background.pdf",
+      "repository_browsing_path": "Figure_2_Shared_ST11_Background.pdf",
+      "bytes": 15094,
+      "sha256": "c3c64efc04bfb828c40c9344eeafd3d555d81c5393e92ff6e9866fe219c9057f"
+    },
+    {
+      "archive_path": "S1/Figures/main/Figure_2_Shared_ST11_Background.png",
+      "repository_browsing_path": "Figure_2_Shared_ST11_Background.png",
+      "bytes": 158892,
+      "sha256": "cde251eaf74cbbb1b6ae46caab37198c97bac5ab4c5367e70c8a6c18b1266418"
+    },
+    {
+      "archive_path": "S1/Figures/main/Figure_2_Shared_ST11_Background.svg",
+      "repository_browsing_path": "Figure_2_Shared_ST11_Background.svg",
+      "bytes": 16348,
+      "sha256": "8ce7d05dc9bb4fc0fbf361710fc6604ef0d16a6acf180bc5a76de2fa6700db76"
+    },
+    {
+      "archive_path": "S1/Figures/main/Figure_2_source_counts.csv",
+      "repository_browsing_path": "Figure_2_source_counts.csv",
+      "bytes": 689,
+      "sha256": "1c20941e0817b2b616b7751ce8ffbfcb16c2324d0767bf4805a908fbc2fcb213"
+    }
+  ],
+  "publication_source_index": "Publication_revision/Publication_revision_source_index.json",
+  "detailed_source_impact_index": "REVISION_SOURCE_IMPACT_INDEX.json",
+  "changed_cells": "Manual_cell_change_register.csv",
+  "caption_and_note_changes": "Caption_and_note_change_register.csv",
+  "publication_validation": "Publication_revision/Publication_revision_validation.json",
+  "numerical_verification": "Verification/PORTABLE_FULL_REPRODUCTION_REPORT.json",
+  "integrity_manifest": "SHA256SUMS.txt",
+  "reproduction_entry_point": "Scripts/reproduce_revision.py",
+  "computational_labels": "Names containing candidate identify the isolated validation workflow; they do not identify an additional cohort or an unverified scientific result.",
+  "rights": "SOURCE_RIGHTS.md; retained source terms apply, without an archive-wide license grant.",
+  "citation_note": "Use the immutable repository commit containing this directory. No DOI is asserted here."
+}
