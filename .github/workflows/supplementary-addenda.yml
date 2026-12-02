@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: MIT
+name: Publish verified S5 and S6 release addenda
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/supplementary-addenda.yml
+      - scripts/release_addenda/**
+      - release_addenda/2026-12-02_S5_S6/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supplementary-addenda-2026-12-02
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify exact S5 and S6 archive identities
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact source revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Verify source parts, SHA-256 and ZIP integrity
+        run: >-
+          python3 scripts/release_addenda/publish_addenda.py
+          --manifest release_addenda/2026-12-02_S5_S6/INPUT_MANIFEST.json
+          --output-dir local_outputs/supplementary-addenda-inputs
+          --verify-only
+
+  publish:
+    name: Attach addenda and verify public downloads
+    needs: verify
+    if: github.repository == 'aaalshehre2024/klebsiella-amr-genomics' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Check out exact verified source revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Publish separate S5 and S6 assets without changing the original tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python3 scripts/release_addenda/publish_addenda.py
+          --manifest release_addenda/2026-12-02_S5_S6/INPUT_MANIFEST.json
+          --output-dir local_outputs/supplementary-addenda-publication
+      - name: Retain input and public download verification
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: supplementary-addenda-verification-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            local_outputs/supplementary-addenda-publication/*.json
+          if-no-files-found: warn
+          retention-days: 90

@@ -21,6 +21,11 @@ authored deposit tools, release workflow and reviewer documentation:
   .github/workflows/integrated-revision.yml
   analysis_revisions/2026-12-01_M_K5_integration/README.md
 
+  scripts/release_addenda/publish_addenda.py
+  .github/workflows/supplementary-addenda.yml
+  release_addenda/2026-12-02_S5_S6/README.md
+  release_addenda/2026-12-02_S5_S6/ADDENDUM.md
+
 Copyright (c) 2026 Abdullateef Abdullah Alshehri
 
 This file does not assign the MIT License to the repository as a whole.
@@ -43,6 +48,11 @@ The following materials are outside the MIT grant above:
   - the Supplementary Data S5 archive, its supplied inputs, derived research
     outputs and adapters derived from historical analytical code; the new
     browsing README listed above is separately covered by MIT.
+
+  - the Supplementary Data S6 archive, its binary storage parts, source
+    data, embedded code, analysis outputs and preserved provenance records;
+    only the newly authored release documents explicitly listed above
+    are covered by the MIT grant.
 
 Those materials retain any licenses, notices, attribution requirements and
 restrictions supplied with their original sources. Preservation or public

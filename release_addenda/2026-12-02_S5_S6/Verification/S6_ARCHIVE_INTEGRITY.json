@@ -1,0 +1,29 @@
+{
+  "archive": "Kp_iucD_Annotation_Audit_2026-12-02_S6.zip",
+  "size_bytes": 32560844,
+  "sha256": "47e1e1e056573dc5cb30c85342ba0b8c64d206452a2582df4b18068c1a96ebba",
+  "zip_crc_bad_member": null,
+  "members": 263,
+  "uncompressed_bytes": 122623947,
+  "duplicate_names": 0,
+  "unsafe_names": [],
+  "symlinks": [],
+  "encrypted_members": [],
+  "internal_checksum_entries": 262,
+  "internal_checksum_failed": [],
+  "unlisted_members": [
+    "SHA256SUMS.txt"
+  ],
+  "python_source_files_parsed": 8,
+  "python_syntax_errors": [],
+  "publication_table_panels": [
+    "Publication_tables/Table_S17_A.csv",
+    "Publication_tables/Table_S17_B.csv",
+    "Publication_tables/Table_S17_C.csv",
+    "Publication_tables/Table_S17_D.csv"
+  ],
+  "source_index_entries": 261,
+  "source_index_errors": [],
+  "display_source_paths_missing": [],
+  "verification_scope": "Independent ZIP safety/CRC, file SHA-256 and source-index verification, plus Python syntax and archive-scope inspection; no new biological analysis or caller replay."
+}

@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "repository": "aaalshehre2024/klebsiella-amr-genomics",
+  "release_tag": "kp-final-deposit-2026-11-30-v1.0.0",
+  "release_name": "K. pneumoniae evidence deposit v1.0.0 (S1–S4; S5–S6 addenda)",
+  "original_release": "release_addenda/2026-12-02_S5_S6/ORIGINAL_RELEASE_EXACT.json",
+  "addendum_notes": "release_addenda/2026-12-02_S5_S6/ADDENDUM.md",
+  "archives": [
+    {
+      "label": "S5",
+      "filename": "Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip",
+      "size_bytes": 4192157,
+      "sha256": "955458177c1aedcca2faf9e9161ffe4a03c9e103d378e70d25f6fbfaf6b1d73d",
+      "path": "analysis_revisions/2026-12-01_M_K5_integration/Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip"
+    },
+    {
+      "label": "S6",
+      "filename": "Kp_iucD_Annotation_Audit_2026-12-02_S6.zip",
+      "size_bytes": 32560844,
+      "sha256": "47e1e1e056573dc5cb30c85342ba0b8c64d206452a2582df4b18068c1a96ebba",
+      "parts": [
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0001.bin",
+          "size_bytes": 524288,
+          "sha256": "2be308b29b30b2b2ebe68d114cda9ff0d768c9db7899b2dd396f5cba0f131fbf"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0002.bin",
+          "size_bytes": 524288,
+          "sha256": "eb35acf37df5a23c6db132b02537ebd83de1c73bf64f7271c5c7c21340107e76"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0003.bin",
+          "size_bytes": 524288,
+          "sha256": "641f418e809782b08d1c888afa4a07aa2691ae65cec4115e9efb871cc3825a72"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0004.bin",
+          "size_bytes": 524288,
+          "sha256": "70a88cf8af4af4ca45223e5e10ec1c83d2707d514bb50fb3306bd9a8954d038f"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0005.bin",
+          "size_bytes": 524288,
+          "sha256": "fb17429eb58660ba44ad3634f56cc8f3e0519066f06aae4483fbbe81f9827a75"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0006.bin",
+          "size_bytes": 524288,
+          "sha256": "a52321fd682ee618f3e0babab041b2cde1bec2f73e034e1967dd9f449fb079d0"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0007.bin",
+          "size_bytes": 524288,
+          "sha256": "604f4b7c6304b612cd2a419734574500e16f6df311bc5e3acb5c0ec541681698"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0008.bin",
+          "size_bytes": 524288,
+          "sha256": "416adf62b4623e5186197105733e7975d8453cf85ca4ce39698e8b047de1edf3"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0009.bin",
+          "size_bytes": 524288,
+          "sha256": "669d042b55a9f4668a08ff36770edd585bbd8b3278737dac5ce6e2557871055b"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0010.bin",
+          "size_bytes": 524288,
+          "sha256": "70aa893a5204d6234d0a1a98426e1b39b44deb5468e5ea4aec1f1cc7a770e01a"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0011.bin",
+          "size_bytes": 524288,
+          "sha256": "01bbd07ac0031ce66a4f285561aaffd4450957efe5a94d22fd742ee7fa8d2b8c"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0012.bin",
+          "size_bytes": 524288,
+          "sha256": "354f54dd2548de9205c29a0d943f483e4d3bd95443dab0f143edf16d27acc78a"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0013.bin",
+          "size_bytes": 524288,
+          "sha256": "082046df2fbc4e9fac5900c7e344f053da79cbe525473e9cafee2df00763844b"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0014.bin",
+          "size_bytes": 524288,
+          "sha256": "ce0ecd3756bfb79f0d5150944e305336416ddb14daaf90fd101450933ca786e1"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0015.bin",
+          "size_bytes": 524288,
+          "sha256": "bfd025d1e05f79ea9616cd8dba40c0a509560071b65a630402052203e3e4a332"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0016.bin",
+          "size_bytes": 524288,
+          "sha256": "68c1f2afde5d292c91fd52e534c197ae44d8c5594e8b4b8025ba8788b3b83caa"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0017.bin",
+          "size_bytes": 524288,
+          "sha256": "8d91707c405c56c0551b5f1d1c0d054496e50270fb518a752a6bdcda8da60836"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0018.bin",
+          "size_bytes": 524288,
+          "sha256": "c8e4e82935ca75f7601dd8f52bbcfda792adc76574ba0259a9f0c9615ef6474d"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0019.bin",
+          "size_bytes": 524288,
+          "sha256": "1268ed8c363e19e6b85a8ad9d289c97e5f21ae4e06626f9e257c0cd73a5b82a4"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0020.bin",
+          "size_bytes": 524288,
+          "sha256": "bfd61dee1f1d15873ad8569ae56bd3eec44df88967a60fc91d823a00a89db38d"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0021.bin",
+          "size_bytes": 524288,
+          "sha256": "51c85dfe6121197736676e3f32a6656b36461fefae59776381da15542e1e8c9a"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0022.bin",
+          "size_bytes": 524288,
+          "sha256": "89a9ecd2ca13403b716a3eaa1a956a79e72ad9c283876e406b107040d3054a03"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0023.bin",
+          "size_bytes": 524288,
+          "sha256": "cc7c4727a14ae4d9a75489aea789ac7c54774ce6aaa618572bced99cf6299942"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0024.bin",
+          "size_bytes": 524288,
+          "sha256": "206085e5bccfbc660f6607789c4a34bc0a26f2a112c2ccaec7770098f6afe658"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0025.bin",
+          "size_bytes": 524288,
+          "sha256": "28d10aac61ad45868fc366fcb23f9e785b3c53fbb960df1a8debbf5e905136c6"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0026.bin",
+          "size_bytes": 524288,
+          "sha256": "23c2f89b134c72784a1d15c7ab2411760950daa3cb90867c2d90224fa4cc6904"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0027.bin",
+          "size_bytes": 524288,
+          "sha256": "9d09b7be7205ff75e2f21fe12032d27c3cf0616c35c0f28bf140e063a56e3adc"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0028.bin",
+          "size_bytes": 524288,
+          "sha256": "83525cf452bfd5e9a9767e70a58b60849b9dda0b1e969257a6b73107e228ff14"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0029.bin",
+          "size_bytes": 524288,
+          "sha256": "0706bfd463b26b973b9a8677f98f51ad13c33ed51b80a56e06fe65b2389437e9"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0030.bin",
+          "size_bytes": 524288,
+          "sha256": "3f7cae9e7df4c3c68130fecbe5c60f5bb3ad8cf95b3ad7591b90a5378847d2ad"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0031.bin",
+          "size_bytes": 524288,
+          "sha256": "26e991442ee91beebe8b5f9c49f3e7a927804397cd26f849e52b0323659babd6"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0032.bin",
+          "size_bytes": 524288,
+          "sha256": "d0863c223ce2520542e48cd371cb6a10a785c67a6e4e038f565055259e9ed19a"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0033.bin",
+          "size_bytes": 524288,
+          "sha256": "163e0e52596d97228b6d77509cc077ddac08522d4e18d082c6bcafd1acb54b4c"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0034.bin",
+          "size_bytes": 524288,
+          "sha256": "67c8e179ca516df12e305ab91f530024c3cc56e887434463a95df1756836f33f"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0035.bin",
+          "size_bytes": 524288,
+          "sha256": "382c87fcd1c9bbc5085830d0f566155e7628ad888ca8da641135e0a075ad146d"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0036.bin",
+          "size_bytes": 524288,
+          "sha256": "c354e217a55f258b51d2e5f026060c725b9d46ba35a43bdfbbf46f7736ad4258"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0037.bin",
+          "size_bytes": 524288,
+          "sha256": "7ee191dea84f59ae10ef801fd35f299af25d92b65015fd12d77d13b7e7c0971f"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0038.bin",
+          "size_bytes": 524288,
+          "sha256": "920926dd0737f969219d44f9c44df607833c319f74f8b230a3e37833bdb59479"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0039.bin",
+          "size_bytes": 524288,
+          "sha256": "5ccdb9e6f308f1b4ff2142428fde96691d5e090174933c3c6e4a8e47f10bf448"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0040.bin",
+          "size_bytes": 524288,
+          "sha256": "d467e58f3f4d72baa2d48e229a5c33583ea9b7be0220549c2ca653298af4b6df"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0041.bin",
+          "size_bytes": 524288,
+          "sha256": "87a2af7ff6f0ff2cbedbf6f5b4dc2df50b77207d042d02686bcaf900d9de6154"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0042.bin",
+          "size_bytes": 524288,
+          "sha256": "19f63d106f0d3515c3477cc67ac5c105855a3f14c7fac39cd8c89e5b719de46c"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0043.bin",
+          "size_bytes": 524288,
+          "sha256": "d4b6c772b8c0905587da6c18fc5b80d9d754782153841401d8b58dc4f26ef409"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0044.bin",
+          "size_bytes": 524288,
+          "sha256": "4f10362e76e3a22203d8af1a2bf29f201781075f3366e512e47910637d32d28e"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0045.bin",
+          "size_bytes": 524288,
+          "sha256": "2f7f8f4d97792c518ddaee456f38260ddfad639ede5c2c9ce7ba9b48dea688e0"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0046.bin",
+          "size_bytes": 524288,
+          "sha256": "b8011df4f76372ba718f169f1bec6de69a9d61e51a9cd3ba51d9b21430f130f1"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0047.bin",
+          "size_bytes": 524288,
+          "sha256": "9bbbcb6dbb6bc27dcd5ec74fe66949596e790e106cf44f6fb978b4fc02c166fc"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0048.bin",
+          "size_bytes": 524288,
+          "sha256": "df56a572b60189e79c7189b01c7388c8081d6706bc58e0d1895c52e25b3ac3f8"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0049.bin",
+          "size_bytes": 524288,
+          "sha256": "1ccfdbc46dcdf61afd43d8a81020ff9bbe1e4f708e9432a3db4b1caade1304c6"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0050.bin",
+          "size_bytes": 524288,
+          "sha256": "5de6bb9a16d715eb8e6c6bb21f47d892728060fb3db7100f6fb65396c759bf2f"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0051.bin",
+          "size_bytes": 524288,
+          "sha256": "7f3fe0b9f9521dd4282af546a35edd3de3ddddb8545f7395ac7e39078082f404"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0052.bin",
+          "size_bytes": 524288,
+          "sha256": "d69fef9698908f9926ec4df6b437213834e7497112a33ca3c752d94b24d53858"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0053.bin",
+          "size_bytes": 524288,
+          "sha256": "fe0a9aaed5616bda68e4197d7663745c96334310716cd9dce919ff988c965e51"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0054.bin",
+          "size_bytes": 524288,
+          "sha256": "19db5f66b02553ec2b0ea2bf2d880d6d5a6e6dac526b10dfa449a3806cafe7df"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0055.bin",
+          "size_bytes": 524288,
+          "sha256": "a7a00937182ed569d8c9bbce9977dafa9a87713f6691d6e0ec64bfc7f6642cbb"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0056.bin",
+          "size_bytes": 524288,
+          "sha256": "c1a1b58f4930ad524848190b62bc6b74662150c5e799f7d93af557ab9c4a3aa9"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0057.bin",
+          "size_bytes": 524288,
+          "sha256": "e8af0c454201eecbc7d170162d90f5d10dc550267186b65a9e358ef74881b930"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0058.bin",
+          "size_bytes": 524288,
+          "sha256": "06444ea936692300e956fac7fa8bab359e74b6136049b9c01687240938a638df"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0059.bin",
+          "size_bytes": 524288,
+          "sha256": "015f6930b51c0f3557eca1cf194ee7ede6abd7942a8f31fd945c9d6e1f459963"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0060.bin",
+          "size_bytes": 524288,
+          "sha256": "08e60f9b6cb2923d48a62027904fe07ad45bc24fc05e37d2c5289806e7819927"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0061.bin",
+          "size_bytes": 524288,
+          "sha256": "beecb774fe8a8dea5498acca6eee4e03a011e95ce566b51a835194ae6498af6a"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0062.bin",
+          "size_bytes": 524288,
+          "sha256": "649cf0404a46a14cc2ce1e92ef11b2bcdcf31c731fe29ffd0df207c798a24830"
+        },
+        {
+          "path": "release_addenda/2026-12-02_S5_S6/S6_parts/part-0063.bin",
+          "size_bytes": 54988,
+          "sha256": "cce3d5935f2bd4c9334a27ec5b7d62b542fa027c2d064c083a90c749c0525fdf"
+        }
+      ]
+    }
+  ]
+}

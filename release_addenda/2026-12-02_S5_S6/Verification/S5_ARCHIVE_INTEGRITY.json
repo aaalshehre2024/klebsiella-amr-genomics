@@ -1,0 +1,52 @@
+{
+  "archive": "Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip",
+  "size_bytes": 4192157,
+  "sha256": "955458177c1aedcca2faf9e9161ffe4a03c9e103d378e70d25f6fbfaf6b1d73d",
+  "expected_sha256": "955458177c1aedcca2faf9e9161ffe4a03c9e103d378e70d25f6fbfaf6b1d73d",
+  "zip_crc_bad_member": null,
+  "members": 227,
+  "uncompressed_bytes": 19715928,
+  "duplicate_names": 0,
+  "unsafe_names": [],
+  "symlinks": [],
+  "encrypted_members": [],
+  "expected_sha256_match": true,
+  "checksum_manifests": [
+    {
+      "checksum_file": "Publication_revision/SHA256SUMS.txt",
+      "resolution_base": "Publication_revision",
+      "entries": 99,
+      "failed": [],
+      "unlisted_scope_members": [
+        "Publication_revision/SHA256SUMS.txt"
+      ]
+    },
+    {
+      "checksum_file": "SHA256SUMS.txt",
+      "resolution_base": ".",
+      "entries": 226,
+      "failed": [],
+      "unlisted_scope_members": [
+        "SHA256SUMS.txt"
+      ]
+    }
+  ],
+  "file_manifest_entries": 225,
+  "file_manifest_errors": [],
+  "source_index_archive_entries_verified": 23,
+  "source_index_archive_errors": [],
+  "publication_revision_paths_checked": 31,
+  "publication_revision_paths_missing": [],
+  "publication_revision_nested_source_description": [
+    "M_K5_rerun ZIP: final_full_results/klebsiella_pneumo_complex_output.txt and final_full_results/klebsiella_pneumo_complex_hAMRonization_output.txt"
+  ],
+  "nested_zip_integrity": [
+    {
+      "name": "Inputs/M_K5_5413_PDG000000012_2539_rerun_2026-12-01.zip",
+      "members": 67,
+      "crc_bad_member": null
+    }
+  ],
+  "verification_scope": "Independent ZIP safety/CRC, archived SHA-256 manifests and source-index integrity checks only; no scientific rerun.",
+  "external_dependencies_note": "S1-S4 preserved_source_archives entries intentionally identify frozen sources outside S5. Nested publication manifest paths are relative to Publication_revision; root manifest paths are relative to archive root."
+}

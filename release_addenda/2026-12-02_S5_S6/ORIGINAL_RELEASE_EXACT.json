@@ -1,0 +1,102 @@
+{
+  "id": 463881634,
+  "tag_name": "kp-final-deposit-2026-11-30-v1.0.0",
+  "name": "K. pneumoniae final evidence deposit v1.0.0 (S1–S4)",
+  "target_commitish": "002aca8c69e5941c1f9cb0835ce132041ab9dcbf",
+  "published_at": "2026-11-30T20:07:20Z",
+  "created_at": "2026-11-30T20:04:30Z",
+  "original_tag_commit": "002aca8c69e5941c1f9cb0835ce132041ab9dcbf",
+  "body": "## Final frozen evidence deposit: Supplementary Data S1–S4\n\nThis release preserves the complete 29 November 2026 supplementary evidence\npackage, its source index, corrected Figure 1 sources, source-composition\nmaterials, and verification records. The full package and its four source ZIPs\nretain their original bytes.\n\n**Repository commit:** [`002aca8c69e5941c1f9cb0835ce132041ab9dcbf`](https://github.com/aaalshehre2024/klebsiella-amr-genomics/commit/002aca8c69e5941c1f9cb0835ce132041ab9dcbf)  \n**Reviewer entry point:** [README at this release](https://github.com/aaalshehre2024/klebsiella-amr-genomics/blob/kp-final-deposit-2026-11-30-v1.0.0/README.md)  \n**Reconstruction instructions:** [Final deposit guide](https://github.com/aaalshehre2024/klebsiella-amr-genomics/blob/kp-final-deposit-2026-11-30-v1.0.0/docs/FINAL_DEPOSIT.md)\n\n| Supplementary data | Download asset |\n|---|---|\n| S1 — original frozen analysis | `Kp_Updated_Results_Evidence_2026-11-08.zip` |\n| S2 — reviewer-support audit | `Kp_Reviewer_Support_2026-11-14.zip` |\n| S3 — QC and iucD revision audit | `Kp_Revision_QC_iucD_Audit_2026-11-15.zip` |\n| S4 — final correction, Figure 1 and verification | `Kp_Final_Verification_and_Source_Composition_2026-11-29.zip` |\n\nThe 29 November Word/PDF documents inside the frozen package are dated\nsupplementary snapshots. They are not represented as the later author-corrected\nsubmission manuscript. The historical repository commit\n`d618942a6e0e218621cd1cf6741e11fbab1367fa` and older candidate remain historical.\n\n### Verification and scope\n\n`BUILD_VERIFICATION.json` records archive, manifest and source-index identity\nchecks. `REPRODUCTION_VERIFICATION.json` records the numerical reconstruction\nthat was actually rerun. `DRAFT_DOWNLOAD_VERIFICATION.json` records fresh\nauthenticated downloads of every payload asset before publication; its separate\n`.sha256` file verifies that receipt without creating a circular checksum chain.\nAfter publication the workflow independently downloads all assets without\nauthentication. That result and any failure are retained in the\n[publication workflow](https://github.com/aaalshehre2024/klebsiella-amr-genomics/actions/workflows/final-deposit.yml).\n\nChecksum identity and numerical reconstruction have separate scopes. They do\nnot establish sequence reannotation, phenotypic validation, or validation of\nevery sentence in a later manuscript. The 218 archived text checks apply to the\n8 November Results text. The S4 source-composition correction reclassifies 29\nlocation values and changes eight cells; preserved S1–S3 remain unchanged.\n\n### Permissions and citation\n\nNew deposit tools and reviewer documentation have the scoped MIT permission\nlisted in [LICENSE](https://github.com/aaalshehre2024/klebsiella-amr-genomics/blob/kp-final-deposit-2026-11-30-v1.0.0/LICENSE). Preserved archives, historical\ncode and third-party materials retain their supplied terms; no blanket license\nis asserted for the mixed package. Cite this exact tag/commit until a verified\nversion-specific archival DOI is available. No DOI has been assigned by this\nrelease workflow.\n\n### Payload identities\n\n`SHA256SUMS.txt` covers the payload files below except itself. The download\nverification receipt and its sidecar are added only after payload verification.\n\n| File | Bytes | SHA-256 |\n|---|---:|---|\n| `ARCHIVAL_DOI.md` | 5,985 | `464b98233b1c99b09f88ae5462e6856d8257c45472dc9d129910c9ac9c4bd192` |\n| `BUILD_VERIFICATION.json` | 5,180 | `d2a495a0219e9ff795a749b22f57e76054769bab715b746b1d19a9ea298ca3c3` |\n| `Kp_Final_Verification_and_Source_Composition_2026-11-29.zip` | 893,115 | `fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0` |\n| `Kp_Reviewer_Support_2026-11-14.zip` | 98,982 | `903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12` |\n| `Kp_Revision_QC_iucD_Audit_2026-11-15.zip` | 184,382 | `d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40` |\n| `Kp_Submission_Supplementary_Package_2026-11-29.zip` | 36,379,940 | `bd6c652a0b0f55e441e8c8aba1ce6751b172ff0212451cea0213afbf6bcc7e87` |\n| `Kp_Updated_Results_Evidence_2026-11-08.zip` | 16,970,397 | `52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214` |\n| `LICENSE` | 2,047 | `8ed78b8bd9286d8c76c29648bfeacd6ff5ec4f156458d90398a99b2cc4d71b07` |\n| `MIT.txt` | 1,086 | `73f3e97f64ab26a92e1e97e0f3c33d9a97f9068e47e100e485f6c822f3c53ee8` |\n| `REPRODUCTION_VERIFICATION.json` | 6,188 | `aa09b728014f7601ba59fe1aebcdf4926599baa86b126f6962fbf54656e456e6` |\n| `REVIEWER_GUIDE.md` | 10,237 | `6cb6d210c9b708d681da7ac4a6cdc3e6affd148ac00c5d2189aba3dd159dc54d` |\n| `SHA256SUMS.txt` | 1,157 | `7c03e23a0f13e2299eb6eb0048277f90bf66dfc9a5ff792f5cab9a3109008d5a` |\n| `publication_source_index.json` | 102,526 | `6fc8075aed44dceefb52c3c16f2edea39f7b85a455f01094794540aff98c4103` |\n",
+  "assets": [
+    {
+      "id": 814245538,
+      "name": "ARCHIVAL_DOI.md",
+      "size": 5985,
+      "digest": "sha256:464b98233b1c99b09f88ae5462e6856d8257c45472dc9d129910c9ac9c4bd192"
+    },
+    {
+      "id": 814245611,
+      "name": "BUILD_VERIFICATION.json",
+      "size": 5180,
+      "digest": "sha256:d2a495a0219e9ff795a749b22f57e76054769bab715b746b1d19a9ea298ca3c3"
+    },
+    {
+      "id": 814246751,
+      "name": "DRAFT_DOWNLOAD_VERIFICATION.json",
+      "size": 3022,
+      "digest": "sha256:596215237ad978fabcd04a2f21ea7c28e9e8c099c7b265fe616149a1c9ec3fdd"
+    },
+    {
+      "id": 814246821,
+      "name": "DRAFT_DOWNLOAD_VERIFICATION.json.sha256",
+      "size": 99,
+      "digest": "sha256:c641e74403794c1939a1eabce6a0fd11141ba90667762d0f5a199b588a307422"
+    },
+    {
+      "id": 814245666,
+      "name": "Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "size": 893115,
+      "digest": "sha256:fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0"
+    },
+    {
+      "id": 814245746,
+      "name": "Kp_Reviewer_Support_2026-11-14.zip",
+      "size": 98982,
+      "digest": "sha256:903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12"
+    },
+    {
+      "id": 814245816,
+      "name": "Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "size": 184382,
+      "digest": "sha256:d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40"
+    },
+    {
+      "id": 814245895,
+      "name": "Kp_Submission_Supplementary_Package_2026-11-29.zip",
+      "size": 36379940,
+      "digest": "sha256:bd6c652a0b0f55e441e8c8aba1ce6751b172ff0212451cea0213afbf6bcc7e87"
+    },
+    {
+      "id": 814246165,
+      "name": "Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "size": 16970397,
+      "digest": "sha256:52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214"
+    },
+    {
+      "id": 814246316,
+      "name": "LICENSE",
+      "size": 2047,
+      "digest": "sha256:8ed78b8bd9286d8c76c29648bfeacd6ff5ec4f156458d90398a99b2cc4d71b07"
+    },
+    {
+      "id": 814246379,
+      "name": "MIT.txt",
+      "size": 1086,
+      "digest": "sha256:73f3e97f64ab26a92e1e97e0f3c33d9a97f9068e47e100e485f6c822f3c53ee8"
+    },
+    {
+      "id": 814246643,
+      "name": "publication_source_index.json",
+      "size": 102526,
+      "digest": "sha256:6fc8075aed44dceefb52c3c16f2edea39f7b85a455f01094794540aff98c4103"
+    },
+    {
+      "id": 814246442,
+      "name": "REPRODUCTION_VERIFICATION.json",
+      "size": 6188,
+      "digest": "sha256:aa09b728014f7601ba59fe1aebcdf4926599baa86b126f6962fbf54656e456e6"
+    },
+    {
+      "id": 814246512,
+      "name": "REVIEWER_GUIDE.md",
+      "size": 10237,
+      "digest": "sha256:6cb6d210c9b708d681da7ac4a6cdc3e6affd148ac00c5d2189aba3dd159dc54d"
+    },
+    {
+      "id": 814246569,
+      "name": "SHA256SUMS.txt",
+      "size": 1157,
+      "digest": "sha256:7c03e23a0f13e2299eb6eb0048277f90bf66dfc9a5ff792f5cab9a3109008d5a"
+    }
+  ]
+}

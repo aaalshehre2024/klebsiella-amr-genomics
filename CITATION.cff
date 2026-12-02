@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "Please cite the exact repository commit for the dated M_K5 integrated revision (S5), together with the frozen S1–S4 release."
-title: "K. pneumoniae evidence deposit: frozen S1–S4 and M_K5 integrated revision (S5)"
+message: "Please cite the exact source commit and named dated S5/S6 archives, together with the frozen S1–S4 release. The original release tag identifies the earlier source tree."
+title: "K. pneumoniae evidence deposit: frozen S1–S4 with dated S5 and S6 addenda"
 type: dataset
 authors:
   - family-names: Alshehri
     given-names: Abdullateef Abdullah
-version: "2026-12-01"
+version: "2026-12-02"
 repository-code: "https://github.com/aaalshehre2024/klebsiella-amr-genomics"
 url: "https://github.com/aaalshehre2024/klebsiella-amr-genomics"
 abstract: >-
@@ -15,6 +15,11 @@ abstract: >-
   dated 1 December 2026 M_K5 integration in S5. S5 provides revised native
   linkage, shared-background, QC, iucD and annotation-agreement results,
   publication panels, Figure 2 sources and portable reconstruction.
+  The separately dated 2 December 2026 S6 archive provides the post hoc iucD
+  record/reference audit, controlled nucleotide-only AMRFinderPlus results,
+  targeted locus evidence for six selected exact assemblies and Table S17.
+  S5 and S6 are added as separate release assets; the original tag and
+  complete S1–S4 package retain their original scope and bytes.
   S1–S4 preserve the original evidence, corrected Figure 1 and location
   missingness correction. Dated manuscript snapshots do not identify the
   author's latest corrected submission.
