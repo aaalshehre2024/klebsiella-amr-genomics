@@ -1,0 +1,137 @@
+{
+  "id": 463881634,
+  "tag_name": "kp-final-deposit-2026-11-30-v1.0.0",
+  "name": "K. pneumoniae evidence deposit v1.0.0 (S1–S6 Supplementary)",
+  "original_tag_commit": "002aca8c69e5941c1f9cb0835ce132041ab9dcbf",
+  "body": "## Final frozen evidence deposit: Supplementary Data S1–S4\r\n\r\nThis release preserves the complete 29 November 2026 supplementary evidence\r\npackage, its source index, corrected Figure 1 sources, source-composition\r\nmaterials, and verification records. The full package and its four source ZIPs\r\nretain their original bytes.\r\n\r\n**Repository commit:** [`002aca8c69e5941c1f9cb0835ce132041ab9dcbf`](https://github.com/aaalshehre2024/klebsiella-amr-genomics/commit/002aca8c69e5941c1f9cb0835ce132041ab9dcbf)  \r\n**Reviewer entry point:** [README at this release](https://github.com/aaalshehre2024/klebsiella-amr-genomics/blob/kp-final-deposit-2026-11-30-v1.0.0/README.md)  \r\n**Reconstruction instructions:** [Final deposit guide](https://github.com/aaalshehre2024/klebsiella-amr-genomics/blob/kp-final-deposit-2026-11-30-v1.0.0/docs/FINAL_DEPOSIT.md)\r\n\r\n| Supplementary data | Download asset |\r\n|---|---|\r\n| S1 — original frozen analysis | `Kp_Updated_Results_Evidence_2026-11-08.zip` |\r\n| S2 — reviewer-support audit | `Kp_Reviewer_Support_2026-11-14.zip` |\r\n| S3 — QC and iucD revision audit | `Kp_Revision_QC_iucD_Audit_2026-11-15.zip` |\r\n| S4 — final correction, Figure 1 and verification | `Kp_Final_Verification_and_Source_Composition_2026-11-29.zip` |\r\n\r\nThe 29 November Word/PDF documents inside the frozen package are dated\r\nsupplementary snapshots. They are not represented as the later author-corrected\r\nsubmission manuscript. The historical repository commit\r\n`d618942a6e0e218621cd1cf6741e11fbab1367fa` and older candidate remain historical.\r\n\r\n### Verification and scope\r\n\r\n`BUILD_VERIFICATION.json` records archive, manifest and source-index identity\r\nchecks. `REPRODUCTION_VERIFICATION.json` records the numerical reconstruction\r\nthat was actually rerun. `DRAFT_DOWNLOAD_VERIFICATION.json` records fresh\r\nauthenticated downloads of every payload asset before publication; its separate\r\n`.sha256` file verifies that receipt without creating a circular checksum chain.\r\nAfter publication the workflow independently downloads all assets without\r\nauthentication. That result and any failure are retained in the\r\n[publication workflow](https://github.com/aaalshehre2024/klebsiella-amr-genomics/actions/workflows/final-deposit.yml).\r\n\r\nChecksum identity and numerical reconstruction have separate scopes. They do\r\nnot establish sequence reannotation, phenotypic validation, or validation of\r\nevery sentence in a later manuscript. The 218 archived text checks apply to the\r\n8 November Results text. The S4 source-composition correction reclassifies 29\r\nlocation values and changes eight cells; preserved S1–S3 remain unchanged.\r\n\r\n### Permissions and citation\r\n\r\nNew deposit tools and reviewer documentation have the scoped MIT permission\r\nlisted in [LICENSE](https://github.com/aaalshehre2024/klebsiella-amr-genomics/blob/kp-final-deposit-2026-11-30-v1.0.0/LICENSE). Preserved archives, historical\r\ncode and third-party materials retain their supplied terms; no blanket license\r\nis asserted for the mixed package. Cite this exact tag/commit until a verified\r\nversion-specific archival DOI is available. No DOI has been assigned by this\r\nrelease workflow.\r\n\r\n### Payload identities\r\n\r\n`SHA256SUMS.txt` covers the payload files below except itself. The download\r\nverification receipt and its sidecar are added only after payload verification.\r\n\r\n| File | Bytes | SHA-256 |\r\n|---|---:|---|\r\n| `ARCHIVAL_DOI.md` | 5,985 | `464b98233b1c99b09f88ae5462e6856d8257c45472dc9d129910c9ac9c4bd192` |\r\n| `BUILD_VERIFICATION.json` | 5,180 | `d2a495a0219e9ff795a749b22f57e76054769bab715b746b1d19a9ea298ca3c3` |\r\n| `Kp_Final_Verification_and_Source_Composition_2026-11-29.zip` | 893,115 | `fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0` |\r\n| `Kp_Reviewer_Support_2026-11-14.zip` | 98,982 | `903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12` |\r\n| `Kp_Revision_QC_iucD_Audit_2026-11-15.zip` | 184,382 | `d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40` |\r\n| `Kp_Submission_Supplementary_Package_2026-11-29.zip` | 36,379,940 | `bd6c652a0b0f55e441e8c8aba1ce6751b172ff0212451cea0213afbf6bcc7e87` |\r\n| `Kp_Updated_Results_Evidence_2026-11-08.zip` | 16,970,397 | `52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214` |\r\n| `LICENSE` | 2,047 | `8ed78b8bd9286d8c76c29648bfeacd6ff5ec4f156458d90398a99b2cc4d71b07` |\r\n| `MIT.txt` | 1,086 | `73f3e97f64ab26a92e1e97e0f3c33d9a97f9068e47e100e485f6c822f3c53ee8` |\r\n| `REPRODUCTION_VERIFICATION.json` | 6,188 | `aa09b728014f7601ba59fe1aebcdf4926599baa86b126f6962fbf54656e456e6` |\r\n| `REVIEWER_GUIDE.md` | 10,237 | `6cb6d210c9b708d681da7ac4a6cdc3e6affd148ac00c5d2189aba3dd159dc54d` |\r\n| `SHA256SUMS.txt` | 1,157 | `7c03e23a0f13e2299eb6eb0048277f90bf66dfc9a5ff792f5cab9a3109008d5a` |\r\n| `publication_source_index.json` | 102,526 | `6fc8075aed44dceefb52c3c16f2edea39f7b85a455f01094794540aff98c4103` |\r\n\r\n---\r\n\r\n<!-- supplementary-addenda-2026-12-02 -->\r\n## Supplementary Data S5 and S6 — added 2 December 2026\r\n\r\nThe following separately dated archives have been added as downloadable assets to this existing release.\r\n\r\n| Supplement | Exact archive | Bytes | SHA-256 |\r\n|---|---|---:|---|\r\n| **S5 — integrated M_K5 revision, 1 December 2026** | [Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/download/kp-final-deposit-2026-11-30-v1.0.0/Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip) | 4,192,157 | `955458177c1aedcca2faf9e9161ffe4a03c9e103d378e70d25f6fbfaf6b1d73d` |\r\n| **S6 — post hoc iucD audit, 2 December 2026** | [Kp_iucD_Annotation_Audit_2026-12-02_S6.zip](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/download/kp-final-deposit-2026-11-30-v1.0.0/Kp_iucD_Annotation_Audit_2026-12-02_S6.zip) | 32,560,844 | `47e1e1e056573dc5cb30c85342ba0b8c64d206452a2582df4b18068c1a96ebba` |\r\n\r\n**S5** integrates the supplied M_K5 native outputs by exact assembly accession.version, with revised linked analyses, publication panels, Figure 2, source indexes and reconstruction scripts. **S6** contains the separate post hoc *iucD* record/reference audit, controlled nucleotide-only AMRFinderPlus reanalysis, targeted locus examination of six selected exact assembly versions, and Table S17 panels A–D.\r\n\r\n### Version and preservation boundaries\r\n\r\nThe original release tag still points to commit `002aca8c69e5941c1f9cb0835ce132041ab9dcbf`. The original S1–S4 ZIPs, complete frozen package, checksums and other original release assets retain their original bytes. S5 and S6 are later, separately identified additions; they are not embedded in the original complete S1–S4 package or the tag's automatically generated **Source code (zip/tar.gz)** downloads.\r\n\r\nDownload the two **named supplementary ZIP assets** above. Availability statements inside their preserved READMEs and source indexes describe their preparation dates, before these release additions. This dated note records the subsequent public availability without rewriting the archives.\r\n\r\nThe original `SHA256SUMS.txt` covers the original release payload. Each added ZIP has its own `.sha256` sidecar. `SUPPLEMENTARY_ADDENDA_VERIFICATION_2026-12-02.json` records the exact source commit, anonymous public-download checks, SHA-256 matches, ZIP checks and preservation of the original asset identities. The receipt has its own checksum sidecar.\r\n\r\nThese publication checks establish file identity and public accessibility. They do not rerun or extend the biological analyses. The original source rights and notices inside both archives continue to apply; no new archive-wide license or archival DOI is assigned.\r\n",
+  "assets": [
+    {
+      "id": 814245538,
+      "name": "ARCHIVAL_DOI.md",
+      "size": 5985,
+      "digest": "sha256:464b98233b1c99b09f88ae5462e6856d8257c45472dc9d129910c9ac9c4bd192"
+    },
+    {
+      "id": 814245611,
+      "name": "BUILD_VERIFICATION.json",
+      "size": 5180,
+      "digest": "sha256:d2a495a0219e9ff795a749b22f57e76054769bab715b746b1d19a9ea298ca3c3"
+    },
+    {
+      "id": 814246751,
+      "name": "DRAFT_DOWNLOAD_VERIFICATION.json",
+      "size": 3022,
+      "digest": "sha256:596215237ad978fabcd04a2f21ea7c28e9e8c099c7b265fe616149a1c9ec3fdd"
+    },
+    {
+      "id": 814246821,
+      "name": "DRAFT_DOWNLOAD_VERIFICATION.json.sha256",
+      "size": 99,
+      "digest": "sha256:c641e74403794c1939a1eabce6a0fd11141ba90667762d0f5a199b588a307422"
+    },
+    {
+      "id": 814245666,
+      "name": "Kp_Final_Verification_and_Source_Composition_2026-11-29.zip",
+      "size": 893115,
+      "digest": "sha256:fb47624d9780659d41a7491087f4b1527104a857cdb3c6c7df00c4464d1c81a0"
+    },
+    {
+      "id": 822728852,
+      "name": "Kp_iucD_Annotation_Audit_2026-12-02_S6.zip",
+      "size": 32560844,
+      "digest": "sha256:47e1e1e056573dc5cb30c85342ba0b8c64d206452a2582df4b18068c1a96ebba"
+    },
+    {
+      "id": 822729032,
+      "name": "Kp_iucD_Annotation_Audit_2026-12-02_S6.zip.sha256",
+      "size": 109,
+      "digest": "sha256:1ca7f90b1fc49f6f8fb5730978d5083fd41977b6b176661b09bef6663c9a343c"
+    },
+    {
+      "id": 822728709,
+      "name": "Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip",
+      "size": 4192157,
+      "digest": "sha256:955458177c1aedcca2faf9e9161ffe4a03c9e103d378e70d25f6fbfaf6b1d73d"
+    },
+    {
+      "id": 822728779,
+      "name": "Kp_M_K5_Integrated_Revision_2026-12-01_S5.zip.sha256",
+      "size": 112,
+      "digest": "sha256:fd08024c45b3e6ad8d6063cbea293252042f4d2ffe875526a8a7c8b51df17bc3"
+    },
+    {
+      "id": 814245746,
+      "name": "Kp_Reviewer_Support_2026-11-14.zip",
+      "size": 98982,
+      "digest": "sha256:903f4881ad56ba113c5f682f7f569c9a2e166fdc008301c486681703112dee12"
+    },
+    {
+      "id": 814245816,
+      "name": "Kp_Revision_QC_iucD_Audit_2026-11-15.zip",
+      "size": 184382,
+      "digest": "sha256:d2890de57cea713b64c50bf40a357640b14abd06984e4dcc6ce8c103a3a4dd40"
+    },
+    {
+      "id": 814245895,
+      "name": "Kp_Submission_Supplementary_Package_2026-11-29.zip",
+      "size": 36379940,
+      "digest": "sha256:bd6c652a0b0f55e441e8c8aba1ce6751b172ff0212451cea0213afbf6bcc7e87"
+    },
+    {
+      "id": 814246165,
+      "name": "Kp_Updated_Results_Evidence_2026-11-08.zip",
+      "size": 16970397,
+      "digest": "sha256:52020b53cf3de9074a4409267a18d13212bb994aafd0045378a5bd9595f42214"
+    },
+    {
+      "id": 814246316,
+      "name": "LICENSE",
+      "size": 2047,
+      "digest": "sha256:8ed78b8bd9286d8c76c29648bfeacd6ff5ec4f156458d90398a99b2cc4d71b07"
+    },
+    {
+      "id": 814246379,
+      "name": "MIT.txt",
+      "size": 1086,
+      "digest": "sha256:73f3e97f64ab26a92e1e97e0f3c33d9a97f9068e47e100e485f6c822f3c53ee8"
+    },
+    {
+      "id": 814246643,
+      "name": "publication_source_index.json",
+      "size": 102526,
+      "digest": "sha256:6fc8075aed44dceefb52c3c16f2edea39f7b85a455f01094794540aff98c4103"
+    },
+    {
+      "id": 814246442,
+      "name": "REPRODUCTION_VERIFICATION.json",
+      "size": 6188,
+      "digest": "sha256:aa09b728014f7601ba59fe1aebcdf4926599baa86b126f6962fbf54656e456e6"
+    },
+    {
+      "id": 814246512,
+      "name": "REVIEWER_GUIDE.md",
+      "size": 10237,
+      "digest": "sha256:6cb6d210c9b708d681da7ac4a6cdc3e6affd148ac00c5d2189aba3dd159dc54d"
+    },
+    {
+      "id": 814246569,
+      "name": "SHA256SUMS.txt",
+      "size": 1157,
+      "digest": "sha256:7c03e23a0f13e2299eb6eb0048277f90bf66dfc9a5ff792f5cab9a3109008d5a"
+    },
+    {
+      "id": 822729196,
+      "name": "SUPPLEMENTARY_ADDENDA_VERIFICATION_2026-12-02.json",
+      "size": 2312,
+      "digest": "sha256:2bc6b6899e0b0d6e13bc745dd97f5d530d9e176178525316b2ee5ba4342ef1c4"
+    },
+    {
+      "id": 822729251,
+      "name": "SUPPLEMENTARY_ADDENDA_VERIFICATION_2026-12-02.json.sha256",
+      "size": 117,
+      "digest": "sha256:f302c5d00ee4060c90fadf0d916d04636c556f4d77243b8e295ee910d1e17553"
+    }
+  ],
+  "prerelease": false,
+  "target_commitish": "002aca8c69e5941c1f9cb0835ce132041ab9dcbf"
+}

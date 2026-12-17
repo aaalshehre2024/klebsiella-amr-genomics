@@ -1,0 +1,56 @@
+# SPDX-License-Identifier: MIT
+name: Publish verified Supplementary Data S7
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-s7-release.yml
+      - release_addenda/2026-12-17_S7/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supplementary-s7-2026-12-17
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify exact S7 archive identity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out exact source revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Verify SHA-256 and ZIP integrity
+        run: python3 release_addenda/2026-12-17_S7/publish_s7.py --verify-only --output-dir local_outputs/s7-verification
+
+  publish:
+    name: Attach S7 and verify public download
+    needs: verify
+    if: github.repository == 'aaalshehre2024/klebsiella-amr-genomics' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out exact verified source revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Upload exact S7 archive and verify public bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 release_addenda/2026-12-17_S7/publish_s7.py --output-dir local_outputs/s7-publication
+      - name: Retain publication verification
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: supplementary-s7-verification-${{ github.run_id }}-${{ github.run_attempt }}
+          path: local_outputs/s7-publication/*.json
+          if-no-files-found: warn
+          retention-days: 90

@@ -4,6 +4,10 @@ Frozen research evidence and reconstruction tools for **Carbapenemase Gene Profi
 
 This deposit preserves the 29 November 2026 supplementary package, including **Supplementary Data S1–S4**, the final publication source index, corrected Figure 1 materials, source-composition corrections and verification records. The frozen S1–S4 version is **1.0.0**, with tag **`kp-final-deposit-2026-11-30-v1.0.0`**. The separately dated S5 revision below provides the affected updated analyses.
 
+## Profile-stratified audit (Supplementary Data S7) — 17 December 2026
+
+The [S7 directory](release_addenda/2026-12-17_S7/) preserves the reviewed profile-stratification package supporting main-text Table 4. It contains the 20,341-record audit, profile-specific eligible denominators and co-detection counts, reconstruction script, source manifest and verification reports. The [named S7 release asset](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/download/kp-final-deposit-2026-11-30-v1.0.0/KP_Profile_Reproducibility_Package_2026-12-17.zip) is accompanied by its SHA-256 checksum. S7 is a separately dated addition to the existing release; the original tag and earlier archive bytes retain their original scope.
+
 ## Release addenda (Supplementary Data S5 and S6) — 2 December 2026
 
 The [dated addenda guide](release_addenda/2026-12-02_S5_S6/) identifies the separate **S5 and S6 ZIP assets** on the [existing release page](https://github.com/aaalshehre2024/klebsiella-amr-genomics/releases/tag/kp-final-deposit-2026-11-30-v1.0.0). S5 supplies the integrated M_K5 revision described below. S6 supplies the post hoc *iucD* record/reference audit, controlled nucleotide-only AMRFinderPlus reanalysis, targeted locus evidence for six selected exact assembly versions, and Table S17 panels A–D.
